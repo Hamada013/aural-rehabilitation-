@@ -1,0 +1,24 @@
+/* Lesson 19 · البحر. Builds on lesson 4's styles (../04-my-house/lesson.css): only this lesson's stations are here. */
+.hero{aspect-ratio:300/250}
+.choice.k-animal{padding:5px}.choice.k-school,.choice.k-scene{padding:3px}.choice.k-scene>svg{border-radius:18px}
+/* station 1 · the reef */
+.reef19{display:flex;align-items:center;justify-content:center;gap:4cqw;width:100cqw;height:100cqh;padding:8px;border-radius:28px;background:linear-gradient(#d9f0fb,#9fd6f2 78%,#f3dfb0 78%)}
+.swim19{flex-wrap:wrap;align-content:center;gap:2cqw}.swim19>span{display:grid;width:min(28cqw,42cqh);aspect-ratio:1}.swim19 svg,.col19 svg{width:100%;height:100%;min-width:0;min-height:0}.swim19 .new19{animation:drop19 .5s cubic-bezier(.3,1.5,.6,1)}.swim19>span>svg{animation:bob19 2.4s ease-in-out infinite}
+.col19{display:grid;grid-template-rows:repeat(3,min(31cqh,44cqw));align-content:center;justify-items:center;width:min(44cqw,60cqh)}.ref19{display:grid;height:100%;aspect-ratio:1;padding:2px}
+.spot19{display:grid;height:94%;align-self:center;aspect-ratio:1;padding:4px;border:3px dashed #ffffffd9;border-radius:50%;background:#ffffff59}.stage.choose .spot19{border-color:#42a96f;background:#ffffffa6}.spot19.is-wrong{animation:shake .4s ease;border-color:var(--bad)}.spot19.full19{border-style:solid;border-color:var(--ok);background:#fff;animation:drop19 .4s ease-out}
+/* station 2 · sizes */
+.row19{display:grid;grid-template-columns:repeat(3,min(32cqw,94cqh));grid-auto-rows:min(32cqw,94cqh);align-content:center;justify-content:center;gap:8px;width:100cqw;height:100cqh}.row19.n4{grid-template-columns:repeat(2,min(48cqw,48cqh));grid-auto-rows:min(48cqw,48cqh)}
+.tile19{display:grid;min-width:0;min-height:0;padding:5px;border:3px solid #dceaf4;border-radius:24px;background:#fff}.tile19>svg{width:100%;height:100%;min-width:0;min-height:0}.stage.choose .tile19{border-color:#b9dcc6}.tile19.is-wrong{animation:shake .4s ease;border-color:var(--bad)}.tile19.right19{border-color:var(--ok);background:#f0fbf4;box-shadow:0 0 0 4px #c7edd7;animation:hop .45s ease}
+@container stage (min-aspect-ratio:2/1){.row19.n4{grid-template-columns:repeat(4,min(23.5cqw,94cqh));grid-auto-rows:min(23.5cqw,94cqh)}}
+@container stage (max-aspect-ratio:1/1){.row19.n3{grid-template-columns:min(80cqw,31cqh);grid-auto-rows:min(80cqw,31cqh)}}
+/* station 3 · the pond */
+.pond19{display:grid;grid-template-columns:repeat(2,min(46cqw,46cqh));grid-auto-rows:min(46cqw,46cqh);align-content:center;justify-content:center;gap:10px;width:100cqw;height:100cqh;border-radius:28px;background:linear-gradient(#cdeefa,#7cc4e6)}
+@container stage (min-aspect-ratio:2/1){.pond19{grid-template-columns:repeat(4,min(23cqw,92cqh));grid-auto-rows:min(23cqw,92cqh)}}
+.card19{position:relative;display:grid;min-width:0;min-height:0;padding:8%;border:3px solid #fff;border-radius:26px;background:#fffdf7;box-shadow:0 8px 18px #22445a22}.card19>svg{width:100%;height:100%;min-width:0;min-height:0}.card19.is-wrong{animation:shake .4s ease;border-color:var(--bad)}.card19.hooked19{border-color:var(--ok);box-shadow:0 0 0 5px #c7edd7;animation:hook19 .6s ease-in-out}.card19.hooked19::before{content:'';position:absolute;left:calc(50% - 2px);bottom:100%;width:4px;height:14px;background:#22445a}
+/* station 4 · song book */
+.page-pic{display:grid;place-items:center;min-width:0}.page-pic>svg{width:100%;height:100%;min-width:0;min-height:0}
+.note19{display:grid;place-items:center;width:100%;height:100%;min-height:120px;border-radius:12px;background:#d9f0fb;color:#3b7fb8}.note19 svg{width:46%;height:46%;animation:bob19 1.6s ease-in-out infinite}
+.strip19{display:grid;grid-template-columns:minmax(0,1fr);gap:4px;align-content:center;width:100%;height:100%;min-height:0}.page-pic .strip19>svg{width:100%;height:auto;aspect-ratio:160/120;max-height:26cqh;min-width:0}
+@container stage (max-aspect-ratio:1/1){.strip19{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@keyframes drop19{from{transform:translateY(-60%) scale(.5);opacity:.2}}@keyframes bob19{50%{transform:translateY(-5%)}}@keyframes hook19{40%{transform:translateY(-12%) rotate(-4deg)}70%{transform:translateY(-6%) rotate(3deg)}}
+@media (prefers-reduced-motion:reduce){.swim19 .new19,.swim19>span>svg,.spot19.full19,.card19.hooked19,.note19 svg{animation:none}}

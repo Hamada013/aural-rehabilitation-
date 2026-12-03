@@ -204,6 +204,18 @@ for(const[o,v]of Object.entries(D.objects))assert.ok(Object.values(D.objects).fi
  for(const[a,b]of [['bugs','kinds'],['colours','colours'],['events','scenes'],['containers','containers']])for(const x of Object.keys(N[a]))assert.ok(A[b].includes(x),x);
  console.log(`PASS: lesson 18 has ${N.sounds.length} sounds, all rounds and pictures complete.`);
 }
+// Lesson 19 · البحر
+{
+ const d=path.join(root,'lessons/19-ocean'),w={};for(const f of ['data.js','art.js'])new Function('window',fs.readFileSync(path.join(d,f),'utf8'))(w);
+ const N=w.MY_OCEAN,A=w.OCEAN_ART,k=new Set(N.sounds.map(s=>s.key)),n=x=>assert.ok(k.has(x),'lesson 19 missing sound '+x);
+ assert.equal(k.size,N.sounds.length);for(const s of N.sounds)assert.ok(s.text&&s.textEn&&!/undefined/.test(s.text+s.textEn),s.key);
+ ['welcome','listen','bravo','again','done','sea','yes','caught','swim','kind',...N.stations.map(s=>'intro.'+s.id)].forEach(n);
+ N.p1.forEach(x=>n('put.'+x));N.p2.forEach(x=>n('put2.'+x.join('.')));N.p3.forEach(x=>n('put3.'+x.join('.')));N.s1.forEach(x=>n('size.'+x.join('.')));N.s2.forEach(x=>n('cmp.'+x.join('.')));N.s3.forEach(x=>{n('mid.'+x.join('.'));assert.ok(N.order.indexOf(x[1])-N.order.indexOf(x[0])>1);});
+ N.f1.forEach(x=>n('op.'+x));N.f2.forEach(x=>n('op2.'+x.join('.')));N.f3.forEach(x=>n('op3.'+x.join('.')));N.g1.forEach(x=>n('sing.'+x));N.g2.forEach(x=>n('sing2.'+x.join('.')));N.g3.forEach(x=>n('tell.'+x.join('.')));
+ for(const[a,b]of [['animals','animals'],['op1','opposites'],['events','scenes'],['colours','colours']])for(const x of Object.keys(N[a]))assert.ok(A[b].includes(x),x);
+ for(const[t,v]of Object.entries(N.things))for(const l of Object.keys(v[2]))assert.ok(A.opposites.includes(t+':'+l));assert.deepEqual(N.order,A.sizes);
+ console.log(`PASS: lesson 19 has ${N.sounds.length} sounds, all rounds and pictures complete.`);
+}
 // A step with several answers must wait for all of them.
 for(const l of fs.readdirSync(path.join(root,'lessons'))){const f=path.join(root,'lessons',l,'game.js');if(!fs.existsSync(f))continue;const s=fs.readFileSync(f,'utf8');if(/\banswers:/.test(s))assert.ok(s.includes('run.got.length<'),l+': a two-answer step ends after one');}
 execFileSync(process.execPath,[path.join(root,'scripts/sounds-list.cjs'),'--check'],{stdio:'inherit'});

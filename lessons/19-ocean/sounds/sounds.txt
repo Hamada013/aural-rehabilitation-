@@ -1,0 +1,124 @@
+Sounds for lesson 19-ocean · spoken: Syrian (written text in the app: standard Arabic)
+Record each Syrian line as sounds/sy/<number>.m4a (a girl line: <number>f.m4a); the English line goes in sounds/en/<number>.m4a. Missing files use the device voice until you add them.
+Columns: file, spoken line, English, use, written line.
+
+1.m4a	أهلاً! اليوم رح نروح عالبحر.	Hello! Today we’re going to the sea.	(Start)	أهلاً! اليوم سنذهب إلى البحر.
+2.m4a	اسمع منيح.	Listen carefully.	(Before each station)	اسمع جيداً.
+2f.m4a	اسمعي منيح.		(for a girl)	اسمعي جيداً.
+3.m4a	برافو!	Well done!	(Station done)	رائع!
+4.m4a	اسمع كمان مرة.	Listen again.	(After a wrong choice)	اسمع مرة أخرى.
+4f.m4a	اسمعي كمان مرة.		(for a girl)	اسمعي مرة أخرى.
+5.m4a	خلصنا! شاطر كتير.	All done! Great job.	(Lesson done)	انتهينا! عمل رائع.
+5f.m4a	خلصنا! شاطرة كتير.		(for a girl)	انتهينا! عمل رائع.
+6.m4a	يلا نعمل صورة تحت المي.	Let’s make an underwater picture.	(Under water · intro)	هيا نصنع صورة تحت الماء.
+7.m4a	مين أصغر؟ ومين أكبر؟	Who is smaller? Who is bigger?	(Big and small · intro)	من الأصغر؟ ومن الأكبر؟
+8.m4a	يلا نصيد بالصنّارة.	Let’s go fishing.	(Fishing · intro)	هيا نصطد بالصنّارة.
+9.m4a	يلا نغنّي غنية السمكة.	Let’s sing the fish song.	(Fish song · intro)	هيا نغنّي أغنية السمكة.
+10.m4a	حطّ بالبحر… السلطعون.	Put in the sea… the crab.	(Under water · L1)	ضع في البحر… السلطعون.
+10f.m4a	حطّي بالبحر… السلطعون.		(for a girl)	ضعي في البحر… السلطعون.
+11.m4a	حطّ بالبحر… الدلفين.	Put in the sea… the dolphin.	(Under water · L1)	ضع في البحر… الدلفين.
+11f.m4a	حطّي بالبحر… الدلفين.		(for a girl)	ضعي في البحر… الدلفين.
+12.m4a	حطّ بالبحر… قنديل البحر.	Put in the sea… the jellyfish.	(Under water · L1)	ضع في البحر… قنديل البحر.
+12f.m4a	حطّي بالبحر… قنديل البحر.		(for a girl)	ضعي في البحر… قنديل البحر.
+13.m4a	حطّ بالبحر… الأخطبوط.	Put in the sea… the octopus.	(Under water · L1)	ضع في البحر… الأخطبوط.
+13f.m4a	حطّي بالبحر… الأخطبوط.		(for a girl)	ضعي في البحر… الأخطبوط.
+14.m4a	حطّ بالبحر… حصان البحر.	Put in the sea… the seahorse.	(Under water · L1)	ضع في البحر… حصان البحر.
+14f.m4a	حطّي بالبحر… حصان البحر.		(for a girl)	ضعي في البحر… حصان البحر.
+15.m4a	حطّ بالبحر… القرش.	Put in the sea… the shark.	(Under water · L1)	ضع في البحر… القرش.
+15f.m4a	حطّي بالبحر… القرش.		(for a girl)	ضعي في البحر… القرش.
+16.m4a	حطّ السمكة والسلطعون.	Put the fish and the crab.	(Under water · L2)	ضع السمكة والسلطعون.
+16f.m4a	حطّي السمكة والسلطعون.		(for a girl)	ضعي السمكة والسلطعون.
+17.m4a	حطّ الدلفين والسلحفة.	Put the dolphin and the turtle.	(Under water · L2)	ضع الدلفين والسلحفاة.
+17f.m4a	حطّي الدلفين والسلحفة.		(for a girl)	ضعي الدلفين والسلحفاة.
+18.m4a	حطّ القرش ونجمة البحر.	Put the shark and the starfish.	(Under water · L2)	ضع القرش ونجمة البحر.
+18f.m4a	حطّي القرش ونجمة البحر.		(for a girl)	ضعي القرش ونجمة البحر.
+19.m4a	حطّ الحوت وقنديل البحر.	Put the whale and the jellyfish.	(Under water · L2)	ضع الحوت وقنديل البحر.
+19f.m4a	حطّي الحوت وقنديل البحر.		(for a girl)	ضعي الحوت وقنديل البحر.
+20.m4a	حطّ الفقمة والأخطبوط.	Put the seal and the octopus.	(Under water · L2)	ضع الفقمة والأخطبوط.
+20f.m4a	حطّي الفقمة والأخطبوط.		(for a girl)	ضعي الفقمة والأخطبوط.
+21.m4a	حطّ حصان البحر والسلحفة.	Put the seahorse and the turtle.	(Under water · L2)	ضع حصان البحر والسلحفاة.
+21f.m4a	حطّي حصان البحر والسلحفة.		(for a girl)	ضعي حصان البحر والسلحفاة.
+22.m4a	حطّ قنديل البحر فوق الحوت.	Put the jellyfish above the whale.	(Under water · L3)	ضع قنديل البحر فوق الحوت.
+22f.m4a	حطّي قنديل البحر فوق الحوت.		(for a girl)	ضعي قنديل البحر فوق الحوت.
+23.m4a	حطّ نجمة البحر تحت الأخطبوط.	Put the starfish below the octopus.	(Under water · L3)	ضع نجمة البحر تحت الأخطبوط.
+23f.m4a	حطّي نجمة البحر تحت الأخطبوط.		(for a girl)	ضعي نجمة البحر تحت الأخطبوط.
+24.m4a	حطّ السمكة فوق السلحفة.	Put the fish above the turtle.	(Under water · L3)	ضع السمكة فوق السلحفاة.
+24f.m4a	حطّي السمكة فوق السلحفة.		(for a girl)	ضعي السمكة فوق السلحفاة.
+25.m4a	حطّ السلطعون تحت القرش.	Put the crab below the shark.	(Under water · L3)	ضع السلطعون تحت القرش.
+25f.m4a	حطّي السلطعون تحت القرش.		(for a girl)	ضعي السلطعون تحت القرش.
+26.m4a	حطّ الدلفين فوق الفقمة.	Put the dolphin above the seal.	(Under water · L3)	ضع الدلفين فوق الفقمة.
+26f.m4a	حطّي الدلفين فوق الفقمة.		(for a girl)	ضعي الدلفين فوق الفقمة.
+27.m4a	حطّ السلحفة تحت الحوت.	Put the turtle below the whale.	(Under water · L3)	ضع السلحفاة تحت الحوت.
+27f.m4a	حطّي السلحفة تحت الحوت.		(for a girl)	ضعي السلحفاة تحت الحوت.
+28.m4a	ما أحلى البحر!	What a lovely sea!	(Under water · after each picture)	ما أجمل البحر!
+29.m4a	وين السلحفة… الصغيرة؟	Where is the turtle… the small one?	(Big and small · L1)	أين السلحفاة… الصغيرة؟
+30.m4a	وين الدلفين… الكبير؟	Where is the dolphin… the big one?	(Big and small · L1)	أين الدلفين… الكبير؟
+31.m4a	وين الفقمة… الصغيرة؟	Where is the seal… the small one?	(Big and small · L1)	أين الفقمة… الصغيرة؟
+32.m4a	وين القرش… الكبير؟	Where is the shark… the big one?	(Big and small · L1)	أين القرش… الكبير؟
+33.m4a	وين نجمة البحر… الصغيرة؟	Where is the starfish… the small one?	(Big and small · L1)	أين نجمة البحر… الصغيرة؟
+34.m4a	وين الحوت… الكبير؟	Where is the whale… the big one?	(Big and small · L1)	أين الحوت… الكبير؟
+35.m4a	بدّي حيوان أكبر من الدلفين.	I want an animal bigger than the dolphin.	(Big and small · L2)	أريد حيواناً أكبر من الدلفين.
+36.m4a	بدّي حيوان أصغر من الفقمة.	I want an animal smaller than the seal.	(Big and small · L2)	أريد حيواناً أصغر من الفقمة.
+37.m4a	بدّي حيوان أكبر من الفقمة.	I want an animal bigger than the seal.	(Big and small · L2)	أريد حيواناً أكبر من الفقمة.
+38.m4a	بدّي حيوان أصغر من القرش.	I want an animal smaller than the shark.	(Big and small · L2)	أريد حيواناً أصغر من القرش.
+39.m4a	بدّي حيوان أكبر من السلحفة.	I want an animal bigger than the turtle.	(Big and small · L2)	أريد حيواناً أكبر من السلحفاة.
+40.m4a	بدّي حيوان أصغر من الدلفين.	I want an animal smaller than the dolphin.	(Big and small · L2)	أريد حيواناً أصغر من الدلفين.
+41.m4a	بدّي حيوان أكبر من نجمة البحر وأصغر من الفقمة.	I want an animal bigger than the starfish and smaller than the seal.	(Big and small · L3)	أريد حيواناً أكبر من نجمة البحر وأصغر من الفقمة.
+42.m4a	بدّي حيوان أكبر من السلحفة وأصغر من الدلفين.	I want an animal bigger than the turtle and smaller than the dolphin.	(Big and small · L3)	أريد حيواناً أكبر من السلحفاة وأصغر من الدلفين.
+43.m4a	بدّي حيوان أكبر من الفقمة وأصغر من القرش.	I want an animal bigger than the seal and smaller than the shark.	(Big and small · L3)	أريد حيواناً أكبر من الفقمة وأصغر من القرش.
+44.m4a	بدّي حيوان أكبر من الدلفين وأصغر من الحوت.	I want an animal bigger than the dolphin and smaller than the whale.	(Big and small · L3)	أريد حيواناً أكبر من الدلفين وأصغر من الحوت.
+45.m4a	بدّي حيوان أكبر من نجمة البحر وأصغر من الحوت.	I want an animal bigger than the starfish and smaller than the whale.	(Big and small · L3)	أريد حيواناً أكبر من نجمة البحر وأصغر من الحوت.
+46.m4a	إي، هاد هو!	Yes, that’s the one!	(Big and small · after each)	نعم، هذا هو!
+47.m4a	صيد… النهار.	Catch… day.	(Fishing · L1)	اصطد… النهار.
+47f.m4a	صيدي… النهار.		(for a girl)	اصطادي… النهار.
+48.m4a	صيد… شي بارد.	Catch… something cold.	(Fishing · L1)	اصطد… شيئاً بارداً.
+48f.m4a	صيدي… شي بارد.		(for a girl)	اصطادي… شيئاً بارداً.
+49.m4a	صيد… شي تقيل.	Catch… something heavy.	(Fishing · L1)	اصطد… شيئاً ثقيلاً.
+49f.m4a	صيدي… شي تقيل.		(for a girl)	اصطادي… شيئاً ثقيلاً.
+50.m4a	صيد… الليل.	Catch… night.	(Fishing · L1)	اصطد… الليل.
+50f.m4a	صيدي… الليل.		(for a girl)	اصطادي… الليل.
+51.m4a	صيد… شي خفيف.	Catch… something light.	(Fishing · L1)	اصطد… شيئاً خفيفاً.
+51f.m4a	صيدي… شي خفيف.		(for a girl)	اصطادي… شيئاً خفيفاً.
+52.m4a	صيد… شي سخن.	Catch… something hot.	(Fishing · L1)	اصطد… شيئاً حارّاً.
+52f.m4a	صيدي… شي سخن.		(for a girl)	اصطادي… شيئاً حارّاً.
+53.m4a	صيد الباب المفتوح.	Catch the open door.	(Fishing · L2)	اصطد الباب المفتوح.
+53f.m4a	صيدي الباب المفتوح.		(for a girl)	اصطادي الباب المفتوح.
+54.m4a	صيد الكاسة الفاضية.	Catch the empty glass.	(Fishing · L2)	اصطد الكأس الفارغة.
+54f.m4a	صيدي الكاسة الفاضية.		(for a girl)	اصطادي الكأس الفارغة.
+55.m4a	صيد القميص الوسخ.	Catch the dirty shirt.	(Fishing · L2)	اصطد القميص الوسخ.
+55f.m4a	صيدي القميص الوسخ.		(for a girl)	اصطادي القميص الوسخ.
+56.m4a	صيد الصندوق المسكّر.	Catch the closed box.	(Fishing · L2)	اصطد الصندوق المغلق.
+56f.m4a	صيدي الصندوق المسكّر.		(for a girl)	اصطادي الصندوق المغلق.
+57.m4a	صيد السلّة المليانة.	Catch the full basket.	(Fishing · L2)	اصطد السلّة المليئة.
+57f.m4a	صيدي السلّة المليانة.		(for a girl)	اصطادي السلّة المليئة.
+58.m4a	صيد الصباط النضيف.	Catch the clean shoe.	(Fishing · L2)	اصطد الحذاء النظيف.
+58f.m4a	صيدي الصباط النضيف.		(for a girl)	اصطادي الحذاء النظيف.
+59.m4a	صيد الباب المفتوح والصندوق المسكّر.	Catch the open door and the closed box.	(Fishing · L3 (two described pictures))	اصطد الباب المفتوح والصندوق المغلق.
+59f.m4a	صيدي الباب المفتوح والصندوق المسكّر.		(for a girl)	اصطادي الباب المفتوح والصندوق المغلق.
+60.m4a	صيد الكاسة المليانة والسلّة الفاضية.	Catch the full glass and the empty basket.	(Fishing · L3 (two described pictures))	اصطد الكأس المليئة والسلّة الفارغة.
+60f.m4a	صيدي الكاسة المليانة والسلّة الفاضية.		(for a girl)	اصطادي الكأس المليئة والسلّة الفارغة.
+61.m4a	صيد القميص النضيف والصباط الوسخ.	Catch the clean shirt and the dirty shoe.	(Fishing · L3 (two described pictures))	اصطد القميص النظيف والحذاء الوسخ.
+61f.m4a	صيدي القميص النضيف والصباط الوسخ.		(for a girl)	اصطادي القميص النظيف والحذاء الوسخ.
+62.m4a	صيد الصندوق المفتوح والباب المسكّر.	Catch the open box and the closed door.	(Fishing · L3 (two described pictures))	اصطد الصندوق المفتوح والباب المغلق.
+62f.m4a	صيدي الصندوق المفتوح والباب المسكّر.		(for a girl)	اصطادي الصندوق المفتوح والباب المغلق.
+63.m4a	صيد السلّة المليانة والكاسة الفاضية.	Catch the full basket and the empty glass.	(Fishing · L3 (two described pictures))	اصطد السلّة المليئة والكأس الفارغة.
+63f.m4a	صيدي السلّة المليانة والكاسة الفاضية.		(for a girl)	اصطادي السلّة المليئة والكأس الفارغة.
+64.m4a	صدنا!	We caught it!	(Fishing · after each)	اصطدنا!
+65.m4a	بالبحر الأزرق الحلو… سمكة وحدة!	In the lovely blue sea… one fish!	(Fish song · L1 (sing it))	في البحر الأزرق الجميل… سمكة واحدة!
+66.m4a	بالبحر الأزرق الحلو… سمكتين!	In the lovely blue sea… two fish!	(Fish song · L1 (sing it))	في البحر الأزرق الجميل… سمكتان!
+67.m4a	بالبحر الأزرق الحلو… تلات سمكات!	In the lovely blue sea… three fish!	(Fish song · L1 (sing it))	في البحر الأزرق الجميل… ثلاث سمكات!
+68.m4a	بالبحر الأزرق الحلو… أربع سمكات!	In the lovely blue sea… four fish!	(Fish song · L1 (sing it))	في البحر الأزرق الجميل… أربع سمكات!
+69.m4a	بالبحر الأزرق الحلو… خمس سمكات!	In the lovely blue sea… five fish!	(Fish song · L1 (sing it))	في البحر الأزرق الجميل… خمس سمكات!
+70.m4a	بالبحر سمكتين حمر.	In the sea there are two red fish.	(Fish song · L2)	في البحر سمكتان حمراوان.
+71.m4a	بالبحر تلات سمكات زرق.	In the sea there are three blue fish.	(Fish song · L2)	في البحر ثلاث سمكات زرقاء.
+72.m4a	بالبحر أربع سمكات صفر.	In the sea there are four yellow fish.	(Fish song · L2)	في البحر أربع سمكات صفراء.
+73.m4a	بالبحر سمكتين خضر.	In the sea there are two green fish.	(Fish song · L2)	في البحر سمكتان خضراوان.
+74.m4a	بالبحر خمس سمكات حمر.	In the sea there are five red fish.	(Fish song · L2)	في البحر خمس سمكات حمراء.
+75.m4a	بالبحر تلات سمكات صفر.	In the sea there are three yellow fish.	(Fish song · L2)	في البحر ثلاث سمكات صفراء.
+76.m4a	أول شي سامي نطر، وبعدين سامي صاد سمكة، وبالآخر رجّعها عالبحر.	First Sami waited, then Sami caught a fish, and last he let it go.	(Fish song · L3)	أولاً انتظر سامي، ثم اصطاد سامي سمكة، وفي النهاية أعادها إلى البحر.
+77.m4a	أول شي سامي صاد سمكة، وبعدين السمكة عضّت إصبعه، وبالآخر سامي بكي.	First Sami caught a fish, then the fish bit his finger, and last Sami cried.	(Fish song · L3)	أولاً اصطاد سامي سمكة، ثم عضّت السمكة إصبعه، وفي النهاية بكى سامي.
+78.m4a	أول شي السمكة عضّت إصبعه، وبعدين رجّعها عالبحر، وبالآخر حطّ لزقة.	First the fish bit his finger, then he let it go, and last he put on a plaster.	(Fish song · L3)	أولاً عضّت السمكة إصبعه، ثم أعادها إلى البحر، وفي النهاية وضع لاصقة.
+79.m4a	أول شي السمكة عضّت إصبعه، وبعدين سامي بكي، وبالآخر حطّ لزقة.	First the fish bit his finger, then Sami cried, and last he put on a plaster.	(Fish song · L3)	أولاً عضّت السمكة إصبعه، ثم بكى سامي، وفي النهاية وضع لاصقة.
+80.m4a	أول شي سامي نطر، وبعدين سامي صاد سمكة، وبالآخر السمكة عضّت إصبعه.	First Sami waited, then Sami caught a fish, and last the fish bit his finger.	(Fish song · L3)	أولاً انتظر سامي، ثم اصطاد سامي سمكة، وفي النهاية عضّت السمكة إصبعه.
+81.m4a	اسبح اسبح يا سمك، لعند أمك وأهلك!	Swim, swim, little fish, home to your family!	(Fish song · the end (sing it))	اسبح اسبح يا سمك، إلى أمك وأهلك!
+82.m4a	مسكين سامي! سلامتك.	Poor Sami! Get well soon.	(Fish song · L3 after the bite or the tears)	مسكين سامي! سلامتك.
