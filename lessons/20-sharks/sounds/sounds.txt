@@ -1,0 +1,116 @@
+Sounds for lesson 20-sharks · spoken: Syrian (written text in the app: standard Arabic)
+Record each Syrian line as sounds/sy/<number>.m4a (a girl line: <number>f.m4a); the English line goes in sounds/en/<number>.m4a. Missing files use the device voice until you add them.
+Columns: file, spoken line, English, use, written line.
+
+1.m4a	أهلاً! اليوم رح نلعب مع القرش والحوت.	Hello! Today we’ll play with the shark and the whale.	(Start)	أهلاً! اليوم سنلعب مع القرش والحوت.
+2.m4a	اسمع منيح.	Listen carefully.	(Before each station)	اسمع جيداً.
+2f.m4a	اسمعي منيح.		(for a girl)	اسمعي جيداً.
+3.m4a	برافو!	Well done!	(Station done)	رائع!
+4.m4a	اسمع كمان مرة.	Listen again.	(After a wrong choice)	اسمع مرة أخرى.
+4f.m4a	اسمعي كمان مرة.		(for a girl)	اسمعي مرة أخرى.
+5.m4a	خلصنا! شاطر كتير.	All done! Great job.	(Lesson done)	انتهينا! عمل رائع.
+5f.m4a	خلصنا! شاطرة كتير.		(for a girl)	انتهينا! عمل رائع.
+6.m4a	القرش جوعان كتير! شو أكل؟	The shark is very hungry! What did it eat?	(What did the shark eat? · intro)	القرش جائع جداً! ماذا أكل؟
+7.m4a	مين ورا شبّاك السفينة؟	Who is behind the ship’s window?	(Ship’s window · intro)	من وراء نافذة السفينة؟
+8.m4a	يلا نلعب ببطاقات الحوت.	Let’s play with the whale cards.	(Whale cards · intro)	هيا نلعب ببطاقات الحوت.
+9.m4a	يلا نعمل حوت من الورق.	Let’s make a paper whale.	(Make a whale · intro)	هيا نصنع حوتاً من الورق.
+10.m4a	القرش أكل… الطاقية!	The shark ate… the hat!	(What did the shark eat? · L1)	أكل القرش… القبّعة!
+11.m4a	القرش أكل… الشاكوش!	The shark ate… the hammer!	(What did the shark eat? · L1)	أكل القرش… المطرقة!
+12.m4a	القرش أكل… الطاولة!	The shark ate… the table!	(What did the shark eat? · L1)	أكل القرش… الطاولة!
+13.m4a	القرش أكل… البنطلون!	The shark ate… the trousers!	(What did the shark eat? · L1)	أكل القرش… البنطال!
+14.m4a	القرش أكل… المقص!	The shark ate… the scissors!	(What did the shark eat? · L1)	أكل القرش… المقصّ!
+15.m4a	القرش أكل… التخت!	The shark ate… the bed!	(What did the shark eat? · L1)	أكل القرش… السرير!
+16.m4a	القرش أكل شي من العفش، منقعد عليه.	The shark ate a piece of furniture: we sit on it.	(What did the shark eat? · L2 (group + what we do with it))	أكل القرش شيئاً من الأثاث، نجلس عليه.
+17.m4a	القرش أكل شي من التياب، منلبسه بالإيدين.	The shark ate a piece of clothing: we wear it on our hands.	(What did the shark eat? · L2 (group + what we do with it))	أكل القرش شيئاً من الملابس، نلبسه في اليدين.
+18.m4a	القرش أكل شي من العدّة، مننشر فيه الخشب.	The shark ate a tool: we cut wood with it.	(What did the shark eat? · L2 (group + what we do with it))	أكل القرش شيئاً من الأدوات، نقطع به الخشب.
+19.m4a	القرش أكل شي من العفش، منحطّ فيه التياب.	The shark ate a piece of furniture: we put clothes in it.	(What did the shark eat? · L2 (group + what we do with it))	أكل القرش شيئاً من الأثاث، نضع فيه الملابس.
+20.m4a	القرش أكل شي من التياب، منلبسه عالراس.	The shark ate a piece of clothing: we wear it on our head.	(What did the shark eat? · L2 (group + what we do with it))	أكل القرش شيئاً من الملابس، نلبسه على الرأس.
+21.m4a	القرش أكل شي من العدّة، منحفر فيه التراب.	The shark ate a tool: we dig the ground with it.	(What did the shark eat? · L2 (group + what we do with it))	أكل القرش شيئاً من الأدوات، نحفر به التراب.
+22.m4a	القرش أكل شي معمول من خشب، وهو من العفش، ومنحطّ عليه الصحون.	The shark ate something made of wood: it’s a piece of furniture, and we put plates on it.	(What did the shark eat? · L3 (material + group + what we do with it))	أكل القرش شيئاً مصنوعاً من الخشب، وهو من الأثاث، ونضع عليه الصحون.
+23.m4a	القرش أكل شي معمول من صوف، وهو من التياب، ومنلبسه بالبرد عالصدر.	The shark ate something made of wool: it’s a piece of clothing, and we wear it on our chest in the cold.	(What did the shark eat? · L3 (material + group + what we do with it))	أكل القرش شيئاً مصنوعاً من الصوف، وهو من الملابس، ونلبسه في البرد على الصدر.
+24.m4a	القرش أكل شي معمول من حديد، وهو من العدّة، ومندقّ فيه البسمار.	The shark ate something made of iron: it’s a tool, and we hit a nail with it.	(What did the shark eat? · L3 (material + group + what we do with it))	أكل القرش شيئاً مصنوعاً من الحديد، وهو من الأدوات، وندقّ به المسمار.
+25.m4a	القرش أكل شي معمول من خشب، وهو من العفش، ومننام عليه.	The shark ate something made of wood: it’s a piece of furniture, and we sleep on it.	(What did the shark eat? · L3 (material + group + what we do with it))	أكل القرش شيئاً مصنوعاً من الخشب، وهو من الأثاث، وننام عليه.
+26.m4a	القرش أكل شي معمول من حديد، وهو من العدّة، ومنقصّ فيه الورق.	The shark ate something made of iron: it’s a tool, and we cut paper with it.	(What did the shark eat? · L3 (material + group + what we do with it))	أكل القرش شيئاً مصنوعاً من الحديد، وهو من الأدوات، ونقصّ به الورق.
+27.m4a	القرش أكل شي معمول من قماش، وهو من التياب، ومنلبسه عالرجلين.	The shark ate something made of cloth: it’s a piece of clothing, and we wear it on our legs.	(What did the shark eat? · L3 (material + group + what we do with it))	أكل القرش شيئاً مصنوعاً من القماش، وهو من الملابس، ونلبسه على الساقين.
+28.m4a	هم هم! ما أغرب هالأكل!	Yum yum! What strange food!	(What did the shark eat? · after each)	هم هم! ما أغرب هذا الطعام!
+29.m4a	هاد دلفين؟	Is that a dolphin?	(Ship’s window · L1 (yes or no))	هل هذا دلفين؟
+30.m4a	هي سلحفة؟	Is that a turtle?	(Ship’s window · L1 (yes or no))	هل هذه سلحفاة؟
+31.m4a	هي نجمة بحر؟	Is that a starfish?	(Ship’s window · L1 (yes or no))	هل هذه نجمة بحر؟
+32.m4a	هاد قرش؟	Is that a shark?	(Ship’s window · L1 (yes or no))	هل هذا قرش؟
+33.m4a	هي فقمة؟	Is that a seal?	(Ship’s window · L1 (yes or no))	هل هذه فقمة؟
+34.m4a	هاد أخطبوط؟	Is that an octopus?	(Ship’s window · L1 (yes or no))	هل هذا أخطبوط؟
+35.m4a	لأ، هاد حوت!	No, that’s a whale!	(Ship’s window · L1 (after the answer))	لا، هذا حوت!
+36.m4a	إي، هي سلحفة!	Yes, that’s a turtle!	(Ship’s window · L1 (after the answer))	نعم، هذه سلحفاة!
+37.m4a	لأ، هاد سلطعون!	No, that’s a crab!	(Ship’s window · L1 (after the answer))	لا، هذا سلطعون!
+38.m4a	إي، هاد قرش!	Yes, that’s a shark!	(Ship’s window · L1 (after the answer))	نعم، هذا قرش!
+39.m4a	لأ، هاد دلفين!	No, that’s a dolphin!	(Ship’s window · L1 (after the answer))	لا، هذا دلفين!
+40.m4a	إي، هاد أخطبوط!	Yes, that’s an octopus!	(Ship’s window · L1 (after the answer))	نعم، هذا أخطبوط!
+41.m4a	ببطني توت، أنا…	My spout is like a pail, I’m the…	(Ship’s window · L2 (rhyme: stop before the last word))	في بطني توت، أنا…
+42.m4a	بحبّ التين، أنا…	Look at my fin, I’m the…	(Ship’s window · L2 (rhyme: stop before the last word))	أحبّ التين، أنا…
+43.m4a	عندي ليمون، أنا…	I love to grab, I’m the…	(Ship’s window · L2 (rhyme: stop before the last word))	عندي ليمون، أنا…
+44.m4a	هربت من الشبكة، أنا…	I make a wish, I’m the…	(Ship’s window · L2 (rhyme: stop before the last word))	هربت من الشبكة، أنا…
+45.m4a	بلعب بالخيوط، أنا…	Come and play with us, I’m the…	(Ship’s window · L2 (rhyme: stop before the last word))	ألعب بالخيوط، أنا…
+46.m4a	نمت عالصخر، أنا…	I run round the course, I’m the…	(Ship’s window · L2 (rhyme: stop before the last word))	نمت على الصخر، أنا…
+47.m4a	ببطني توت، أنا الحوت!	My spout is like a pail, I’m the whale!	(Ship’s window · L2 (the whole rhyme))	في بطني توت، أنا الحوت!
+48.m4a	بحبّ التين، أنا الدلفين!	Look at my fin, I’m the dolphin!	(Ship’s window · L2 (the whole rhyme))	أحبّ التين، أنا الدلفين!
+49.m4a	عندي ليمون، أنا السلطعون!	I love to grab, I’m the crab!	(Ship’s window · L2 (the whole rhyme))	عندي ليمون، أنا السلطعون!
+50.m4a	هربت من الشبكة، أنا السمكة!	I make a wish, I’m the fish!	(Ship’s window · L2 (the whole rhyme))	هربت من الشبكة، أنا السمكة!
+51.m4a	بلعب بالخيوط، أنا الأخطبوط!	Come and play with us, I’m the octopus!	(Ship’s window · L2 (the whole rhyme))	ألعب بالخيوط، أنا الأخطبوط!
+52.m4a	نمت عالصخر، أنا حصان البحر!	I run round the course, I’m the seahorse!	(Ship’s window · L2 (the whole rhyme))	نمت على الصخر، أنا حصان البحر!
+53.m4a	مو حوت، لونه رمادي، وسنانه حادّة. مين؟	It’s not a whale, it’s grey, and its teeth are sharp. Who is it?	(Ship’s window · L3 (three clues))	ليس حوتاً، لونه رمادي، وأسنانه حادّة. من؟
+54.m4a	مو قرش، كبير كتير، والمي بتطلع من راسه. مين؟	It’s not a shark, it’s very big, and water comes out of its head. Who is it?	(Ship’s window · L3 (three clues))	ليس قرشاً، وهو كبير جداً، والماء يخرج من رأسه. من؟
+55.m4a	مو سمكة، بتمشي شوي شوي، وعلى ضهرها صدفة. مين؟	It’s not a fish, it walks slowly, and it has a shell on its back. Who is it?	(Ship’s window · L3 (three clues))	ليست سمكة، وتمشي ببطء، ولها صدفة على ظهرها. من؟
+56.m4a	مو سلطعون، لونه بنفسجي، وإيديه كتار. مين؟	It’s not a crab, it’s purple, and it has many arms. Who is it?	(Ship’s window · L3 (three clues))	ليس سلطعوناً، لونه بنفسجي، وأذرعه كثيرة. من؟
+57.m4a	مو سمكة، لونه أصفر، وديله ملفوف. مين؟	It’s not a fish, it’s yellow, and its tail is curled. Who is it?	(Ship’s window · L3 (three clues))	ليس سمكة، لونه أصفر، وذيله ملفوف. من؟
+58.m4a	شفناه!	We see it!	(Ship’s window · L3 after each)	رأيناه!
+59.m4a	بدّي بطاقة… الحبّار.	I want the card with… the squid.	(Whale cards · L1)	أريد بطاقة… الحبّار.
+60.m4a	بدّي بطاقة… الصدفة.	I want the card with… the shell.	(Whale cards · L1)	أريد بطاقة… الصدفة.
+61.m4a	بدّي بطاقة… الفقمة.	I want the card with… the seal.	(Whale cards · L1)	أريد بطاقة… الفقمة.
+62.m4a	بدّي بطاقة… الحوت.	I want the card with… the whale.	(Whale cards · L1)	أريد بطاقة… الحوت.
+63.m4a	بدّي بطاقة… قنديل البحر.	I want the card with… the jellyfish.	(Whale cards · L1)	أريد بطاقة… قنديل البحر.
+64.m4a	بدّي بطاقة… القرش.	I want the card with… the shark.	(Whale cards · L1)	أريد بطاقة… القرش.
+65.m4a	بدّي بطاقة فيها القرش والفقمة.	I want the card with the shark and the seal.	(Whale cards · L2)	أريد بطاقة فيها القرش والفقمة.
+66.m4a	بدّي بطاقة فيها الحبّار والسلطعون.	I want the card with the squid and the crab.	(Whale cards · L2)	أريد بطاقة فيها الحبّار والسلطعون.
+67.m4a	بدّي بطاقة فيها السلحفة ونجمة البحر.	I want the card with the turtle and the starfish.	(Whale cards · L2)	أريد بطاقة فيها السلحفاة ونجمة البحر.
+68.m4a	بدّي بطاقة فيها الحوت والصدفة.	I want the card with the whale and the shell.	(Whale cards · L2)	أريد بطاقة فيها الحوت والصدفة.
+69.m4a	بدّي بطاقة فيها الدلفين والسمكة.	I want the card with the dolphin and the fish.	(Whale cards · L2)	أريد بطاقة فيها الدلفين والسمكة.
+70.m4a	بدّي بطاقة فيها الأخطبوط وقنديل البحر.	I want the card with the octopus and the jellyfish.	(Whale cards · L2)	أريد بطاقة فيها الأخطبوط وقنديل البحر.
+71.m4a	بدّي بطاقة فيها القرش والحوت والفقمة.	I want the card with the shark, the whale and the seal.	(Whale cards · L3)	أريد بطاقة فيها القرش والحوت والفقمة.
+72.m4a	بدّي بطاقة فيها الحبّار والقرش والسلطعون.	I want the card with the squid, the shark and the crab.	(Whale cards · L3)	أريد بطاقة فيها الحبّار والقرش والسلطعون.
+73.m4a	بدّي بطاقة فيها السلحفة ونجمة البحر والصدفة.	I want the card with the turtle, the starfish and the shell.	(Whale cards · L3)	أريد بطاقة فيها السلحفاة ونجمة البحر والصدفة.
+74.m4a	بدّي بطاقة فيها السمكة والحوت وقنديل البحر.	I want the card with the fish, the whale and the jellyfish.	(Whale cards · L3)	أريد بطاقة فيها السمكة والحوت وقنديل البحر.
+75.m4a	بدّي بطاقة فيها الدلفين والأخطبوط وحصان البحر.	I want the card with the dolphin, the octopus and the seahorse.	(Whale cards · L3)	أريد بطاقة فيها الدلفين والأخطبوط وحصان البحر.
+76.m4a	لقينا البطاقة!	We found the card!	(Whale cards · after each)	وجدنا البطاقة!
+77.m4a	وهلأ… قصّ!	And now… cut!	(Make a whale · L1 (one doing word))	والآن… قصّ!
+77f.m4a	وهلأ… قصّي!		(for a girl)	والآن… قصّي!
+78.m4a	وهلأ… لزّق!	And now… glue!	(Make a whale · L1 (one doing word))	والآن… ألصق!
+78f.m4a	وهلأ… لزّقي!		(for a girl)	والآن… ألصقي!
+79.m4a	وهلأ… ارسم!	And now… draw!	(Make a whale · L1 (one doing word))	والآن… ارسم!
+79f.m4a	وهلأ… ارسمي!		(for a girl)	والآن… ارسمي!
+80.m4a	وهلأ… لوّن!	And now… colour!	(Make a whale · L1 (one doing word))	والآن… لوّن!
+80f.m4a	وهلأ… لوّني!		(for a girl)	والآن… لوّني!
+81.m4a	وهلأ… امسح!	And now… rub out!	(Make a whale · L1 (one doing word))	والآن… امسح!
+81f.m4a	وهلأ… امسحي!		(for a girl)	والآن… امسحي!
+82.m4a	ارسم العين.	Draw the eye.	(Make a whale · L2 (doing word + part))	ارسم العين.
+82f.m4a	ارسمي العين.		(for a girl)	ارسمي العين.
+83.m4a	لزّق الديل.	Glue the tail.	(Make a whale · L2 (doing word + part))	ألصق الذيل.
+83f.m4a	لزّقي الديل.		(for a girl)	ألصقي الذيل.
+84.m4a	لوّن التم.	Colour the mouth.	(Make a whale · L2 (doing word + part))	لوّن الفم.
+84f.m4a	لوّني التم.		(for a girl)	لوّني الفم.
+85.m4a	قصّ الزعنفة.	Cut the fin.	(Make a whale · L2 (doing word + part))	قصّ الزعنفة.
+85f.m4a	قصّي الزعنفة.		(for a girl)	قصّي الزعنفة.
+86.m4a	ارسم التم.	Draw the mouth.	(Make a whale · L2 (doing word + part))	ارسم الفم.
+86f.m4a	ارسمي التم.		(for a girl)	ارسمي الفم.
+87.m4a	لوّن الديل.	Colour the tail.	(Make a whale · L2 (doing word + part))	لوّن الذيل.
+87f.m4a	لوّني الديل.		(for a girl)	لوّني الذيل.
+88.m4a	أول شي ارسم العين، وبعدين لوّن التم، وبالآخر لزّق الديل.	First draw the eye, then colour the mouth, and last glue the tail.	(Make a whale · L3 (three jobs in order))	أولاً ارسم العين، ثم لوّن الفم، وفي النهاية ألصق الذيل.
+88f.m4a	أول شي ارسمي العين، وبعدين لوّني التم، وبالآخر لزّقي الديل.		(for a girl)	أولاً ارسمي العين، ثم لوّني الفم، وفي النهاية ألصقي الذيل.
+89.m4a	أول شي قصّ الزعنفة، وبعدين لزّق الزعنفة، وبالآخر ارسم التم.	First cut the fin, then glue the fin, and last draw the mouth.	(Make a whale · L3 (three jobs in order))	أولاً قصّ الزعنفة، ثم ألصق الزعنفة، وفي النهاية ارسم الفم.
+89f.m4a	أول شي قصّي الزعنفة، وبعدين لزّقي الزعنفة، وبالآخر ارسمي التم.		(for a girl)	أولاً قصّي الزعنفة، ثم ألصقي الزعنفة، وفي النهاية ارسمي الفم.
+90.m4a	أول شي لوّن الديل، وبعدين لزّق الديل، وبالآخر ارسم العين.	First colour the tail, then glue the tail, and last draw the eye.	(Make a whale · L3 (three jobs in order))	أولاً لوّن الذيل، ثم ألصق الذيل، وفي النهاية ارسم العين.
+90f.m4a	أول شي لوّني الديل، وبعدين لزّقي الديل، وبالآخر ارسمي العين.		(for a girl)	أولاً لوّني الذيل، ثم ألصقي الذيل، وفي النهاية ارسمي العين.
+91.m4a	أول شي ارسم التم، وبعدين قصّ الديل، وبالآخر لوّن الزعنفة.	First draw the mouth, then cut the tail, and last colour the fin.	(Make a whale · L3 (three jobs in order))	أولاً ارسم الفم، ثم قصّ الذيل، وفي النهاية لوّن الزعنفة.
+91f.m4a	أول شي ارسمي التم، وبعدين قصّي الديل، وبالآخر لوّني الزعنفة.		(for a girl)	أولاً ارسمي الفم، ثم قصّي الذيل، وفي النهاية لوّني الزعنفة.
+92.m4a	أول شي قصّ الديل، وبعدين ارسم العين، وبالآخر لزّق الزعنفة.	First cut the tail, then draw the eye, and last glue the fin.	(Make a whale · L3 (three jobs in order))	أولاً قصّ الذيل، ثم ارسم العين، وفي النهاية ألصق الزعنفة.
+92f.m4a	أول شي قصّي الديل، وبعدين ارسمي العين، وبالآخر لزّقي الزعنفة.		(for a girl)	أولاً قصّي الذيل، ثم ارسمي العين، وفي النهاية ألصقي الزعنفة.
+93.m4a	صار عنّا حوت! بششش!	We made a whale! Pshhh!	(Make a whale · the end)	صار عندنا حوت! بششش!

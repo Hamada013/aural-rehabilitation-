@@ -216,6 +216,18 @@ for(const[o,v]of Object.entries(D.objects))assert.ok(Object.values(D.objects).fi
  for(const[t,v]of Object.entries(N.things))for(const l of Object.keys(v[2]))assert.ok(A.opposites.includes(t+':'+l));assert.deepEqual(N.order,A.sizes);
  console.log(`PASS: lesson 19 has ${N.sounds.length} sounds, all rounds and pictures complete.`);
 }
+// Lesson 20 · القرش والحوت
+{
+ const d=path.join(root,'lessons/20-sharks'),w={};for(const f of ['data.js','art.js'])new Function('window',fs.readFileSync(path.join(d,f),'utf8'))(w);
+ const N=w.MY_SHARKS,A=w.SHARKS_ART,k=new Set(N.sounds.map(s=>s.key)),n=x=>assert.ok(k.has(x),'lesson 20 missing sound '+x);
+ assert.equal(k.size,N.sounds.length);for(const s of N.sounds)assert.ok(s.text&&s.textEn&&!/undefined/.test(s.text+s.textEn),s.key);
+ ['welcome','listen','bravo','again','done','silly','seen','match','whale',...N.stations.map(s=>'intro.'+s.id)].forEach(n);
+ N.e1.forEach(x=>n('eat.'+x));N.e2.forEach(x=>n('eat2.'+x));N.e3.forEach(x=>n('eat3.'+x));N.w1.forEach(([x,q])=>{n(`is.${x}.${q}`);n(`ans.${x}.${q}`);assert.ok(A.views.includes(x));});
+ for(const[x,r]of Object.entries(N.w2)){n('rh.'+x);n('rhyme.'+x);assert.ok(A.views.includes(x)&&N.animals[r[2]]&&N.animals[r[3]]);}Object.keys(N.w3).forEach(x=>n('who.'+x));
+ N.c1.forEach(x=>n('card.'+x));N.c2.forEach(x=>n('card2.'+x.join('.')));N.c3.forEach(x=>n('card3.'+x.join('.')));N.k1.forEach(x=>n('do.'+x));N.k2.forEach(x=>n('do2.'+x.join('.')));N.k3.forEach(x=>n('do3.'+x.map(s=>s.join('-')).join('.')));
+ for(const[a,b]of [['animals','animals'],['things','things'],['verbs','tools'],['parts','parts']])for(const x of Object.keys(N[a]))assert.ok(A[b].includes(x),x);
+ console.log(`PASS: lesson 20 has ${N.sounds.length} sounds, all rounds and pictures complete.`);
+}
 // A step with several answers must wait for all of them.
 for(const l of fs.readdirSync(path.join(root,'lessons'))){const f=path.join(root,'lessons',l,'game.js');if(!fs.existsSync(f))continue;const s=fs.readFileSync(f,'utf8');if(/\banswers:/.test(s))assert.ok(s.includes('run.got.length<'),l+': a two-answer step ends after one');}
 execFileSync(process.execPath,[path.join(root,'scripts/sounds-list.cjs'),'--check'],{stdio:'inherit'});

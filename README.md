@@ -54,6 +54,7 @@ No emoji anywhere in the interface: icons are simple line drawings (`I.icon(name
 | 17 | الطبيعة (Nature) | `lessons/17-nature/` |
 | 18 | الحشرات (Bugs) | `lessons/18-bugs/` |
 | 19 | البحر (The sea) | `lessons/19-ocean/` |
+| 20 | القرش والحوت (Sharks and whales) | `lessons/20-sharks/` |
 
 Each lesson folder holds `index.html`, `lesson.css`, `data.js` (all words, rounds and sound list), `art.js` (original SVG pictures), `game.js` and `cover.svg`. Pieces every lesson shares live in `assets/kit.js`: the therapist rating sheet, the book page flip, swipe, and the star burst.
 
@@ -178,6 +179,10 @@ Animals are drawn in layers, so parts come off and go back on. 1 the wheel: card
 ### Lesson 19 · البحر
 
 1 under water (one animal / two / animal + above or below + another), 2 big and small (big or small / bigger or smaller than one / between two), 3 fishing for opposites (one word / thing + how it is / two of those), 4 our own fish song book (how many / how many + colour / three events in order).
+
+### Lesson 20 · القرش والحوت
+
+1 what did the shark eat (word / group + use / material + group + use), 2 the ship's window book (yes or no / finish the rhyme / three clues), 3 whale cards (one / two / three animals), 4 make a whale (verb / verb + part / three jobs in order).
 
 ## Recording list (PDF)
 
