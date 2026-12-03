@@ -4,8 +4,11 @@
 // Usage: node scripts/cover.cjs
 const fs=require('fs'),path=require('path'),root=path.resolve(__dirname,'..');
 const LESSONS={
- '01-my-house':w=>w.HOUSE_ART.house({roof:'red',door:'blue',window:'yellow',curtain:'red',chimney:'brick'}),
- '02-my-kitchen':w=>w.KITCHEN_ART.hero()
+ '04-my-house':w=>w.HOUSE_ART.house({roof:'red',door:'blue',window:'yellow',curtain:'red',chimney:'brick'}),
+ '05-my-kitchen':w=>w.KITCHEN_ART.hero(),
+ '06-transport':w=>w.TRANSPORT_ART.hero(),
+ '07-buses':w=>w.BUSES_ART.hero(),
+ '08-animals':w=>w.ANIMALS_ART.hero()
 };
 for(const[dir,draw]of Object.entries(LESSONS)){
 const d=path.join(root,'lessons',dir),w={};

@@ -5,12 +5,21 @@ for(const f of ['index.html','manifest.webmanifest','sw.js',...walk('assets'),..
 const m=JSON.parse(fs.readFileSync(path.join(root,'manifest.webmanifest'),'utf8'));for(const k of ['id','name','short_name','start_url','scope','display','icons'])assert.ok(m[k],k);
 for(const i of m.icons){const b=fs.readFileSync(path.join(root,i.src));assert.equal(`${b.readUInt32BE(16)}x${b.readUInt32BE(20)}`,i.sizes,i.src);}
 const ctx={window:{}};new Function('window',fs.readFileSync(path.join(root,'assets/lessons.js'),'utf8'))(ctx.window);const lessons=ctx.window.AURAL_LESSONS;
-assert.ok(Array.isArray(lessons));const ids=new Set();for(const l of lessons){assert.ok(l.id&&l.title&&l.href,JSON.stringify(l));assert.ok(!ids.has(l.id),'duplicate '+l.id);ids.add(l.id);if(!/^https?:/.test(l.href))assert.ok(fs.existsSync(path.join(root,l.href.split('#')[0])),'missing '+l.href);}
+assert.ok(Array.isArray(lessons));const ids=new Set();for(const l of lessons){assert.ok(l.id&&l.title&&l.href,JSON.stringify(l));assert.ok(!ids.has(l.id),'duplicate '+l.id);ids.add(l.id);if(!/^https?:/.test(l.href))assert.ok(fs.existsSync(path.join(root,l.href.split(/[#?]/)[0])),'missing '+l.href);}
 // Each lesson's station list and goals in lessons.js must match the lesson's own data.js.
-for(const l of lessons){assert.ok(Array.isArray(l.stations)&&l.stations.length,'stations '+l.id);const dir=path.dirname(path.join(root,l.href)),w={};
+for(const l of lessons){assert.ok(Array.isArray(l.stations)&&l.stations.length,'stations '+l.id);const own=path.dirname(path.join(root,l.href.split(/[#?]/)[0])),shared=!fs.existsSync(path.join(own,'guides.js')),dir=shared?path.join(root,'lessons/play-sounds'):own,w={},LV=Array.from({length:l.levels||3},(_,i)=>i+1);
  if(fs.existsSync(path.join(dir,'data.js'))){new Function('window',fs.readFileSync(path.join(dir,'data.js'),'utf8'))(w);const d=Object.values(w)[0];if(d&&d.stations)assert.deepEqual(l.stations.map(s=>s.id),d.stations.map(s=>s.id),'stations differ for '+l.id);}
  const ids=l.stations.map(s=>s.id);for(const v of [1,2,3])for(const g of l.goals?.[v]?.items||[]){assert.ok(g.text,'goal text '+l.id);for(const s of g.stations||[])assert.ok(ids.includes(s),`goal station ${s} in ${l.id}`);}
  assert.ok(!l.cover||fs.existsSync(path.join(root,l.cover)),'missing cover '+l.cover);
+ // every station has a parents' guide for each level, in Arabic and English; every goal has English text
+ const gw={AURAL_LESSONS:lessons};if(shared)new Function('window',fs.readFileSync(path.join(dir,'data.js'),'utf8'))(gw);new Function('window',fs.readFileSync(path.join(dir,'guides.js'),'utf8'))(gw);const G=gw.AURAL_GUIDES?.[l.id];assert.ok(G,'no guides for '+l.id);
+ for(const s of l.stations)for(const v of LV)for(const lg of ['ar','en']){const g=G[s.id]?.[v]?.[lg];assert.ok(g&&g.goal&&g.home?.length&&g.say?.length&&g.tip,`guide ${l.id} ${s.id} L${v} ${lg}`);}
+ assert.ok(l.titleEn&&l.stations.every(s=>s.titleEn),'English titles '+l.id);
+ for(const v of [1,2,3])for(const g of l.goals?.[v]?.items||[])assert.ok(g.textEn,'English goal '+g.text);
  if(l.cover&&l.cover.endsWith('.svg'))assert.equal((fs.readFileSync(path.join(root,l.cover),'utf8').match(/<svg/g)||[]).length,1,'cover must have one <svg> (dev servers break nested ones): '+l.cover);}
 const sw=fs.readFileSync(path.join(root,'sw.js'),'utf8');for(const f of JSON.parse(sw.match(/SHELL=(\[[^\]]*\])/)[1].replace(/'/g,'"')))if(f!=='./')assert.ok(fs.existsSync(path.join(root,f)),'offline file missing '+f);
 console.log(`PASS: stands alone, manifest and icons valid, ${lessons.length} lessons, offline files present.`);
+require('child_process').execFileSync(process.execPath,[path.join(root,'scripts/recording-pdf.cjs'),'--check'],{stdio:'inherit'});
+// every girl line matches a line that still exists
+{const gw={};new Function('window',fs.readFileSync(path.join(root,'assets/girl-lines.js'),'utf8'))(gw);const all=walk('lessons').filter(f=>f.endsWith('sounds.txt')).map(f=>fs.readFileSync(path.join(root,f),'utf8')).join('\n');
+for(const k of Object.keys(gw.AURAL_GIRL))assert.ok(all.includes('\t'+k+'\t'),'girl line without its boy line: '+k);}

@@ -1,0 +1,44 @@
+/* Lessons 1–3 (play sounds). Builds on lesson 4's styles (../04-my-house/lesson.css): big pictures, calm motion. */
+.hero{aspect-ratio:1}
+.levels{grid-template-columns:repeat(2,1fr)}
+.b-scene{position:relative;width:100%;height:100%;display:grid;place-items:center;container-type:size}
+.b-scene svg{width:100%;height:100%}
+.b-bear{position:relative;width:min(60cqmin,320px);aspect-ratio:1}
+.b-land{display:grid;place-items:center;width:min(46cqmin,260px);aspect-ratio:1}
+.b-land.big{width:min(70cqmin,380px)}
+.b-bear .b-land{position:absolute;inset:auto 0 0;margin:auto;width:40%;pointer-events:none}
+.b-tub{position:relative;width:min(70cqmin,380px);aspect-ratio:1}
+.b-tub .b-land{position:absolute;left:25%;top:12%;width:50%}
+.b-drop{display:block;width:100%;animation:b-drop .6s cubic-bezier(.3,.8,.4,1.2) both}
+@keyframes b-drop{from{transform:translateY(-60%) scale(.6);opacity:0}}
+.pop{animation:b-pop .45s cubic-bezier(.2,.9,.3,1.3)}
+@keyframes b-pop{from{transform:scale(.7);opacity:.3}}
+.b-face{width:min(66cqmin,360px);aspect-ratio:1}
+.b-road{background:linear-gradient(transparent 62%,#dfe8ee 62% 82%,transparent 82%)}
+.b-road .b-land{width:min(40cqmin,220px)}
+.b-car.drive{display:block;animation:b-drive 1s ease-in forwards}
+[dir=rtl] .b-car.drive{animation-name:b-drive-rtl}
+@keyframes b-drive{to{transform:translateX(120cqw)}}
+@keyframes b-drive-rtl{to{transform:translateX(-120cqw)}}
+.b-go{position:absolute;top:10%;font-size:2.4rem;font-weight:800;color:#2e9e5b}
+.b-page{display:grid;grid-template-rows:1fr auto;gap:8px;width:min(100%,640px);height:100%;padding:12px;background:#fff;border:1px solid var(--line,#dbe7ee);border-radius:24px;box-shadow:0 10px 30px #22445a14}
+.b-page.turn{animation:b-turn .45s ease}
+@keyframes b-turn{from{transform:rotateY(18deg);opacity:.4}}
+.b-pic{display:grid;place-items:center;min-height:0}.b-pic svg{max-height:100%;width:auto;max-width:100%}
+.b-text{margin:0;text-align:center;font-size:clamp(1rem,2.4vw,1.35rem);font-weight:600;line-height:1.6}
+.b-say{flex-basis:100%;margin:0;text-align:center;font-weight:700;font-size:1.05rem;line-height:1.4}
+.tray .choices{display:flex;justify-content:center;gap:14px;transition:opacity .25s}
+.tray .choices.hidden{opacity:.25;pointer-events:none}
+.tray{flex-direction:column;flex-wrap:nowrap;gap:6px}
+.tray .choice svg{width:100%;height:100%}
+.coach{max-width:440px;text-align:center}
+.coach-icon .icon{width:44px;height:44px;color:#2e9e5b}
+.coach-for{margin:4px 0 0;color:#587082;font-size:.9rem}
+.coach h2{margin:4px 0 6px}
+.coach-go{width:100%;min-height:56px;margin-top:14px;border:0;border-radius:18px;background:#2e9e5b;color:#fff;font:inherit;font-size:1.15rem;font-weight:800;cursor:pointer}
+.coach-go:focus-visible{outline:3px solid #0284c7;outline-offset:3px}
+.b-source{margin-top:14px;color:#587082;font-size:.85rem}
+@media (prefers-reduced-motion:reduce){.b-drop,.pop,.b-page.turn,.b-car.drive{animation:none}}
+
+/* the caption (device voice missing) sits at the top here, so it never covers the pictures */
+.caption{bottom:auto;top:max(76px,calc(env(safe-area-inset-top) + 70px))}

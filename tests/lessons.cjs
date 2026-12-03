@@ -1,7 +1,7 @@
 // Lesson content checks: every sound a round uses exists, numbers are unique, every picture is drawn,
 // and each lesson's sounds/sounds.txt matches its data.js.
 const fs=require('fs'),path=require('path'),assert=require('assert/strict'),{execFileSync}=require('child_process'),root=path.resolve(__dirname,'..');
-const dir=path.join(root,'lessons/01-my-house'),w={};
+const dir=path.join(root,'lessons/04-my-house'),w={};
 for(const f of ['data.js','art.js'])new Function('window',fs.readFileSync(path.join(dir,f),'utf8'))(w);
 const D=w.MY_HOUSE,A=w.HOUSE_ART;
 const keys=new Set(),nums=new Set();
@@ -19,9 +19,9 @@ for(const a of Object.keys(D.actions))assert.ok(A.action(a).length>120,'no icon 
 for(const p of D.book){['book.','ask.','phrase.'].forEach(x=>need(x+p.id));need(p.word);assert.ok(D.actions[p.action]);assert.ok(A.object(p.pic).length>200,'no picture for '+p.pic);assert.equal(p.lines.length,2);}
 // Level 1 "where" needs at least two objects from other places for every object.
 for(const[o,v]of Object.entries(D.objects))assert.ok(Object.values(D.objects).filter(x=>x.place!==v.place).length>=2,o);
-// Lesson 2 · مطبخي
+// Lesson 5 · مطبخي
 {
- const dir2=path.join(root,'lessons/02-my-kitchen'),w2={};
+ const dir2=path.join(root,'lessons/05-my-kitchen'),w2={};
  for(const f of ['data.js','art.js'])new Function('window',fs.readFileSync(path.join(dir2,f),'utf8'))(w2);
  const K=w2.MY_KITCHEN,KA=w2.KITCHEN_ART,keys2=new Set(),nums2=new Set();
  for(const s of K.sounds){assert.ok(!keys2.has(s.key),'kitchen duplicate key '+s.key);assert.ok(!nums2.has(s.n),'kitchen duplicate number '+s.n);assert.ok(s.text&&s.use,s.key);keys2.add(s.key);nums2.add(s.n);}
@@ -32,10 +32,62 @@ for(const[o,v]of Object.entries(D.objects))assert.ok(Object.values(D.objects).fi
  for(const f of K.find){need2(f.say);f.items.forEach(i=>assert.ok(K.board2.includes(i),'find item '+i));}
  K.book.forEach((p,i)=>{['book.','word.','phrase.'].forEach(x=>need2(x+p.id));if(i)need2('num.'+(i+1));assert.ok(KA.scenes.includes(p.id),'no scene for '+p.id);
   if(p.ask){need2('ask.'+p.id);assert.ok(K.book.some(q=>q.id===p.ask.answer)&&K.book.some(q=>q.id===p.ask.other),'ask pages '+p.id);}});
- for(const l of [1,2,3])for(const h of K.hat[l]){need2(h.say);for(const x of h.steps)assert.ok(x.tool?K.tools[x.tool]&&KA.tools.includes(x.tool):K.hatPlaces[x.place]&&KA.places.includes(x.place),'hat step '+JSON.stringify(x));}
+ need2('cook');
+ for(const l of [1,2,3]){const worn={...K.dressStart[l]};for(const d of K.dress[l]){need2(d.say);for(const x of d.steps){
+  if(x.off){assert.ok(worn[x.off],`dress L${l} ${d.say}: takes off ${x.off}, which isn't worn`);delete worn[x.off];}
+  else{assert.ok(K.wear[x.on]&&KA.wears.includes(x.on),'dress thing '+x.on);const c=x.color||K.wear[x.on].def;assert.ok(K.wearColors[c],'dress colour '+c);worn[x.on]=c;}}}}
  for(const l of [1,2,3])for(const j of K.jobs[l]){assert.ok(K.verbs[j.verb]&&K.foods[j.food],'job '+JSON.stringify(j));if(l===1){need2('verb.'+j.verb);need2('food.'+j.food);}else need2(j.say);if(l===3)assert.ok(K.people[j.person],'job person '+j.person);}
  for(const f of K.foodOrder)assert.ok(KA.foods.includes(f),'no picture for food '+f);
- console.log(`PASS: lesson 2 has ${K.sounds.length} sounds, all rounds and pictures complete.`);
+ console.log(`PASS: lesson 5 has ${K.sounds.length} sounds, all rounds and pictures complete.`);
+}
+// Lesson 6 · مواصلات
+{
+ const d3=path.join(root,'lessons/06-transport'),w3={};
+ for(const f of ['data.js','art.js'])new Function('window',fs.readFileSync(path.join(d3,f),'utf8'))(w3);
+ const T=w3.MY_TRANSPORT,TA=w3.TRANSPORT_ART,k3=new Set(T.sounds.map(s=>s.key));
+ assert.equal(k3.size,T.sounds.length,'lesson 6 duplicate sound keys');for(const s of T.sounds)assert.ok(s.text&&s.textEn,'lesson 6 text '+s.key);
+ const need3=k=>assert.ok(k3.has(k),'lesson 6 missing sound '+k);
+ ['welcome','listen','bravo','again','done','putIn','mat.ask','mat.animals','mat.transport','where.ask','arrive',...T.stations.map(s=>'intro.'+s.id)].forEach(need3);
+ T.box.forEach(v=>{need3('hook.'+v);assert.ok(TA.vehicles.includes(v),'vehicle art '+v);});
+ T.pairs.forEach((_,i)=>need3('pair.'+(i+1)));T.triples.forEach((_,i)=>need3('tri.'+(i+1)));
+ [...T.sortAnimals,...T.sortVehicles].forEach(x=>{need3('it.'+x);assert.ok(TA.animals.includes(x)||TA.vehicles.includes(x),'art '+x);});
+ T.whereL1.forEach(v=>{need3('it.'+v);T.vehicles[v].places.forEach(p=>assert.ok(TA.ZONES[p],'zone '+p));});
+ T.clues.forEach((_,i)=>need3('clue.'+(i+1)));T.grid.forEach((_,i)=>need3('grid.'+(i+1)));T.go.forEach((_,i)=>need3('go.'+(i+1)));
+ T.stories.forEach((s,i)=>{need3('story.'+(i+1));need3('q.'+(i+1));assert.ok(s.options.includes(s.answer),'story answer '+i);});
+ Object.keys(T.places).forEach(p=>{need3('place.'+p);assert.ok(TA.places.includes(p),'place art '+p);});
+ Object.keys(T.trip).forEach(p=>{need3('page.'+p);assert.ok(TA.scenes.includes(p),'trip scene '+p);});
+ T.legs.forEach((l,i)=>{need3('trip1.'+(i+1));assert.ok(TA.vehicles.includes(l.ans)&&TA.vehicles.includes(l.alt),'leg vehicles '+i);});
+ console.log(`PASS: lesson 6 has ${T.sounds.length} sounds, all rounds and pictures complete.`);
+}
+// Lesson 7 · الباصات
+{
+ const d4=path.join(root,'lessons/07-buses'),w4={};
+ for(const f of ['data.js','art.js'])new Function('window',fs.readFileSync(path.join(d4,f),'utf8'))(w4);
+ const B=w4.MY_BUSES,BA=w4.BUSES_ART,k4=new Set(B.sounds.map(s=>s.key));
+ assert.equal(k4.size,B.sounds.length,'lesson 7 duplicate sound keys');for(const s of B.sounds)assert.ok(s.text&&s.textEn,'lesson 7 text '+s.key);
+ const need4=k=>assert.ok(k4.has(k),'lesson 7 missing sound '+k);
+ ['welcome','listen','bravo','again','done','same','busReady','ask.which','ask.how','roll','trip.who','trip.where','trip.why',...B.stations.map(s=>'intro.'+s.id)].forEach(need4);
+ Object.keys(B.parts).forEach(p=>{need4('part.'+p);assert.ok(BA.parts.includes(p),'part art '+p);});
+ B.two.forEach((t,i)=>{need4('two.'+(i+1));t.forEach(p=>assert.ok(B.parts[p],'part '+p));});B.pass.forEach((_,i)=>need4('pass.'+(i+1)));
+ B.song.forEach((v,i)=>{need4('verse.'+v.id);if(i)need4('before.'+v.id);assert.ok(BA.songs.includes(v.id),'song art '+v.id);assert.equal(v.ar.length,2);assert.equal(v.en.length,2);});
+ B.l1colors.forEach(c=>need4('col.'+c));B.nc.forEach((_,i)=>need4('num.'+(i+1)));B.pnc.forEach((_,i)=>need4('pnc.'+(i+1)));
+ B.road.forEach(k=>{need4('stop.'+k);need4('at.'+k);assert.ok(BA.places.includes(k),'place art '+k);});
+ B.moves.forEach((_,i)=>need4('move.'+(i+1)));B.trips.forEach((t,i)=>{need4('trip.'+(i+1));assert.ok(B.road.includes(t.place)&&BA.things.includes(t.thing)&&B.people[t.who],'trip '+i);});
+ console.log(`PASS: lesson 7 has ${B.sounds.length} sounds, all rounds and pictures complete.`);
+}
+// Lesson 8 · الحيوانات
+{
+ const d8=path.join(root,'lessons/08-animals'),w8={};for(const f of ['data.js','art.js'])new Function('window',fs.readFileSync(path.join(d8,f),'utf8'))(w8);
+ const N=w8.MY_ANIMALS,NA=w8.ANIMALS_ART,k8=new Set(N.sounds.map(s=>s.key)),need8=k=>assert.ok(k8.has(k),'lesson 8 missing sound '+k);
+ assert.equal(k8.size,N.sounds.length,'lesson 8 duplicate sound keys');for(const s of N.sounds)assert.ok(s.text&&s.textEn&&!/undefined/.test(s.text+s.textEn),'lesson 8 text '+s.key);
+ ['welcome','listen','bravo','again','done','same','who.eats','what.eats','where.was','wow',...N.stations.map(s=>'intro.'+s.id)].forEach(need8);
+ for(const k of Object.keys(N.animals)){need8('find.'+k);assert.ok(NA.animals.includes(k));for(const p of NA.PARTS[k]){need8('part.'+p);assert.ok(NA.part(k,p).length>150&&!/undefined/.test(NA.part(k,p)),`part ${k} ${p}`);}}
+ N.pairs.forEach((_,i)=>need8('pair.'+(i+1)));N.sizedRounds.forEach((_,i)=>need8('size.'+(i+1)));N.chain.forEach((_,i)=>need8('chain.'+(i+1)));
+ N.parts1.forEach(([k,p])=>assert.ok(NA.PARTS[k].includes(p)));N.parts2.forEach(([k,p,o],i)=>{need8('piece.'+(i+1));assert.ok(NA.PARTS[k].includes(p)&&N.animals[o]);});N.parts3.forEach(([k,p,q],i)=>{need8('two.'+(i+1));assert.ok(NA.PARTS[k].includes(p)&&NA.PARTS[k].includes(q));});
+ for(const[k,f]of Object.entries(N.eats)){need8('yum.'+k);assert.ok(NA.foods.includes(f)&&N.kind[k]);}
+ N.eat1.forEach(k=>need8('food.'+N.eats[k]));N.eat2.forEach(([k,f],i)=>{need8('want.'+(i+1));assert.ok(N.eats[k]&&N.foods[f]);});N.eat3.forEach((k,i)=>{need8('clue.'+(i+1));assert.ok(N.eats[k]);});
+ N.book.forEach(b=>{['ask.','says.','rhyme.'].forEach(x=>need8(x+b.p));need8('it.'+b.k);assert.ok(NA.places.includes(b.p)&&N.soundsLike.some(g=>g.includes(b.k)));});
+ console.log(`PASS: lesson 8 has ${N.sounds.length} sounds, all rounds and pictures complete.`);
 }
 execFileSync(process.execPath,[path.join(root,'scripts/sounds-list.cjs'),'--check'],{stdio:'inherit'});
-console.log(`PASS: lesson 1 has ${D.sounds.length} sounds, all rounds and pictures complete, sounds.txt up to date.`);
+console.log(`PASS: lesson 4 has ${D.sounds.length} sounds, all rounds and pictures complete, sounds.txt up to date.`);

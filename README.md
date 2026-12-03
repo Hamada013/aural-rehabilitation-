@@ -19,18 +19,36 @@ The home page is a road map for the kid playing. Each lesson is a stop on the ro
 
 A goal's status comes from the stations listed with it in `assets/lessons.js`: *done* when each of them has scored at least 80% correct the first time, *needs support* when it is still under 60% after two tries (or the last try was under 50%), otherwise *working on now*.
 
+## Arabic and English
+
+The whole app (dashboard, report, lessons and games) works in Arabic (default, right to left) or English (left to right). The globe button in the top bar, the side list or the report switches language; the choice is saved on the device. UI words live in `assets/i18n.js`; lesson content has an English twin next to each Arabic field (`text`/`textEn`, `name`/`nameEn`, `lines`/`linesEn`, `title`/`titleEn`). English recordings go in `sounds/en/<number>.m4a`.
+
+## Parents' guides
+
+Every station has an ⓘ button with a guide for parents for each level: what the child is learning, how to play it at home, examples of what to say, and a tip. It can be shared through the phone's share sheet or WhatsApp. Content: `lessons/NN-name/guides.js`.
+
+## Design rules
+
+No emoji anywhere in the interface: icons are simple line drawings (`I.icon(name)` in `assets/i18n.js`), and kid profile pictures are drawn animal faces (`I.avatar(id)`).
+
 ## Lessons
 
 | # | Lesson | Folder |
 |---|--------|--------|
-| 1 | بيتي (My house) | `lessons/01-my-house/` |
-| 2 | مطبخي (My kitchen) | `lessons/02-my-kitchen/` |
+| 1 | روتين اليوم (Daily routines) | `lessons/01-routines/` |
+| 2 | الفوضى (Mess) | `lessons/02-mess/` |
+| 3 | يلّا نتحرّك (Let’s move) | `lessons/03-move/` |
+| 4 | بيتي (My house) | `lessons/04-my-house/` |
+| 5 | مطبخي (My kitchen) | `lessons/05-my-kitchen/` |
+| 6 | مواصلات (Transport) | `lessons/06-transport/` |
+| 7 | الباصات (Buses) | `lessons/07-buses/` |
+| 8 | الحيوانات (Animals) | `lessons/08-animals/` |
 
 Each lesson folder holds `index.html`, `lesson.css`, `data.js` (all words, rounds and sound list), `art.js` (original SVG pictures), `game.js` and `cover.svg`. Pieces every lesson shares live in `assets/kit.js`: the therapist rating sheet, the book page flip, swipe, and the star burst.
 
 All games are made for touch screens first (iPad, phone), and every station must fit the screen on a phone, an iPad, a landscape phone and a 13" laptop.
 
-### Lesson 1 · بيتي
+### Lesson 4 · بيتي
 
 Four stations, each at three levels (1, 2 or 3 pieces of information to listen for):
 
@@ -39,9 +57,9 @@ Four stations, each at three levels (1, 2 or 3 pieces of information to listen f
 3. **وين بيروح؟** — find the object heard, then match it to its place.
 4. **قصة بيتي** — read-along book that turns its pages like a real book (tap the arrow or swipe right); the therapist taps the tick when the child repeats; Level 3 adds a question per page.
 
-### Lesson 2 · مطبخي
+### Lesson 5 · مطبخي
 
-Lesson 2 reuses lesson 1's styles (`../01-my-house/lesson.css`) and people drawings (`../01-my-house/art.js`).
+Lesson 5 reuses lesson 4's styles (`../04-my-house/lesson.css`) and people drawings (`../04-my-house/art.js`).
 
 1. **أغراض المطبخ** — a board of kitchen things. L1: «معي كوباية» (I have a cup); the hidden card turns over and lands on the same picture («متل بعض!» same!). L2: pick your favourite colour of buttons, then hear two things and put a button on each. L3: find the thing from what it's used for.
 2. **قصة البسكوتات** — the cookie book, with page flips. L1: find the boy or the girl on the cover and repeat a word per page. L2: find the next page number to turn the page. L3: «before / after» questions. The last page is a game: catch the running cookies.
@@ -58,7 +76,7 @@ After editing a lesson's `data.js`, run `node scripts/sounds-list.cjs` to rewrit
 
 ## Adding a lesson
 
-1. Copy the structure of `lessons/02-my-kitchen/` (it is the most complete). In its `game.js`, set `LID` to the new lesson's id. Add the lesson to `scripts/cover.cjs` and run `node scripts/cover.cjs` to make its `cover.svg` (a single `<svg>`, so every browser and dev server shows it).
+1. Copy the structure of `lessons/05-my-kitchen/` (it is the most complete). In its `game.js`, set `LID` to the new lesson's id. Add the lesson to `scripts/cover.cjs` and run `node scripts/cover.cjs` to make its `cover.svg` (a single `<svg>`, so every browser and dev server shows it).
 2. Add an entry to `assets/lessons.js`: stations (the same ids as its `data.js`), goals with the stations each goal is measured by, cover and tint.
 3. Add the lesson's files to `SHELL` in `sw.js` and bump `VERSION`.
 
@@ -66,6 +84,47 @@ After editing a lesson's `data.js`, run `node scripts/sounds-list.cjs` to rewrit
 
 - `node tests/check.cjs` — stands alone, manifest, lessons and offline files.
 - `node tests/lessons.cjs` — every round's sounds and pictures exist in both lessons; `sounds.txt` is up to date.
-- `APP_PLAYWRIGHT=/path/to/node_modules/playwright node tests/browser.cjs` — plays every station of both lessons (every level on the phone) on phone, iPad, landscape phone and a 13" laptop, and checks each station fits the screen (`APP_ENGINE=webkit` for Safari's engine). Screens go to `output/screens/`.
+- `APP_PLAYWRIGHT=/path/to/node_modules/playwright node tests/browser.cjs` — plays every station of every lesson at every level on phone, iPad, landscape phone and laptop, and checks that it fits and is saved. `APP_LESSON=08-animals`, `APP_ONLY=phone`, `APP_ENGINE=webkit`, `APP_LANG=en` narrow or change the run. Screens go to `output/screens/`.
 
 The font is Baloo Bhaijaan 2 (SIL Open Font License), stored in `assets/fonts/` so it works offline.
+
+### Lesson 6 · مواصلات
+
+1. **صندوق البريد** — L1: hear a play sound and a vehicle («بيب بيب… سيارة») and post the card into its slot. L2/L3 (Go Fish): «عندك القطار والسفينة؟» — find the card with the two or three vehicles heard.
+2. **نرتّب** — sort animals and transport onto two mats. L1 one word; L2 three clues («حيوان… بيعيش بالمزرعة… عنده بقع»); L3 barrier game on a 3×3 grid («حطّ القطار بالنص، بالصف التحتاني»).
+3. **وين بتروح؟** — a landscape with road, sky, sea, lake, track and bridge; the vehicle drives, flies or sails to the place tapped. L1 vehicle, L2 vehicle + place, L3 a short story and a question (who / which vehicle / where).
+4. **الطريق للدكّان** — a book: the girl travels from an island to the shop; the child picks her vehicle for each part (L1 one of two, L2 two in order with «وبعدين», L3 three in order).
+
+### Lesson 7 · الباصات
+
+1. **نبني الباص** — an empty bus with dashed spaces; drag the part heard onto it (L1 one part, L2 two parts). L3: seat the passenger heard in a three-part description («البنت يلّي شعرها أصفر ولابسة كنزة حمرا»). The finished bus drives away.
+2. **دواليب الباص** — the bus song as a book (our own Syrian words to the well-known tune); each picture moves (wheels spin, doors open, wipers swish). L1 which part was the verse about; L2 the part, then what it does; L3 «شو غنّينا قبل…؟».
+3. **بطاقات الباصات** — wide puzzle cards: the matching half flies into the empty slot. L1 colour; L2 number + colour («تلات باصات حمر»); L3 part + number + colour («دواليب باصين حمر»).
+4. **مشوار الباص** — a board through the town (school, bank, bakery, pharmacy…). L1 tap where the bus will stop; L2 pick the bus colour, then the dice number, and it hops along counting; L3 who got off, where, and why («تيتا نزلت عند الفرن لتشتري خبز»).
+
+Record the song lines (`verse.*` in `lessons/07-buses/sounds/sounds.txt`) sung to the tune.
+
+
+### Lessons 1–3 · play sounds
+
+The first three stops on the road. Four stations each, two levels (L1: hear a play sound, choose of two pictures; L2: hear
+one key word, choose of three). They unlock like every other lesson; therapist mode opens everything. A lesson a child had
+already played before they were put first (2026-12-03) stays open. Each station opens with a short coaching card for the
+parent (listening first, acoustic highlighting, wait…), and has a parents' guide (ⓘ).
+
+- روتين اليوم: snack (feed teddy), bath (animal sounds of different length and pitch), bedtime (soft «شششش» / loud «فيق!»), five little monkeys song.
+- الفوضى: playdough (long «دوووّر» / short «قص قص»), painting a face, the little cook mouse story, cleaning up («خلص»، «كمان»، «باي»).
+- يلّا نتحرّك: towers («فوق فوق» rising, on/under), vehicles and «يلّا!», walking song with body parts, actions («مين عم ينطّ؟»).
+
+One engine in `lessons/play-sounds/` (`data.js` content, `art.js` pictures, `game.js`, `guides.js`, `lesson.css`) runs all three;
+each lesson folder has its own `index.html` (`<body data-lesson="b-routines|b-mess|b-move">`), `cover.svg` and `sounds/`. Ideas follow the MED-EL Lesson Kits for Babies (01 Routines, 02 Mess,
+03 Let's Move); all words, songs, games and pictures are our own. Lines to record: each lesson's `sounds/sounds.txt`.
+
+### Lesson 8 · الحيوانات
+
+Animals are drawn in layers, so parts come off and go back on. 1 the wheel: cards are face up while the name is said, then turn over (L2 two animals or size; L3 «معي… مين معه…؟»). 2 whose piece is it (part / animal + part / animal + two parts). 3 what does it eat (food → animal; animal + food, some funny on purpose so the child listens; three clues). 4 who is hiding, a book with our own Arabic rhymes (L3 finds the rhyme; choices never rhyme with each other).
+
+## Recording list (PDF)
+
+`recordings.pdf` lists every line to record in every lesson (Arabic, English, file name, a tick when the file exists).
+Rebuild after adding a lesson or recordings: `node scripts/sounds-list.cjs && NODE_PATH=../vocabulary-builder/node_modules node scripts/recording-pdf.cjs`.
