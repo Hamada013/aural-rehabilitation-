@@ -1,0 +1,122 @@
+Sounds for lesson 16-birds · spoken: Syrian (written text in the app: standard Arabic)
+Record each Syrian line as sounds/sy/<number>.m4a (a girl line: <number>f.m4a); the English line goes in sounds/en/<number>.m4a. Missing files use the device voice until you add them.
+Columns: file, spoken line, English, use, written line.
+
+1.m4a	أهلاً! اليوم رح نلعب مع العصافير.	Hello! Today we’ll play with the birds.	(Start)	أهلاً! اليوم سنلعب مع الطيور.
+2.m4a	اسمع منيح.	Listen carefully.	(Before each station)	اسمع جيداً.
+2f.m4a	اسمعي منيح.		(for a girl)	اسمعي جيداً.
+3.m4a	برافو!	Well done!	(Station done)	رائع!
+4.m4a	اسمع كمان مرة.	Listen again.	(After a wrong choice)	اسمع مرة أخرى.
+4f.m4a	اسمعي كمان مرة.		(for a girl)	اسمعي مرة أخرى.
+5.m4a	خلصنا! شاطر كتير.	All done! Great job.	(Lesson done)	انتهينا! عمل رائع.
+5f.m4a	خلصنا! شاطرة كتير.		(for a girl)	انتهينا! عمل رائع.
+6.m4a	يلا نغنّي مع العصافير عالغصن.	Let’s sing with the birds on the branch.	(Song · intro)	هيا نغنّي مع العصافير على الغصن.
+7.m4a	يلا نركّب عصفور.	Let’s make a bird.	(Make a bird · intro)	هيا نركّب عصفوراً.
+8.m4a	العصفور جوعان. يلا نطعميه.	The bird is hungry. Let’s feed it.	(Hungry bird · intro)	العصفور جائع. هيا نطعمه.
+9.m4a	اسمع مع العصفور الصغير.	Listen with the little bird.	(Listen, little bird · intro)	اسمع مع العصفور الصغير.
+9f.m4a	اسمعي مع العصفور الصغير.		(for a girl)	اسمعي مع العصفور الصغير.
+10.m4a	عصافير عالغصن، عم تغنّي وتغنّي!	Birds on the branch, singing and singing!	(Song · the first line (sing it))	عصافير على الغصن، تغنّي وتغنّي!
+11.m4a	طار العصفور… الأحمر!	Away flew… the red bird!	(Song · L1 (sing it))	طار العصفور… الأحمر!
+12.m4a	طار العصفور… الأزرق!	Away flew… the blue bird!	(Song · L1 (sing it))	طار العصفور… الأزرق!
+13.m4a	طار العصفور… الأصفر!	Away flew… the yellow bird!	(Song · L1 (sing it))	طار العصفور… الأصفر!
+14.m4a	طار العصفور… الأخضر!	Away flew… the green bird!	(Song · L1 (sing it))	طار العصفور… الأخضر!
+15.m4a	العصفور الأحمر عم يطير لبعيد.	The red bird flies away.	(Song · L2)	العصفور الأحمر يطير بعيداً.
+16.m4a	العصفور الأزرق عم يرجع عالغصن.	The blue bird comes back to the branch.	(Song · L2)	العصفور الأزرق يعود إلى الغصن.
+17.m4a	العصفور الأصفر عم يطير لبعيد.	The yellow bird flies away.	(Song · L2)	العصفور الأصفر يطير بعيداً.
+18.m4a	العصفور الأخضر عم يرجع عالغصن.	The green bird comes back to the branch.	(Song · L2)	العصفور الأخضر يعود إلى الغصن.
+19.m4a	العصفور الأزرق عم يطير لبعيد.	The blue bird flies away.	(Song · L2)	العصفور الأزرق يطير بعيداً.
+20.m4a	العصفور الأحمر عم يرجع عالغصن.	The red bird comes back to the branch.	(Song · L2)	العصفور الأحمر يعود إلى الغصن.
+21.m4a	طار الأحمر، وبعدين طار الأزرق، وبعدين رجع الأحمر.	Red flew, then blue flew, then red came back.	(Song · L3)	طار الأحمر، ثم طار الأزرق، ثم عاد الأحمر.
+22.m4a	طار الأصفر، وبعدين طار الأخضر، وبعدين رجع الأخضر.	Yellow flew, then green flew, then green came back.	(Song · L3)	طار الأصفر، ثم طار الأخضر، ثم عاد الأخضر.
+23.m4a	طار الأزرق، وبعدين طار الأحمر، وبعدين رجع الأزرق.	Blue flew, then red flew, then blue came back.	(Song · L3)	طار الأزرق، ثم طار الأحمر، ثم عاد الأزرق.
+24.m4a	طار الأخضر، وبعدين طار الأصفر، وبعدين رجع الأصفر.	Green flew, then yellow flew, then yellow came back.	(Song · L3)	طار الأخضر، ثم طار الأصفر، ثم عاد الأصفر.
+25.m4a	طار الأحمر، وبعدين طار الأخضر، وبعدين رجع الأخضر.	Red flew, then green flew, then green came back.	(Song · L3)	طار الأحمر، ثم طار الأخضر، ثم عاد الأخضر.
+26.m4a	رجعو العصافير عالغصن!	The birds are back on the branch!	(Song · after each)	عادت العصافير إلى الغصن!
+27.m4a	ركّب… الراس.	Put on… the head.	(Make a bird · L1)	ركّب… الرأس.
+27f.m4a	ركّبي… الراس.		(for a girl)	ركّبي… الرأس.
+28.m4a	ركّب… الديل.	Put on… the tail.	(Make a bird · L1)	ركّب… الذيل.
+28f.m4a	ركّبي… الديل.		(for a girl)	ركّبي… الذيل.
+29.m4a	ركّب… الجناح.	Put on… the wing.	(Make a bird · L1)	ركّب… الجناح.
+29f.m4a	ركّبي… الجناح.		(for a girl)	ركّبي… الجناح.
+30.m4a	ركّب… المنقار.	Put on… the beak.	(Make a bird · L1)	ركّب… المنقار.
+30f.m4a	ركّبي… المنقار.		(for a girl)	ركّبي… المنقار.
+31.m4a	ركّب… الرجلين.	Put on… the legs.	(Make a bird · L1)	ركّب… الرجلين.
+31f.m4a	ركّبي… الرجلين.		(for a girl)	ركّبي… الرجلين.
+32.m4a	ركّب الديل الأحمر.	Put on the red tail.	(Make a bird · L2)	ركّب الذيل الأحمر.
+32f.m4a	ركّبي الديل الأحمر.		(for a girl)	ركّبي الذيل الأحمر.
+33.m4a	ركّب الجناح الأصفر.	Put on the yellow wing.	(Make a bird · L2)	ركّب الجناح الأصفر.
+33f.m4a	ركّبي الجناح الأصفر.		(for a girl)	ركّبي الجناح الأصفر.
+34.m4a	ركّب الديل الأخضر.	Put on the green tail.	(Make a bird · L2)	ركّب الذيل الأخضر.
+34f.m4a	ركّبي الديل الأخضر.		(for a girl)	ركّبي الذيل الأخضر.
+35.m4a	ركّب الجناح الأحمر.	Put on the red wing.	(Make a bird · L2)	ركّب الجناح الأحمر.
+35f.m4a	ركّبي الجناح الأحمر.		(for a girl)	ركّبي الجناح الأحمر.
+36.m4a	ركّب الديل الأصفر.	Put on the yellow tail.	(Make a bird · L2)	ركّب الذيل الأصفر.
+36f.m4a	ركّبي الديل الأصفر.		(for a girl)	ركّبي الذيل الأصفر.
+37.m4a	ركّب الجناح الأخضر.	Put on the green wing.	(Make a bird · L2)	ركّب الجناح الأخضر.
+37f.m4a	ركّبي الجناح الأخضر.		(for a girl)	ركّبي الجناح الأخضر.
+38.m4a	ركّب الديل الأحمر الطويل.	Put on the long red tail.	(Make a bird · L3)	ركّب الذيل الأحمر الطويل.
+38f.m4a	ركّبي الديل الأحمر الطويل.		(for a girl)	ركّبي الذيل الأحمر الطويل.
+39.m4a	ركّب الجناح الأصفر الصغير.	Put on the small yellow wing.	(Make a bird · L3)	ركّب الجناح الأصفر الصغير.
+39f.m4a	ركّبي الجناح الأصفر الصغير.		(for a girl)	ركّبي الجناح الأصفر الصغير.
+40.m4a	ركّب الديل الأخضر القصير.	Put on the short green tail.	(Make a bird · L3)	ركّب الذيل الأخضر القصير.
+40f.m4a	ركّبي الديل الأخضر القصير.		(for a girl)	ركّبي الذيل الأخضر القصير.
+41.m4a	ركّب الجناح الأحمر الكبير.	Put on the big red wing.	(Make a bird · L3)	ركّب الجناح الأحمر الكبير.
+41f.m4a	ركّبي الجناح الأحمر الكبير.		(for a girl)	ركّبي الجناح الأحمر الكبير.
+42.m4a	ركّب الديل الأصفر الطويل.	Put on the long yellow tail.	(Make a bird · L3)	ركّب الذيل الأصفر الطويل.
+42f.m4a	ركّبي الديل الأصفر الطويل.		(for a girl)	ركّبي الذيل الأصفر الطويل.
+43.m4a	ركّب الجناح الأخضر الصغير.	Put on the small green wing.	(Make a bird · L3)	ركّب الجناح الأخضر الصغير.
+43f.m4a	ركّبي الجناح الأخضر الصغير.		(for a girl)	ركّبي الجناح الأخضر الصغير.
+44.m4a	زق زق! أنا العصفور.	Tweet tweet! I’m the bird.	(Make a bird · when it is finished)	زق زق! أنا العصفور.
+45.m4a	العصفور بدّو… الدودة.	The bird wants… the worm.	(Hungry bird · L1)	العصفور يريد… الدودة.
+46.m4a	العصفور بدّو… النحلة.	The bird wants… the bee.	(Hungry bird · L1)	العصفور يريد… النحلة.
+47.m4a	العصفور بدّو… الفراشة.	The bird wants… the butterfly.	(Hungry bird · L1)	العصفور يريد… الفراشة.
+48.m4a	العصفور بدّو… النملة.	The bird wants… the ant.	(Hungry bird · L1)	العصفور يريد… النملة.
+49.m4a	العصفور بدّو… الدعسوقة.	The bird wants… the ladybird.	(Hungry bird · L1)	العصفور يريد… الدعسوقة.
+50.m4a	العصفور بدّو… اليرقة.	The bird wants… the caterpillar.	(Hungry bird · L1)	العصفور يريد… اليرقة.
+51.m4a	العصفور بدّو… الدبانة.	The bird wants… the fly.	(Hungry bird · L1)	العصفور يريد… الذبابة.
+52.m4a	العصفور بدّو… الجرادة.	The bird wants… the grasshopper.	(Hungry bird · L1)	العصفور يريد… الجرادة.
+53.m4a	العصفور بدّو نملتين.	The bird wants two ants.	(Hungry bird · L2)	العصفور يريد نملتين.
+54.m4a	العصفور بدّو تلات دودات.	The bird wants three worms.	(Hungry bird · L2)	العصفور يريد ثلاث دودات.
+55.m4a	العصفور بدّو أربع دبانات.	The bird wants four flies.	(Hungry bird · L2)	العصفور يريد أربع ذبابات.
+56.m4a	العصفور بدّو يرقتين.	The bird wants two caterpillars.	(Hungry bird · L2)	العصفور يريد يرقتين.
+57.m4a	العصفور بدّو خمس دعسوقات.	The bird wants five ladybirds.	(Hungry bird · L2)	العصفور يريد خمس دعسوقات.
+58.m4a	العصفور بدّو تلات نحلات.	The bird wants three bees.	(Hungry bird · L2)	العصفور يريد ثلاث نحلات.
+59.m4a	العصفور بدّو تلات فراشات زرق.	The bird wants three blue butterflies.	(Hungry bird · L3)	العصفور يريد ثلاث فراشات زرقاء.
+60.m4a	العصفور بدّو دودتين خضر.	The bird wants two green worms.	(Hungry bird · L3)	العصفور يريد دودتين خضراوين.
+61.m4a	العصفور بدّو أربع دعسوقات صفر.	The bird wants four yellow ladybirds.	(Hungry bird · L3)	العصفور يريد أربع دعسوقات صفراء.
+62.m4a	العصفور بدّو فراشتين حمر.	The bird wants two red butterflies.	(Hungry bird · L3)	العصفور يريد فراشتين حمراوين.
+63.m4a	العصفور بدّو خمس يرقات زرق.	The bird wants five blue caterpillars.	(Hungry bird · L3)	العصفور يريد خمس يرقات زرقاء.
+64.m4a	العصفور بدّو تلات دودات صفر.	The bird wants three yellow worms.	(Hungry bird · L3)	العصفور يريد ثلاث دودات صفراء.
+65.m4a	شبع العصفور، زق زق!	The bird is full, tweet tweet!	(Hungry bird · after each)	شبع العصفور، زق زق!
+66.m4a	اسمع… آآآ! هاد صوت… طيارة.	Listen… aaah! It’s… a plane.	(Listen · L1 (say the sound long and clear))	اسمع… آآآ! إنه صوت… طائرة.
+66f.m4a	اسمعي… آآآ! هاد صوت… طيارة.		(for a girl)	اسمعي… آآآ! إنه صوت… طائرة.
+67.m4a	اسمع… ووو! هاد صوت… قطار.	Listen… ooo! It’s… a train.	(Listen · L1 (say the sound long and clear))	اسمع… ووو! إنه صوت… قطار.
+67f.m4a	اسمعي… ووو! هاد صوت… قطار.		(for a girl)	اسمعي… ووو! إنه صوت… قطار.
+68.m4a	اسمع… إييي! هاد صوت… فارة.	Listen… eee! It’s… a mouse.	(Listen · L1 (say the sound long and clear))	اسمع… إييي! إنه صوت… فأر.
+68f.m4a	اسمعي… إييي! هاد صوت… فارة.		(for a girl)	اسمعي… إييي! إنه صوت… فأر.
+69.m4a	اسمع… شششش! هاد صوت… ولد نايم.	Listen… shhh! It’s… a sleeping baby.	(Listen · L1 (say the sound long and clear))	اسمع… شششش! إنه صوت… طفل نائم.
+69f.m4a	اسمعي… شششش! هاد صوت… ولد نايم.		(for a girl)	اسمعي… شششش! إنه صوت… طفل نائم.
+70.m4a	اسمع… سسسس! هاد صوت… حيّة.	Listen… sss! It’s… a snake.	(Listen · L1 (say the sound long and clear))	اسمع… سسسس! إنه صوت… أفعى.
+70f.m4a	اسمعي… سسسس! هاد صوت… حيّة.		(for a girl)	اسمعي… سسسس! إنه صوت… أفعى.
+71.m4a	اسمع… مممم! هاد صوت… بنت عم تاكل كاتو.	Listen… mmm! It’s… a girl eating a cake.	(Listen · L1 (say the sound long and clear))	اسمع… مممم! إنه صوت… بنت تأكل الكعكة.
+71f.m4a	اسمعي… مممم! هاد صوت… بنت عم تاكل كاتو.		(for a girl)	اسمعي… مممم! إنه صوت… بنت تأكل الكعكة.
+72.m4a	آآآ!	Aaah!	(Listen · the sound alone)	آآآ!
+73.m4a	ووو!	Ooo!	(Listen · the sound alone)	ووو!
+74.m4a	إييي!	Eee!	(Listen · the sound alone)	إييي!
+75.m4a	شششش!	Shhh!	(Listen · the sound alone)	شششش!
+76.m4a	سسسس!	Sss!	(Listen · the sound alone)	سسسس!
+77.m4a	مممم!	Mmm!	(Listen · the sound alone)	مممم!
+78.m4a	العصفور سمع الطيارة بالسما.	The little bird heard the plane in the sky.	(Listen · L2)	سمع العصفور الطائرة في السماء.
+79.m4a	العصفور سمع الحيّة بالعشب.	The little bird heard the snake in the grass.	(Listen · L2)	سمع العصفور الأفعى في العشب.
+80.m4a	العصفور سمع الفارة عالشجرة.	The little bird heard the mouse in the tree.	(Listen · L2)	سمع العصفور الفأر على الشجرة.
+81.m4a	العصفور سمع الفارة بالبيت.	The little bird heard the mouse in the house.	(Listen · L2)	سمع العصفور الفأر في البيت.
+82.m4a	العصفور سمع السمكة بالمي.	The little bird heard the fish in the water.	(Listen · L2)	سمع العصفور السمكة في الماء.
+83.m4a	العصفور سمع الحيّة عالشجرة.	The little bird heard the snake in the tree.	(Listen · L2)	سمع العصفور الأفعى على الشجرة.
+84.m4a	سسسس… آآآ… مممم.	sss… aaah… mmm.	(Listen · L3 (three sounds, a short pause between them))	سسسس… آآآ… مممم.
+85.m4a	شششش… إييي… ووو.	shhh… eee… ooo.	(Listen · L3 (three sounds, a short pause between them))	شششش… إييي… ووو.
+86.m4a	مممم… سسسس… شششش.	mmm… sss… shhh.	(Listen · L3 (three sounds, a short pause between them))	مممم… سسسس… شششش.
+87.m4a	ووو… شششش… آآآ.	ooo… shhh… aaah.	(Listen · L3 (three sounds, a short pause between them))	ووو… شششش… آآآ.
+88.m4a	إييي… مممم… سسسس.	eee… mmm… sss.	(Listen · L3 (three sounds, a short pause between them))	إييي… مممم… سسسس.
+89.m4a	قول شو سمعت.	Tell me what you heard.	(Listen · after each)	قل ماذا سمعت.
+89f.m4a	قولي شو سمعتي.		(for a girl)	قولي ماذا سمعتِ.
+90.m4a	ماما عم تنادي، يلا عالعشّ!	Mum is calling, back to the nest!	(Listen · the end)	ماما تنادي، هيا إلى العشّ!

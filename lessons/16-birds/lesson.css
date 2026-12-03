@@ -1,0 +1,26 @@
+/* Lesson 16 · الطيور. Builds on lesson 4's styles (../04-my-house/lesson.css): only this lesson's stations are here. */
+.hero{aspect-ratio:300/250}
+.choice.k-bug,.choice.k-hear{padding:5px}.choice.k-part{padding:10px}
+/* station 1 · branch and sky */
+.grove16{display:grid;grid-template-rows:1fr 1fr;width:100cqw;height:100cqh;border-radius:28px;overflow:hidden;background:linear-gradient(#cdeefa 0 84%,#8fd0a5 84%)}
+.air16,.wood16{display:flex;align-items:center;justify-content:center;gap:1.5cqw;min-width:0;min-height:0}.wood16{position:relative;align-items:flex-end;padding-bottom:9cqh}
+.wood16::after{content:'';position:absolute;left:0;right:0;bottom:6.5cqh;height:max(14px,3cqh);border-radius:99px;background:#a87b5a;border:2.600px solid #22445a}
+.bird16{position:relative;z-index:1;width:min(23cqw,40cqh);aspect-ratio:136/100;padding:0;border:0;background:none;border-radius:24px}.bird16>svg{width:100%;height:100%}.bird16.is-wrong{animation:shake .4s ease;filter:drop-shadow(0 0 5px #e5646e)}
+.wood16 .bird16:has(~.bird16),.wood16 .bird16{margin-bottom:-1cqh}
+.bird16.away16{animation:away16 .42s ease-in forwards}.bird16.down16{animation:down16 .42s ease-in forwards}.air16 .bird16>svg{animation:bob16 1.2s ease-in-out infinite}
+@container stage (max-aspect-ratio:1/1){.air16,.wood16{gap:0}.air16 .bird16{width:min(32cqw,30cqh)}.wood16 .bird16{width:24.5cqw}}
+/* station 2 · the bird */
+.make16{display:grid;place-items:center;width:100cqw;height:100cqh}.make16>svg{width:min(100cqw,134cqh);height:min(100cqh,75cqw);min-width:0;min-height:0}.make16 .new{animation:pop16 .45s cubic-bezier(.3,1.5,.6,1) both;transform-box:fill-box;transform-origin:center}.make16.go>svg{animation:hop16 .45s ease-in-out 3}
+/* station 3 · hungry bird */
+.nest16{position:relative;display:grid;place-items:center;width:100cqw;height:100cqh;border-radius:28px;background:linear-gradient(#e3f2fb 80%,#8fd0a5 80%)}.chick16{display:grid;width:min(90cqw,120cqh);aspect-ratio:140/104}.chick16>svg{width:100%;height:100%;min-width:0;min-height:0}.chick16.glad{animation:hop16 .4s ease-in-out 3}
+.bite16{position:absolute;left:4%;top:8%;width:min(26cqw,34cqh);aspect-ratio:1;pointer-events:none}.bite16>svg{width:100%;height:100%}.bite16.go{animation:bite16 .65s ease-in forwards}
+/* station 4 · sounds */
+.hear16{display:flex;align-items:center;justify-content:center;gap:4cqw;width:100cqw;height:100cqh}.perch16{flex:none;display:grid;width:min(40cqw,86cqh);aspect-ratio:136/100}.perch16>svg{width:100%;height:100%;animation:bob16 1.6s ease-in-out infinite}
+.pods16{display:flex;gap:2cqw}.pod16{display:grid;place-items:center;width:min(40cqw,80cqh);aspect-ratio:1;padding:8px;border:3px dashed #c9dbe8;border-radius:28px;background:#fff}.n3 .pod16{width:min(18cqw,60cqh)}.n3 .perch16{width:min(34cqw,80cqh)}.pod16 b{font-size:clamp(2rem,12cqmin,5rem);color:#a9cfe2}.pod16.full{border-style:solid;border-color:#8fd0a5;animation:pop16 .4s ease-out}.pod16>svg{width:100%;height:100%;min-width:0;min-height:0}
+@container stage (max-aspect-ratio:1/1){.hear16{flex-direction:column;gap:3cqh}.perch16,.n3 .perch16{width:min(70cqw,50cqh)}.pod16{width:min(60cqw,44cqh)}.n3 .pod16{width:min(30cqw,36cqh)}}
+.quad16{display:grid;grid-template-columns:repeat(2,min(48cqw,62cqh));grid-auto-rows:min(37cqw,48cqh);align-content:center;justify-content:center;gap:10px;width:100cqw;height:100cqh}
+.tile16{display:grid;min-width:0;min-height:0;padding:5px;border:3px solid #dceaf4;border-radius:24px;background:#fff}.tile16>svg{width:100%;height:100%;min-width:0;min-height:0}.stage.choose .tile16{border-color:#b9dcc6}.tile16.is-wrong{animation:shake .4s ease;border-color:var(--bad)}.tile16.right16{border-color:var(--ok);background:#f0fbf4;box-shadow:0 0 0 4px #c7edd7;animation:hop .45s ease}
+@container stage (max-aspect-ratio:1/1){.quad16{grid-template-columns:min(96cqw,30cqh);grid-auto-rows:min(72cqw,23.5cqh);gap:6px}}
+@container stage (max-aspect-ratio:1/1) and (min-width:340px){.quad16{grid-template-columns:repeat(2,min(48.5cqw,48cqh));grid-auto-rows:min(38cqw,48cqh)}}
+@keyframes away16{to{transform:translateY(-120%) scale(.8);opacity:0}}@keyframes down16{to{transform:translateY(120%) scale(.8);opacity:0}}@keyframes bob16{50%{transform:translateY(-5%)}}@keyframes pop16{from{transform:scale(.3);opacity:.2}}@keyframes hop16{50%{transform:translateY(-6%)}}@keyframes bite16{70%{opacity:1}to{transform:translate(60%,90%) scale(.25);opacity:0}}
+@media (prefers-reduced-motion:reduce){.air16 .bird16>svg,.perch16>svg,.make16 .new,.make16.go>svg,.chick16.glad,.pod16.full{animation:none}}

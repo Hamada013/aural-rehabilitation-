@@ -50,6 +50,7 @@ No emoji anywhere in the interface: icons are simple line drawings (`I.icon(name
 | 13 | فواكه وخضار (Fruit and vegetables) | `lessons/13-fruits/` |
 | 14 | حديقة الحيوان (The zoo) | `lessons/14-zoo/` |
 | 15 | القرود (Monkeys) | `lessons/15-monkeys/` |
+| 16 | الطيور (Birds) | `lessons/16-birds/` |
 
 Each lesson folder holds `index.html`, `lesson.css`, `data.js` (all words, rounds and sound list), `art.js` (original SVG pictures), `game.js` and `cover.svg`. Pieces every lesson shares live in `assets/kit.js`: the therapist rating sheet, the book page flip, swipe, and the star burst.
 
@@ -158,6 +159,10 @@ Animals are drawn in layers, so parts come off and go back on. 1 the wheel: card
 ### Lesson 15 · القرود
 
 1 make a monkey (part / size + part / before and after with three parts), 2 monkey cards (verb / verb + object / one or many + verb + object), 3 our own counting song book (how many / colour + action / three colours in order), 4 where is it hiding (furniture / on, under, behind + furniture / how many + animal + place).
+
+### Lesson 16 · الطيور
+
+1 our own bird song (which bird / flies away or comes back + which / two fly, one comes back), 2 make a bird (part / colour + part / colour + size + part), 3 hungry bird (insect / how many + insect / how many + insect + colour), 4 listen, little bird: the Ling six sounds (sound + its name / thing + place / three sounds alone in order).
 
 ## Recording list (PDF)
 
