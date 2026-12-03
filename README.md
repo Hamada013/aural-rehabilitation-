@@ -153,3 +153,7 @@ Animals are drawn in layers, so parts come off and go back on. 1 the wheel: card
 
 `recordings.pdf` lists every line to record in every lesson (Arabic, English, file name, a tick when the file exists).
 Rebuild after adding a lesson or recordings: `node scripts/sounds-list.cjs && NODE_PATH=../vocabulary-builder/node_modules node scripts/recording-pdf.cjs`.
+
+### Changing lines (review page)
+
+Open `recordings.html` (Live Server), type next to a line, then «حفظ ملف التعديلات» and send the JSON file. Each change names the lesson folder, line number, the text before, and the new spoken line (`assets/dialects/sy.js`; `f` lines: its `girl` part), written text (`data.js` + `assets/girl-lines.js`) or a note.

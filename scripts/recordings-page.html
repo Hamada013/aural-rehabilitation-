@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>مراجعة الجمل</title><link rel="icon" href="icons/logo.svg">
+<!-- Made by scripts/recording-pdf.cjs from scripts/recordings-page.html: do not edit recordings.html by hand. -->
+<style>
+@font-face{font-family:Baloo;src:url("assets/fonts/baloo-bhaijaan-2-arabic.woff2")}
+*{box-sizing:border-box}body{margin:0;background:#f4f8fb;color:#22445a;font:17px/1.6 Baloo,"Geeza Pro",system-ui,sans-serif}
+header{position:sticky;top:0;z-index:2;padding:12px 18px;background:#fff;border-bottom:1px solid #dbe7ee;box-shadow:0 4px 14px #22445a14}
+.bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;max-width:1200px;margin:auto}h1{font-size:1.25rem;margin:0}
+.saved{color:#1f6b4a;font-size:.95rem;min-width:130px}
+button,.file{font:inherit;min-height:46px;padding:4px 16px;border:1.5px solid #c9dbe8;border-radius:14px;background:#fff;color:#22445a;cursor:pointer}
+.main{background:#22445a;border-color:#22445a;color:#fff;font-weight:700}.main:disabled{opacity:.4}
+button[aria-pressed=true]{background:#e4f4ee;border-color:#42a96f;font-weight:700}
+input[type=search]{font:inherit;min-height:46px;flex:1;min-width:180px;padding:4px 14px;border:1.5px solid #c9dbe8;border-radius:14px}
+:focus-visible{outline:3px solid #4f9bd9;outline-offset:1px}
+.chips{display:flex;gap:8px;overflow:auto;max-width:1200px;margin:10px auto 0;padding:2px}.chips button{white-space:nowrap;flex:none}
+main{max-width:1200px;margin:16px auto 60px;padding:0 14px}.how{background:#e9f3fb;border-radius:16px;padding:10px 16px;margin:0 0 14px}
+h2{margin:18px 0 8px;font-size:1.15rem}
+.row{display:grid;grid-template-columns:52px 1fr 1fr;gap:12px;align-items:start;margin-bottom:10px;padding:12px;background:#fff;border:1.5px solid #dbe7ee;border-radius:16px}
+.row.f{background:#fdf4f7}.row.changed{border-color:#f0a92e;box-shadow:0 0 0 3px #f6c94c44}
+.n{font-weight:800;text-align:center}.sy{font-size:1.15rem;font-weight:700}.sub{display:block;color:#587082;font-size:.92rem}.sub b{font-weight:600}.en{direction:ltr;text-align:right}
+.edit{display:grid;grid-template-columns:1fr 1fr;gap:8px}.edit label:first-child{grid-column:1/-1}label{font-size:.85rem;color:#587082;display:block}
+textarea{display:block;width:100%;min-height:48px;font:inherit;font-size:1.05rem;padding:8px 12px;border:1.5px solid #c9dbe8;border-radius:12px;resize:vertical;background:#fffdf7;color:#22445a;field-sizing:content}
+textarea:not(:placeholder-shown){border-color:#f0a92e;background:#fff8e3}
+.warn{color:#a34a1e;font-size:.85rem}
+@media(max-width:720px){.row{grid-template-columns:40px 1fr}.edit{grid-column:1/-1}}
+</style></head><body>
+<header><div class="bar"><h1>مراجعة الجمل</h1><span class="saved" id="saved" role="status"></span>
+<button class="main" id="save" type="button">حفظ ملف التعديلات</button><button id="copy" type="button">نسخ التعديلات</button><label class="file" style="display:inline-flex;align-items:center;color:inherit;font-size:1rem">فتح ملف محفوظ<input id="open" type="file" accept=".json" style="position:absolute;width:1px;height:1px;opacity:0"></label>
+<button id="only" type="button" aria-pressed="false">المعدّلة فقط</button><input id="q" type="search" placeholder="ابحث عن كلمة في كل الدروس" aria-label="بحث"></div>
+<nav class="chips" id="chips" aria-label="الدروس"></nav></header>
+<main><p class="how">اكتب بجانب الجملة فقط إذا أردت تغييرها، واترك الباقي فارغاً. الكتابة تُحفَظ وحدها في هذا المتصفح. عندما تنتهي اضغط <b>حفظ ملف التعديلات</b> ثم أرسل الملف إلى Claude.</p><div id="list"></div></main>
+<script>
+const DATA=/*DATA*/[];
+const KEY='aural:recording-changes',$=id=>document.getElementById(id),esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+let ch={};try{ch=JSON.parse(localStorage.getItem(KEY))||{};}catch{}
+const all=DATA.flatMap(s=>s.lines.map(l=>({...l,d:s.d,title:s.title,id:s.d+'/'+l.n}))),by=Object.fromEntries(all.map(l=>[l.id,l]));
+// a change already made in the app disappears from the list
+for(const[id,c]of Object.entries(ch)){const l=by[id];if(!l)continue;if(c.spoken&&c.spoken.trim()===l.ar)delete c.spoken;if(c.written&&c.written.trim()===l.msa)delete c.written;if(!c.spoken&&!c.written&&!c.note)delete ch[id];}
+let cur=DATA[0].d,only=false;
+const isIn=c=>c&&(c.spoken||c.written||c.note),list=()=>Object.entries(ch).filter(([,c])=>isIn(c));
+let t;function store(){let ok=true;try{localStorage.setItem(KEY,JSON.stringify(ch));}catch{ok=false;}const n=list().length;$('saved').textContent=ok?(n?`محفوظ · ${n.toLocaleString('ar-EG')} تعديل`:'لا تعديلات بعد'):'لم يُحفَظ! احفظ الملف الآن';$('save').disabled=$('copy').disabled=!n;chips();}
+function chips(){$('chips').innerHTML=DATA.map((s,i)=>{const k=s.lines.filter(l=>isIn(ch[s.d+'/'+l.n])).length;return`<button type="button" data-d="${s.d}" aria-pressed="${s.d===cur&&!only&&!$('q').value.trim()}">${(i+1).toLocaleString('ar-EG')} · ${esc(s.title)}${k?` (${k.toLocaleString('ar-EG')})`:''}</button>`;}).join('');}
+const norm=s=>String(s||'').replace(/[ً-ْـ]/g,'').replace(/[أإآ]/g,'ا').toLowerCase();
+function row(l){const c=ch[l.id]||{},f=/f$/.test(l.n);
+ const moved=c.was&&c.was!==l.ar;
+ return`<div class="row${f?' f':''}${isIn(c)?' changed':''}" data-id="${l.id}"><div class="n">${l.n}</div><div><span class="sy">${esc(l.ar)}</span>${f?'<span class="sub">للبنت</span>':''}<span class="sub"><b>المكتوب:</b> ${esc(l.msa)}</span><span class="sub en">${esc(l.en)}</span>${l.use?`<span class="sub en">${esc(l.use)}</span>`:''}${moved?`<span class="warn">تغيّر الأصل بعد تعديلك. كان: ${esc(c.was)}</span>`:''}</div>
+ <div class="edit">${[['spoken','الجملة المسجّلة الجديدة (سوري)'],['written','النص المكتوب الجديد (فصحى)'],['note','ملاحظة لـ Claude']].map(([k,t])=>`<label>${t}<textarea rows="1" dir="auto" data-k="${k}" placeholder=" ">${esc(c[k])}</textarea></label>`).join('')}</div></div>`;}
+function render(){const q=norm($('q').value.trim());let L=all;if(q)L=L.filter(l=>norm([l.ar,l.msa,l.en].join(' ')).includes(q));else if(!only)L=L.filter(l=>l.d===cur);if(only)L=L.filter(l=>isIn(ch[l.id]));
+ const more=L.length>300;let last='';$('list').innerHTML=L.slice(0,300).map(l=>(l.title!==last?`<h2>${esc(last=l.title)}</h2>`:'')+row(l)).join('')+(more?'<p>النتائج كثيرة، اكتب كلمة أطول.</p>':'')||'<p>لا يوجد شيء هنا.</p>';chips();}
+$('list').addEventListener('input',e=>{const a=e.target;if(!a.dataset.k)return;const r=a.closest('.row'),id=r.dataset.id,c=ch[id]||(ch[id]={});if(a.value.trim()){c[a.dataset.k]=a.value;c.was=c.was||by[id].ar;c.wasWritten=c.wasWritten||by[id].msa;}else delete c[a.dataset.k];if(!isIn(c))delete ch[id];r.classList.toggle('changed',isIn(ch[id])||false);clearTimeout(t);t=setTimeout(store,150);});
+addEventListener('pagehide',store);
+$('chips').addEventListener('click',e=>{const b=e.target.closest('[data-d]');if(!b)return;cur=b.dataset.d;only=false;$('only').setAttribute('aria-pressed',false);$('q').value='';render();scrollTo(0,0);});
+$('only').onclick=()=>{only=!only;$('only').setAttribute('aria-pressed',only);render();};
+$('q').oninput=render;
+const out=()=>({type:'aural-recording-changes',date:new Date().toISOString(),count:list().length,changes:list().map(([id,c])=>{const l=by[id];return{lesson:id.split('/')[0],line:id.split('/')[1],spokenBefore:c.was,writtenBefore:c.wasWritten,...(c.spoken?{spoken:c.spoken.trim()}:{}),...(c.written?{written:c.written.trim()}:{}),...(c.note?{note:c.note.trim()}:{}),...(l?{}:{missing:true})};})});
+$('save').onclick=()=>{store();const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(out(),null,1)],{type:'application/json'}));a.download=`recording-changes-${new Date().toISOString().slice(0,10)}.json`;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),3000);};
+$('copy').onclick=async()=>{const x=JSON.stringify(out(),null,1);try{await navigator.clipboard.writeText(x);$('saved').textContent='نُسخت التعديلات';}catch{$('saved').textContent='لم تُنسَخ، استعمل حفظ الملف';}};
+// opening a saved file adds its changes; what is typed here is kept when both changed the same line
+$('open').onchange=async e=>{try{const o=JSON.parse(await e.target.files[0].text());if(o.type!=='aural-recording-changes')throw 0;for(const c of o.changes){const id=c.lesson+'/'+c.line;ch[id]={spoken:c.spoken,written:c.written,note:c.note,was:c.spokenBefore,wasWritten:c.writtenBefore,...(ch[id]||{})};}store();render();}catch{$('saved').textContent='هذا ليس ملف تعديلات';}e.target.value='';};
+store();render();
+</script></body></html>

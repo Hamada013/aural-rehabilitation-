@@ -1,4 +1,4 @@
-// Builds recordings.pdf: every lesson's lines to record (from lessons/*/sounds/sounds.txt), one section per lesson, with a
+// Builds recordings.pdf and recordings.html (the review page, where changes are typed): every lesson's lines to record (from lessons/*/sounds/sounds.txt), one section per lesson, with a
 // tick for lines already recorded (the .m4a exists). Run again after adding a lesson or recording files:
 //   node scripts/sounds-list.cjs && NODE_PATH=<folder with node_modules/playwright> node scripts/recording-pdf.cjs
 const fs=require('node:fs'),path=require('node:path');
@@ -47,12 +47,14 @@ ${s.lines.map(l=>`<tr${/f$/.test(l.n)?' class="f"':''}><td class="n">${l.n}</td>
 </tbody></table>`).join('')}
 </body></html>`;
 // recordings.pdf.hash remembers which lines the PDF was made from: --check (run by tests/check.cjs) fails when it is old.
-const hash=require('node:crypto').createHash('sha1').update(JSON.stringify(sections)).digest('hex'),stamp=path.join(root,'scripts/recordings.pdf.hash');
+const hash=require('node:crypto').createHash('sha1').update(JSON.stringify(sections)+fs.readFileSync(path.join(root,'scripts/recordings-page.html'),'utf8')).digest('hex'),stamp=path.join(root,'scripts/recordings.pdf.hash');
 if(process.argv.includes('--check')){
- const ok=fs.existsSync(path.join(root,'recordings.pdf'))&&fs.existsSync(stamp)&&fs.readFileSync(stamp,'utf8').trim()===hash;
+ const ok=fs.existsSync(path.join(root,'recordings.pdf'))&&fs.existsSync(path.join(root,'recordings.html'))&&fs.existsSync(stamp)&&fs.readFileSync(stamp,'utf8').trim()===hash;
  if(!ok)console.error('recordings.pdf is out of date: NODE_PATH=../vocabulary-builder/node_modules node scripts/recording-pdf.cjs');
  process.exit(ok?0:1);
 }
+// recordings.html: the same lines with empty boxes to type changes.
+fs.writeFileSync(path.join(root,'recordings.html'),fs.readFileSync(path.join(root,'scripts/recordings-page.html'),'utf8').replace('/*DATA*/[]',()=>JSON.stringify(sections).replace(/</g,'\\u003c')));
 (async()=>{
  const {chromium}=require('playwright');
  const b=await chromium.launch(),p=await b.newPage();
