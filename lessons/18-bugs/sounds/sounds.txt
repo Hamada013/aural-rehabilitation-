@@ -1,0 +1,120 @@
+Sounds for lesson 18-bugs · spoken: Syrian (written text in the app: standard Arabic)
+Record each Syrian line as sounds/sy/<number>.m4a (a girl line: <number>f.m4a); the English line goes in sounds/en/<number>.m4a. Missing files use the device voice until you add them.
+Columns: file, spoken line, English, use, written line.
+
+1.m4a	أهلاً! اليوم رح نلعب مع الحشرات.	Hello! Today we’ll play with bugs.	(Start)	أهلاً! اليوم سنلعب مع الحشرات.
+2.m4a	اسمع منيح.	Listen carefully.	(Before each station)	اسمع جيداً.
+2f.m4a	اسمعي منيح.		(for a girl)	اسمعي جيداً.
+3.m4a	برافو!	Well done!	(Station done)	رائع!
+4.m4a	اسمع كمان مرة.	Listen again.	(After a wrong choice)	اسمع مرة أخرى.
+4f.m4a	اسمعي كمان مرة.		(for a girl)	اسمعي مرة أخرى.
+5.m4a	خلصنا! شاطر كتير.	All done! Great job.	(Lesson done)	انتهينا! عمل رائع.
+5f.m4a	خلصنا! شاطرة كتير.		(for a girl)	انتهينا! عمل رائع.
+6.m4a	يلا نلعب لوح الحشرات.	Let’s play bug bingo.	(Bug board · intro)	هيا نلعب لوح الحشرات.
+7.m4a	لمين هالقطعة؟ يلا نعرف.	Whose part is this? Let’s find out.	(Parts · intro)	لمن هذا الجزء؟ هيا نعرف.
+8.m4a	يلا نغنّي غنية العنكبوت الصغير.	Let’s sing the little spider’s song.	(Spider · intro)	هيا نغنّي أغنية العنكبوت الصغير.
+9.m4a	وين الحشرة؟ يلا ندوّر.	Where is the bug? Let’s look.	(Box and basket · intro)	أين الحشرة؟ هيا نبحث.
+10.m4a	وين… النحلة؟	Where is… the bee?	(Bug board · L1)	أين… النحلة؟
+11.m4a	وين… الحلزون؟	Where is… the snail?	(Bug board · L1)	أين… الحلزون؟
+12.m4a	وين… الجرادة؟	Where is… the grasshopper?	(Bug board · L1)	أين… الجرادة؟
+13.m4a	وين… النملة؟	Where is… the ant?	(Bug board · L1)	أين… النملة؟
+14.m4a	وين… العقرب؟	Where is… the scorpion?	(Bug board · L1)	أين… العقرب؟
+15.m4a	وين… الدودة؟	Where is… the worm?	(Bug board · L1)	أين… الدودة؟
+16.m4a	وين الفراشة الصفرا؟	Where is the yellow butterfly?	(Bug board · L2)	أين الفراشة الصفراء؟
+17.m4a	وين الدعسوقة الحمرا؟	Where is the red ladybird?	(Bug board · L2)	أين الدعسوقة الحمراء؟
+18.m4a	وين اليرقة الخضرا؟	Where is the green caterpillar?	(Bug board · L2)	أين اليرقة الخضراء؟
+19.m4a	وين الفراشة الحمرا؟	Where is the red butterfly?	(Bug board · L2)	أين الفراشة الحمراء؟
+20.m4a	وين الخنفسة الزرقا؟	Where is the blue beetle?	(Bug board · L2)	أين الخنفساء الزرقاء؟
+21.m4a	وين الدعسوقة الصفرا؟	Where is the yellow ladybird?	(Bug board · L2)	أين الدعسوقة الصفراء؟
+22.m4a	وين فراشتين صفر؟	Where are two yellow butterflies?	(Bug board · L3)	أين فراشتان صفراوان؟
+23.m4a	وين تلات دعسوقات حمر؟	Where are three red ladybirds?	(Bug board · L3)	أين ثلاث دعسوقات حمراء؟
+24.m4a	وين تلات فراشات حمر؟	Where are three red butterflies?	(Bug board · L3)	أين ثلاث فراشات حمراء؟
+25.m4a	وين خنفستين زرق؟	Where are two blue beetles?	(Bug board · L3)	أين خنفساوان زرقاوان؟
+26.m4a	وين تلات فراشات صفر؟	Where are three yellow butterflies?	(Bug board · L3)	أين ثلاث فراشات صفراء؟
+27.m4a	وين دعسوقتين حمر؟	Where are two red ladybirds?	(Bug board · L3)	أين دعسوقتان حمراوان؟
+28.m4a	انتبه! لا تلمسها!	Look out! Don’t touch!	(Bug board · after the bee or the scorpion)	انتبه! لا تلمسها!
+28f.m4a	انتبهي! لا تلمسيها!		(for a girl)	انتبهي! لا تلمسيها!
+29.m4a	خلص اللوح!	The board is full!	(Bug board · the end)	اكتمل اللوح!
+30.m4a	دوّر على… القوقعة.	Find… the shell.	(Parts · L1)	ابحث عن… القوقعة.
+30f.m4a	دوّري على… القوقعة.		(for a girl)	ابحثي عن… القوقعة.
+31.m4a	دوّر على… الديل.	Find… the tail.	(Parts · L1)	ابحث عن… الذيل.
+31f.m4a	دوّري على… الديل.		(for a girl)	ابحثي عن… الذيل.
+32.m4a	دوّر على… الجناح.	Find… the wing.	(Parts · L1)	ابحث عن… الجناح.
+32f.m4a	دوّري على… الجناح.		(for a girl)	ابحثي عن… الجناح.
+33.m4a	دوّر على… الرجل.	Find… the leg.	(Parts · L1)	ابحث عن… الرجل.
+33f.m4a	دوّري على… الرجل.		(for a girl)	ابحثي عن… الرجل.
+34.m4a	دوّر على… الراس.	Find… the head.	(Parts · L1)	ابحث عن… الرأس.
+34f.m4a	دوّري على… الراس.		(for a girl)	ابحثي عن… الرأس.
+35.m4a	دوّر على… الضهر.	Find… the back.	(Parts · L1)	ابحث عن… الظهر.
+35f.m4a	دوّري على… الضهر.		(for a girl)	ابحثي عن… الظهر.
+36.m4a	دوّر على جناح النحلة.	Find the bee’s wing.	(Parts · L2)	ابحث عن جناح النحلة.
+36f.m4a	دوّري على جناح النحلة.		(for a girl)	ابحثي عن جناح النحلة.
+37.m4a	دوّر على راس الدبانة.	Find the fly’s head.	(Parts · L2)	ابحث عن رأس الذبابة.
+37f.m4a	دوّري على راس الدبانة.		(for a girl)	ابحثي عن رأس الذبابة.
+38.m4a	دوّر على رجل النملة.	Find the ant’s leg.	(Parts · L2)	ابحث عن رجل النملة.
+38f.m4a	دوّري على رجل النملة.		(for a girl)	ابحثي عن رجل النملة.
+39.m4a	دوّر على راس الجرادة.	Find the grasshopper’s head.	(Parts · L2)	ابحث عن رأس الجرادة.
+39f.m4a	دوّري على راس الجرادة.		(for a girl)	ابحثي عن رأس الجرادة.
+40.m4a	دوّر على ضهر الدعسوقة.	Find the ladybird’s back.	(Parts · L2)	ابحث عن ظهر الدعسوقة.
+40f.m4a	دوّري على ضهر الدعسوقة.		(for a girl)	ابحثي عن ظهر الدعسوقة.
+41.m4a	دوّر على راس الحلزون.	Find the snail’s head.	(Parts · L2)	ابحث عن رأس الحلزون.
+41f.m4a	دوّري على راس الحلزون.		(for a girl)	ابحثي عن رأس الحلزون.
+42.m4a	مدوّرة، ولونها برتقاني، وفيها خطّ ملتفّ.	It is round, it is orange, and it has a curly line.	(Parts · L3)	مدوّرة، ولونها برتقالي، وفيها خطّ ملتفّ.
+43.m4a	لونه أحمر، ومدوّر، وعليه نقط سود.	It is red, it is round, and it has black spots.	(Parts · L3)	لونه أحمر، ومدوّر، وعليه نقاط سوداء.
+44.m4a	رقيق، ولونه أبيض، وتحته خطوط صفر.	It is thin, it is white, and there are yellow stripes under it.	(Parts · L3)	رقيق، ولونه أبيض، وتحته خطوط صفراء.
+45.m4a	طويل، ولونه أحمر، وبآخره شوكة.	It is long, it is red, and it has a sting at the end.	(Parts · L3)	طويل، ولونه أحمر، وفي آخره شوكة.
+46.m4a	لونه أخضر، وفيه عينتين، وإلو تمّ عم يضحك.	It is green, it has two eyes, and a smiling mouth.	(Parts · L3)	لونه أخضر، وفيه عينان، وله فم يضحك.
+47.m4a	طويلة، ورفيعة، ولونها أخضر.	It is long, it is thin, and it is green.	(Parts · L3)	طويلة، ورفيعة، ولونها أخضر.
+48.m4a	هاد من… الحلزون!	It’s from… the snail!	(Parts · after each)	هذا من… الحلزون!
+49.m4a	هاد من… العقرب!	It’s from… the scorpion!	(Parts · after each)	هذا من… العقرب!
+50.m4a	هاد من… الفراشة!	It’s from… the butterfly!	(Parts · after each)	هذا من… الفراشة!
+51.m4a	هاد من… الجرادة!	It’s from… the grasshopper!	(Parts · after each)	هذا من… الجرادة!
+52.m4a	هاد من… اليرقة!	It’s from… the caterpillar!	(Parts · after each)	هذا من… اليرقة!
+53.m4a	هاد من… الدعسوقة!	It’s from… the ladybird!	(Parts · after each)	هذا من… الدعسوقة!
+54.m4a	هاد من… النحلة!	It’s from… the bee!	(Parts · after each)	هذا من… النحلة!
+55.m4a	هاد من… الدبانة!	It’s from… the fly!	(Parts · after each)	هذا من… الذبابة!
+56.m4a	هاد من… النملة!	It’s from… the ant!	(Parts · after each)	هذا من… النملة!
+57.m4a	طلع العنكبوت عالحيط!	The spider climbed the wall!	(Spider · L1 (sing it))	تسلّق العنكبوت الحائط!
+58.m4a	نزل المطر!	Down came the rain!	(Spider · L1 (sing it))	نزل المطر!
+59.m4a	وقع العنكبوت!	The spider fell!	(Spider · L1 (sing it))	وقع العنكبوت!
+60.m4a	طلعت الشمس!	Out came the sun!	(Spider · L1 (sing it))	طلعت الشمس!
+61.m4a	عمل بيته!	It spun its web!	(Spider · L1 (sing it))	نسج بيته!
+62.m4a	نام العنكبوت!	The spider slept!	(Spider · L1 (sing it))	نام العنكبوت!
+63.m4a	نزل المطر، وخاف العنكبوت.	Down came the rain, and it was scared.	(Spider · L2)	نزل المطر، فخاف العنكبوت.
+64.m4a	وقع العنكبوت، وزعل.	The spider fell, and it was sad.	(Spider · L2)	وقع العنكبوت، فحزن.
+65.m4a	طلعت الشمس، وانبسط العنكبوت.	Out came the sun, and it was happy.	(Spider · L2)	طلعت الشمس، ففرح العنكبوت.
+66.m4a	نزل المطر، وزعل العنكبوت.	Down came the rain, and it was sad.	(Spider · L2)	نزل المطر، فحزن العنكبوت.
+67.m4a	عمل بيته، وانبسط.	It spun its web, and it was happy.	(Spider · L2)	نسج بيته، ففرح.
+68.m4a	وقع العنكبوت، وخاف.	The spider fell, and it was scared.	(Spider · L2)	وقع العنكبوت، فخاف.
+69.m4a	أول شي طلع العنكبوت عالحيط، وبعدين نزل المطر، وبالآخر وقع العنكبوت.	First the spider climbed the wall, then down came the rain, and last the spider fell.	(Spider · L3)	أولاً تسلّق العنكبوت الحائط، ثم نزل المطر، وفي النهاية وقع العنكبوت.
+70.m4a	أول شي نزل المطر، وبعدين طلعت الشمس، وبالآخر عمل بيته.	First down came the rain, then out came the sun, and last it spun its web.	(Spider · L3)	أولاً نزل المطر، ثم طلعت الشمس، وفي النهاية نسج بيته.
+71.m4a	أول شي وقع العنكبوت، وبعدين طلعت الشمس، وبالآخر طلع العنكبوت عالحيط.	First the spider fell, then out came the sun, and last the spider climbed the wall.	(Spider · L3)	أولاً وقع العنكبوت، ثم طلعت الشمس، وفي النهاية تسلّق العنكبوت الحائط.
+72.m4a	أول شي طلعت الشمس، وبعدين عمل بيته، وبالآخر نام العنكبوت.	First out came the sun, then it spun its web, and last the spider slept.	(Spider · L3)	أولاً طلعت الشمس، ثم نسج بيته، وفي النهاية نام العنكبوت.
+73.m4a	أول شي نزل المطر، وبعدين وقع العنكبوت، وبالآخر طلعت الشمس.	First down came the rain, then the spider fell, and last out came the sun.	(Spider · L3)	أولاً نزل المطر، ثم وقع العنكبوت، وفي النهاية طلعت الشمس.
+74.m4a	يا عنكبوت يا صغير، لا تيأس وجرّب من جديد!	Little spider, don’t give up, try again!	(Spider · the end (sing it))	يا عنكبوت يا صغير، لا تيأس وحاول من جديد!
+75.m4a	كيف حسّ العنكبوت؟	How did the spider feel?	(Spider · L2)	كيف شعر العنكبوت؟
+76.m4a	الفراشة… جوّا الصندوق.	The butterfly is… in the box.	(Box and basket · L1 (stress the place word))	الفراشة… في الصندوق.
+77.m4a	الفراشة… تحت الصندوق.	The butterfly is… under the box.	(Box and basket · L1 (stress the place word))	الفراشة… تحت الصندوق.
+78.m4a	الفراشة… فوق السلّة.	The butterfly is… on the basket.	(Box and basket · L1 (stress the place word))	الفراشة… على السلّة.
+79.m4a	الفراشة… جنب الصندوق.	The butterfly is… beside the box.	(Box and basket · L1 (stress the place word))	الفراشة… بجانب الصندوق.
+80.m4a	العنكبوت… جوّا السلّة.	The spider is… in the basket.	(Box and basket · L1 (stress the place word))	العنكبوت… في السلّة.
+81.m4a	العنكبوت… تحت السلّة.	The spider is… under the basket.	(Box and basket · L1 (stress the place word))	العنكبوت… تحت السلّة.
+82.m4a	الفراشة جوّا السلّة.	The butterfly is in the basket.	(Box and basket · L2)	الفراشة في السلّة.
+83.m4a	الفراشة فوق الصندوق.	The butterfly is on the box.	(Box and basket · L2)	الفراشة على الصندوق.
+84.m4a	الفراشة تحت السلّة.	The butterfly is under the basket.	(Box and basket · L2)	الفراشة تحت السلّة.
+85.m4a	الفراشة جنب الصندوق.	The butterfly is beside the box.	(Box and basket · L2)	الفراشة بجانب الصندوق.
+86.m4a	الفراشة جوّا الصندوق.	The butterfly is in the box.	(Box and basket · L2)	الفراشة في الصندوق.
+87.m4a	الفراشة جنب السلّة.	The butterfly is beside the basket.	(Box and basket · L2)	الفراشة بجانب السلّة.
+88.m4a	معك العنكبوت جوّا الصندوق؟	Do you have the spider in the box?	(Box and basket · L3)	هل عندك العنكبوت في الصندوق؟
+88f.m4a	معِك العنكبوت جوّا الصندوق؟		(for a girl)	هل عندكِ العنكبوت في الصندوق؟
+89.m4a	معك الفراشة فوق السلّة؟	Do you have the butterfly on the basket?	(Box and basket · L3)	هل عندك الفراشة على السلّة؟
+89f.m4a	معِك الفراشة فوق السلّة؟		(for a girl)	هل عندكِ الفراشة على السلّة؟
+90.m4a	معك الدعسوقة تحت الصندوق؟	Do you have the ladybird under the box?	(Box and basket · L3)	هل عندك الدعسوقة تحت الصندوق؟
+90f.m4a	معِك الدعسوقة تحت الصندوق؟		(for a girl)	هل عندكِ الدعسوقة تحت الصندوق؟
+91.m4a	معك الحلزون جنب السلّة؟	Do you have the snail beside the basket?	(Box and basket · L3)	هل عندك الحلزون بجانب السلّة؟
+91f.m4a	معِك الحلزون جنب السلّة؟		(for a girl)	هل عندكِ الحلزون بجانب السلّة؟
+92.m4a	معك العنكبوت فوق الصندوق؟	Do you have the spider on the box?	(Box and basket · L3)	هل عندك العنكبوت على الصندوق؟
+92f.m4a	معِك العنكبوت فوق الصندوق؟		(for a girl)	هل عندكِ العنكبوت على الصندوق؟
+93.m4a	معك الفراشة جوّا السلّة؟	Do you have the butterfly in the basket?	(Box and basket · L3)	هل عندك الفراشة في السلّة؟
+93f.m4a	معِك الفراشة جوّا السلّة؟		(for a girl)	هل عندكِ الفراشة في السلّة؟
+94.m4a	لقينا الكرت!	We found the card!	(Box and basket · after each)	وجدنا البطاقة!

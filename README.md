@@ -52,6 +52,7 @@ No emoji anywhere in the interface: icons are simple line drawings (`I.icon(name
 | 15 | القرود (Monkeys) | `lessons/15-monkeys/` |
 | 16 | الطيور (Birds) | `lessons/16-birds/` |
 | 17 | الطبيعة (Nature) | `lessons/17-nature/` |
+| 18 | الحشرات (Bugs) | `lessons/18-bugs/` |
 
 Each lesson folder holds `index.html`, `lesson.css`, `data.js` (all words, rounds and sound list), `art.js` (original SVG pictures), `game.js` and `cover.svg`. Pieces every lesson shares live in `assets/kit.js`: the therapist rating sheet, the book page flip, swipe, and the star burst.
 
@@ -168,6 +169,10 @@ Animals are drawn in layers, so parts come off and go back on. 1 the wheel: card
 ### Lesson 17 · الطبيعة
 
 1 who has (thing / how many + thing / answer the question, one or many), 2 the walk (place / movement + place / movement + behind, in front, beside + place), 3 senses in nature (thing / sense + thing / thing + can + cannot), 4 my collection book (thing / thing + look / how many + thing + look). Movements are drawn by lesson 10's art.js, senses by lesson 11's.
+
+### Lesson 18 · الحشرات
+
+1 bug board (bug / colour + bug / how many + colour + bug), 2 whose part, close-ups (part / part + bug / three clues), 3 the little spider, our own song book (what happened / what happened + feeling / three events in order), 4 box and basket (in, on, under, beside / + container / bug + place + container).
 
 ## Recording list (PDF)
 
