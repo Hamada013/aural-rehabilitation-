@@ -8,6 +8,9 @@
    Therapist mode (one switch per device, behind a code on the dashboard) opens every lesson and level, and adds a rating per goal (20/40/60/80%) after each station; a rating wins over
    the scores: 80% = done, 20–40% = hard, 60% = now. */
 (()=>{
+// While the app is being built every lesson and level is open to everyone (2026-12-03, the user's request).
+// Before publishing set this to false: the unlocking rules above come back.
+const OPEN_ALL=true;
 const KEY='aural:v2',OLD={'my-house':'aural:my-house'},PASS=80,HARD=60,LOW=50,LOG=400;
 /* Since 2026-11-24 the kids live in the shared accounts format used by every app (VB-MAPP-style window, the
    children's dashboard): localStorage 'aural-rehabilitation-children-v1' = {schema:1, active, children, deletedChildren},
@@ -86,7 +89,9 @@ const S={
  log:(kidId=db.current)=>db.log[kidId]||[],
 
  levelDone(lessonId,level,kidId=db.current){const l=def(lessonId);return !!l&&l.stations.every(s=>S.station(lessonId,level,s.id,kidId).tries>0);},
- unlocked(lessonId,level=1,kidId=db.current){
+ unlocked(lessonId,level=1,kidId=db.current){return OPEN_ALL||S.earned(lessonId,level,kidId);},
+ // The real rule; it still decides what to play next, the plan and the goals.
+ earned(lessonId,level=1,kidId=db.current){
   if(db.therapist)return true;
   if(level>1)return S.levelDone(lessonId,level-1,kidId);
   // A lesson the child has already played stays open (the order changed on 2026-12-03: three lessons were put first).
@@ -100,13 +105,13 @@ const S={
  rate(lessonId,level,goal,pct,kidId=db.current){const i=def(lessonId)?.goals?.[level]?.items.indexOf(goal);if(!(i>=0))return;const r=S.lesson(lessonId,kidId).rate;if(pct==null)delete r[`${level}.${i}`];else r[`${level}.${i}`]={pct,t:Date.now()};write();},
  // Where the child is now: the lesson, level and station to play next. A last play under PASS% stays the current one.
  now(kidId=db.current){
-  const road=all().filter(l=>S.unlocked(l.id,1,kidId)),levels=l=>Array.from({length:l.levels||3},(_,i)=>i+1);
+  const road=all().filter(l=>S.earned(l.id,1,kidId)),levels=l=>Array.from({length:l.levels||3},(_,i)=>i+1);
   const at=(l,v,s)=>({lesson:l,level:v,station:s});
   const last=(db.log[kidId]||[]).at(-1),ll=last&&def(last.l);
   if(ll&&last.pct<PASS&&ll.stations.some(s=>s.id===last.s))return at(ll,last.v,ll.stations.find(s=>s.id===last.s));
   // keep to the lesson being played while it has an open level left, else the first unfinished one on the road
   const order=ll?[ll,...road.filter(l=>l!==ll)]:road;
-  for(const l of order)for(const v of levels(l))if(S.unlocked(l.id,v,kidId)){const s=l.stations.find(x=>!S.station(l.id,v,x.id,kidId).tries);if(s)return at(l,v,s);}
+  for(const l of order)for(const v of levels(l))if(S.earned(l.id,v,kidId)){const s=l.stations.find(x=>!S.station(l.id,v,x.id,kidId).tries);if(s)return at(l,v,s);}
   const l=road.at(-1);return l?at(l,1,l.stations[0]):null;
  },
  // The intervention plan fills itself: the goals of every level the child has started, and of the current one.
@@ -130,7 +135,7 @@ const S={
   newPlans[kidId]={childName:c.name,therapist:'',start:new Date().toISOString().slice(0,10),...old,goals:[...(old.goals||[]),...add],auto:[...auto],updated:old.updated||null};write();
  },
  goalStatus(lessonId,level,goal,kidId=db.current){
-  if(!S.unlocked(lessonId,level,kidId))return'later';
+  if(!S.earned(lessonId,level,kidId))return'later';
   // newest wins: a therapist rating holds until the goal's stations are played again (talking goals: always the rating)
   const ids=goal.stations||def(lessonId).stations.map(s=>s.id),lastPlay=Math.max(0,...ids.map(s=>S.station(lessonId,level,s,kidId).last));
   const r=S.rating(lessonId,level,goal,kidId);if(r&&(goal.speak||r.t>=lastPlay))return r.pct>=80?'done':r.pct<=40?'hard':'now';

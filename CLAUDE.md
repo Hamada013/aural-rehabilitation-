@@ -30,6 +30,7 @@ To build a new lesson from a therapy kit PDF, use the `new-lesson` skill (`.clau
   A round has `say:[sound keys]` and `steps:[{where:'tray'|'stage', kind, options, answer | answers | taps, only, say}]`.
 - Sounds: every key in `data.js` `sounds` → `sounds/sy/<n>.m4a` (English `sounds/en/`); missing files fall back to the device's Arabic voice, then a caption.
   After editing `data.js`, run `node scripts/sounds-list.cjs`. Keep numbers stable once recorded.
+- **Building now: `OPEN_ALL=true` in `assets/store.js` opens every lesson and level (user's request, 2026-12-03). Set it to false before publishing.**
 - Unlocking: finishing a level (every station played) opens the next level; finishing L1 of a lesson opens L1 of the next.
   Therapist mode (side list switch, code `013`) opens everything and shows 20/40/60/80% goal ratings after each station.
 - Goal status: from the goal's stations' first-try scores (done ≥80%, hard <60% after 2 tries), but a therapist rating wins.

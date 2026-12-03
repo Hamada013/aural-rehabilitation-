@@ -1,0 +1,118 @@
+Sounds for lesson 12-food · spoken: Syrian (written text in the app: standard Arabic)
+Record each Syrian line as sounds/sy/<number>.m4a (a girl line: <number>f.m4a); the English line goes in sounds/en/<number>.m4a. Missing files use the device voice until you add them.
+Columns: file, spoken line, English, use, written line.
+
+1.m4a	أهلاً! اليوم رح نلعب مع الأكل.	Hello! Today we’ll play with food.	(Start)	أهلاً! اليوم سنلعب مع الطعام.
+2.m4a	اسمع منيح.	Listen carefully.	(Before each station)	اسمع جيداً.
+2f.m4a	اسمعي منيح.		(for a girl)	اسمعي جيداً.
+3.m4a	برافو!	Well done!	(Station done)	رائع!
+4.m4a	اسمع كمان مرة.	Listen again.	(After a wrong choice)	اسمع مرة أخرى.
+4f.m4a	اسمعي كمان مرة.		(for a girl)	اسمعي مرة أخرى.
+5.m4a	خلصنا! شاطر كتير.	All done! Great job.	(Lesson done)	انتهينا! عمل رائع.
+5f.m4a	خلصنا! شاطرة كتير.		(for a girl)	انتهينا! عمل رائع.
+6.m4a	يلا نعرف شو بيحبّ سامي.	Let’s find out what Sami likes.	(I like it · intro)	هيا نعرف ماذا يحبّ سامي.
+7.m4a	يلا نفتح الورقة ونعرف شو رح ناكل.	Let’s open the paper and see what we’ll eat.	(What will you eat · intro)	هيا نفتح الورقة ونعرف ماذا سنأكل.
+8.m4a	يلا نحضّر الأكل.	Let’s get the food ready.	(Make a plate · intro)	هيا نحضّر الطعام.
+9.m4a	يلا نقرا كتاب الأكل.	Let’s read the food book.	(Food book · intro)	هيا نقرأ كتاب الطعام.
+10.m4a	هاد أكل سامي… الموزة.	This is Sami’s food… the banana.	(I like it · L1)	هذا طعام سامي… الموزة.
+11.m4a	هاد أكل سامي… السمكة.	This is Sami’s food… the fish.	(I like it · L1)	هذا طعام سامي… السمكة.
+12.m4a	هاد أكل سامي… الكاتو.	This is Sami’s food… the cake.	(I like it · L1)	هذا طعام سامي… الكعكة.
+13.m4a	هاد أكل سامي… الجزرة.	This is Sami’s food… the carrot.	(I like it · L1)	هذا طعام سامي… الجزرة.
+14.m4a	هاد أكل سامي… الجبنة.	This is Sami’s food… the cheese.	(I like it · L1)	هذا طعام سامي… الجبن.
+15.m4a	هاد أكل سامي… البيضة.	This is Sami’s food… the egg.	(I like it · L1)	هذا طعام سامي… البيضة.
+16.m4a	هاد… بحبّو.	This one… I like it.	(I like it · L1 · Sami likes it)	هذا… أحبّه.
+17.m4a	هاد… ما بحبّو.	This one… I don’t like it.	(I like it · L1 · Sami doesn’t like it)	هذا… لا أحبّه.
+18.m4a	أنا بحبّ التفاحة والجبنة.	I like the apple and the cheese.	(I like it · L2)	أنا أحبّ التفاحة والجبن.
+19.m4a	أنا ما بحبّ البيضة والسمكة.	I don’t like the egg and the fish.	(I like it · L2)	أنا لا أحبّ البيضة والسمكة.
+20.m4a	أنا بحبّ البيتزا والدرة.	I like the pizza and the corn.	(I like it · L2)	أنا أحبّ البيتزا والذرة.
+21.m4a	أنا ما بحبّ الجزرة والسلطة.	I don’t like the carrot and the salad.	(I like it · L2)	أنا لا أحبّ الجزرة والسلطة.
+22.m4a	أنا بحبّ الرز والجاج.	I like the rice and the chicken.	(I like it · L2)	أنا أحبّ الأرز والدجاج.
+23.m4a	أنا ما بحبّ الشوربة والخبز.	I don’t like the soup and the bread.	(I like it · L2)	أنا لا أحبّ الحساء والخبز.
+24.m4a	أنا بحبّ الدرة والرز، بس ما بحبّ السمكة.	I like the corn and the rice, but I don’t like the fish.	(I like it · L3)	أنا أحبّ الذرة والأرز، لكن لا أحبّ السمكة.
+25.m4a	أنا ما بحبّ الجزرة والبيضة، بس بحبّ الكاتو.	I don’t like the carrot and the egg, but I like the cake.	(I like it · L3)	أنا لا أحبّ الجزرة والبيضة، لكن أحبّ الكعكة.
+26.m4a	أنا بحبّ الموزة والخبز، بس ما بحبّ الجبنة.	I like the banana and the bread, but I don’t like the cheese.	(I like it · L3)	أنا أحبّ الموزة والخبز، لكن لا أحبّ الجبن.
+27.m4a	أنا ما بحبّ السلطة والشوربة، بس بحبّ البيتزا.	I don’t like the salad and the soup, but I like the pizza.	(I like it · L3)	أنا لا أحبّ السلطة والحساء، لكن أحبّ البيتزا.
+28.m4a	أنا بحبّ التفاحة والجاج، بس ما بحبّ البرتقانة.	I like the apple and the chicken, but I don’t like the orange.	(I like it · L3)	أنا أحبّ التفاحة والدجاج، لكن لا أحبّ البرتقالة.
+29.m4a	شو بحبّ؟	What do I like?	(I like it · L3)	ماذا أحبّ؟
+30.m4a	شو ما بحبّ؟	What don’t I like?	(I like it · L3)	ماذا لا أحبّ؟
+31.m4a	إجا وقت… الفطور.	It’s time for… breakfast.	(What will you eat · L1)	حان وقت… الفطور.
+32.m4a	إجا وقت… الغدا.	It’s time for… lunch.	(What will you eat · L1)	حان وقت… الغداء.
+33.m4a	إجا وقت… التصبيرة.	It’s time for… a snack.	(What will you eat · L1)	حان وقت… الوجبة الخفيفة.
+34.m4a	إجا وقت… العشا.	It’s time for… dinner.	(What will you eat · L1)	حان وقت… العشاء.
+35.m4a	رح تاكل… البيضة.	You will eat… the egg.	(What will you eat · L1)	ستأكل… البيضة.
+35f.m4a	رح تاكلي… البيضة.		(for a girl)	ستأكلين… البيضة.
+36.m4a	رح تاكل… الجاج.	You will eat… the chicken.	(What will you eat · L1)	ستأكل… الدجاج.
+36f.m4a	رح تاكلي… الجاج.		(for a girl)	ستأكلين… الدجاج.
+37.m4a	رح تاكل… الشوربة.	You will eat… the soup.	(What will you eat · L1)	ستأكل… الحساء.
+37f.m4a	رح تاكلي… الشوربة.		(for a girl)	ستأكلين… الحساء.
+38.m4a	رح تاكل… التفاحة.	You will eat… the apple.	(What will you eat · L1)	ستأكل… التفاحة.
+38f.m4a	رح تاكلي… التفاحة.		(for a girl)	ستأكلين… التفاحة.
+39.m4a	رح تاكل… الرز.	You will eat… the rice.	(What will you eat · L1)	ستأكل… الأرز.
+39f.m4a	رح تاكلي… الرز.		(for a girl)	ستأكلين… الأرز.
+40.m4a	رح تاكل… الجبنة.	You will eat… the cheese.	(What will you eat · L1)	ستأكل… الجبن.
+40f.m4a	رح تاكلي… الجبنة.		(for a girl)	ستأكلين… الجبن.
+41.m4a	رح تاكل الموزة وقت العشا.	You will eat the banana for dinner.	(What will you eat · L2)	ستأكل الموزة في وقت العشاء.
+41f.m4a	رح تاكلي الموزة وقت العشا.		(for a girl)	ستأكلين الموزة في وقت العشاء.
+42.m4a	رح تاكل البيتزا وقت الفطور.	You will eat the pizza for breakfast.	(What will you eat · L2)	ستأكل البيتزا في وقت الفطور.
+42f.m4a	رح تاكلي البيتزا وقت الفطور.		(for a girl)	ستأكلين البيتزا في وقت الفطور.
+43.m4a	رح تاكل السمكة وقت الغدا.	You will eat the fish for lunch.	(What will you eat · L2)	ستأكل السمكة في وقت الغداء.
+43f.m4a	رح تاكلي السمكة وقت الغدا.		(for a girl)	ستأكلين السمكة في وقت الغداء.
+44.m4a	رح تاكل الكاتو وقت التصبيرة.	You will eat the cake for a snack.	(What will you eat · L2)	ستأكل الكعكة في وقت الوجبة الخفيفة.
+44f.m4a	رح تاكلي الكاتو وقت التصبيرة.		(for a girl)	ستأكلين الكعكة في وقت الوجبة الخفيفة.
+45.m4a	رح تاكل الشوربة وقت الفطور.	You will eat the soup for breakfast.	(What will you eat · L2)	ستأكل الحساء في وقت الفطور.
+45f.m4a	رح تاكلي الشوربة وقت الفطور.		(for a girl)	ستأكلين الحساء في وقت الفطور.
+46.m4a	رح تاكل السلطة وقت العشا.	You will eat the salad for dinner.	(What will you eat · L2)	ستأكل السلطة في وقت العشاء.
+46f.m4a	رح تاكلي السلطة وقت العشا.		(for a girl)	ستأكلين السلطة في وقت العشاء.
+47.m4a	رح تاكل فاكهة طويلة وصفرا وقت الغدا.	You will eat a long yellow fruit for lunch.	(What will you eat · L3)	ستأكل فاكهة طويلة وصفراء في وقت الغداء.
+47f.m4a	رح تاكلي فاكهة طويلة وصفرا وقت الغدا.		(for a girl)	ستأكلين فاكهة طويلة وصفراء في وقت الغداء.
+48.m4a	رح تاكل فاكهة مدوّرة وحمرا وقت الفطور.	You will eat a round red fruit for breakfast.	(What will you eat · L3)	ستأكل فاكهة مدوّرة وحمراء في وقت الفطور.
+48f.m4a	رح تاكلي فاكهة مدوّرة وحمرا وقت الفطور.		(for a girl)	ستأكلين فاكهة مدوّرة وحمراء في وقت الفطور.
+49.m4a	رح تاكل خضرة طويلة وبرتقانية وقت العشا.	You will eat a long orange vegetable for dinner.	(What will you eat · L3)	ستأكل خضرة طويلة وبرتقالية في وقت العشاء.
+49f.m4a	رح تاكلي خضرة طويلة وبرتقانية وقت العشا.		(for a girl)	ستأكلين خضرة طويلة وبرتقالية في وقت العشاء.
+50.m4a	رح تاكل أكلة سخنة مناكلها بالمعلقة وقت العشا.	You will eat something hot we eat with a spoon for dinner.	(What will you eat · L3)	ستأكل طعاماً ساخناً نأكله بالملعقة في وقت العشاء.
+50f.m4a	رح تاكلي أكلة سخنة مناكلها بالمعلقة وقت العشا.		(for a girl)	ستأكلين طعاماً ساخناً نأكله بالملعقة في وقت العشاء.
+51.m4a	رح تاكل أكلة بيضا ونصّها أصفر وقت الفطور.	You will eat something white with a yellow middle for breakfast.	(What will you eat · L3)	ستأكل طعاماً أبيض ووسطه أصفر في وقت الفطور.
+51f.m4a	رح تاكلي أكلة بيضا ونصّها أصفر وقت الفطور.		(for a girl)	ستأكلين طعاماً أبيض ووسطه أصفر في وقت الفطور.
+52.m4a	رح تاكل فاكهة خضرا من برّا وحمرا من جوّا وقت التصبيرة.	You will eat a fruit that is green outside and red inside for a snack.	(What will you eat · L3)	ستأكل فاكهة خضراء من الخارج وحمراء من الداخل في وقت الوجبة الخفيفة.
+52f.m4a	رح تاكلي فاكهة خضرا من برّا وحمرا من جوّا وقت التصبيرة.		(for a girl)	ستأكلين فاكهة خضراء من الخارج وحمراء من الداخل في وقت الوجبة الخفيفة.
+53.m4a	ما أطيبو!	Yummy!	(What will you eat, make a plate · after each)	ما ألذّه!
+54.m4a	حطّ عالصحن… الجبنة.	Put on the plate… the cheese.	(Make a plate · L1)	ضع على الطبق… الجبن.
+54f.m4a	حطّي عالصحن… الجبنة.		(for a girl)	ضعي على الطبق… الجبن.
+55.m4a	خود… المعلقة.	Take… the spoon.	(Make a plate · L1)	خذ… الملعقة.
+55f.m4a	خدي… المعلقة.		(for a girl)	خذي… الملعقة.
+56.m4a	حطّ عالصحن… التفاحة.	Put on the plate… the apple.	(Make a plate · L1)	ضع على الطبق… التفاحة.
+56f.m4a	حطّي عالصحن… التفاحة.		(for a girl)	ضعي على الطبق… التفاحة.
+57.m4a	خود… الشوكة.	Take… the fork.	(Make a plate · L1)	خذ… الشوكة.
+57f.m4a	خدي… الشوكة.		(for a girl)	خذي… الشوكة.
+58.m4a	حطّ عالصحن… الدرة.	Put on the plate… the corn.	(Make a plate · L1)	ضع على الطبق… الذرة.
+58f.m4a	حطّي عالصحن… الدرة.		(for a girl)	ضعي على الطبق… الذرة.
+59.m4a	خود… السكينة.	Take… the knife.	(Make a plate · L1)	خذ… السكين.
+59f.m4a	خدي… السكينة.		(for a girl)	خذي… السكين.
+60.m4a	حطّ عالصحن… الجاج.	Put on the plate… the chicken.	(Make a plate · L1)	ضع على الطبق… الدجاج.
+60f.m4a	حطّي عالصحن… الجاج.		(for a girl)	ضعي على الطبق… الدجاج.
+61.m4a	حطّ عالصحن… الرز.	Put on the plate… the rice.	(Make a plate · L1)	ضع على الطبق… الأرز.
+61f.m4a	حطّي عالصحن… الرز.		(for a girl)	ضعي على الطبق… الأرز.
+62.m4a	الصبي بدّو الدرة.	The boy wants the corn.	(Make a plate · L2)	الولد يريد الذرة.
+63.m4a	التيتا بدّها الشوربة.	Grandma wants the soup.	(Make a plate · L2)	الجدّة تريد الحساء.
+64.m4a	البنت بدّها البيتزا.	The girl wants the pizza.	(Make a plate · L2)	البنت تريد البيتزا.
+65.m4a	الجدّ بدّو السمكة.	Grandpa wants the fish.	(Make a plate · L2)	الجدّ يريد السمكة.
+66.m4a	الصبي بدّو الكاتو.	The boy wants the cake.	(Make a plate · L2)	الولد يريد الكعكة.
+67.m4a	البنت بدّها الخبز.	The girl wants the bread.	(Make a plate · L2)	البنت تريد الخبز.
+68.m4a	الجدّ بدّو الرز والجاج.	Grandpa wants the rice and the chicken.	(Make a plate · L3)	الجدّ يريد الأرز والدجاج.
+69.m4a	البنت بدّها التفاحة والجبنة.	The girl wants the apple and the cheese.	(Make a plate · L3)	البنت تريد التفاحة والجبن.
+70.m4a	الصبي بدّو البيتزا والسلطة.	The boy wants the pizza and the salad.	(Make a plate · L3)	الولد يريد البيتزا والسلطة.
+71.m4a	التيتا بدّها الخبز والبيضة.	Grandma wants the bread and the egg.	(Make a plate · L3)	الجدّة تريد الخبز والبيضة.
+72.m4a	البنت بدّها الدرة والسمكة.	The girl wants the corn and the fish.	(Make a plate · L3)	البنت تريد الذرة والسمكة.
+73.m4a	رامي عم ياكل الرز.	Rami eats the rice.	(Food book · page)	رامي يأكل الأرز.
+74.m4a	جنى عم تقضم الجبنة.	Jana nibbles the cheese.	(Food book · page)	جنى تقضم الجبن.
+75.m4a	باسم عم يعلك البيتزا.	Basem chews the pizza.	(Food book · page)	باسم يمضغ البيتزا.
+76.m4a	سلمى عم تدوق السلطة.	Salma tastes the salad.	(Food book · page)	سلمى تتذوّق السلطة.
+77.m4a	موسى عم يقشّر الموزة.	Mousa peels the banana.	(Food book · page)	موسى يقشّر الموزة.
+78.m4a	كريم عم يقسم الكاتو.	Karim shares the cake.	(Food book · page)	كريم يقسم الكعكة.
+79.m4a	شو أكل رامي؟	What did Rami eat?	(Food book · L3)	ماذا أكل رامي؟
+80.m4a	شو أكلت جنى؟	What did Jana eat?	(Food book · L3)	ماذا أكلت جنى؟
+81.m4a	شو أكل باسم؟	What did Basem eat?	(Food book · L3)	ماذا أكل باسم؟
+82.m4a	شو أكلت سلمى؟	What did Salma eat?	(Food book · L3)	ماذا أكلت سلمى؟
+83.m4a	شو أكل موسى؟	What did Mousa eat?	(Food book · L3)	ماذا أكل موسى؟
+84.m4a	شو أكل كريم؟	What did Karim eat?	(Food book · L3)	ماذا أكل كريم؟
+85.m4a	وين الصورة؟	Where is the picture?	(Food book · L1–L2)	أين الصورة؟

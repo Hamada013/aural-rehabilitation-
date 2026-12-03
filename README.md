@@ -46,6 +46,7 @@ No emoji anywhere in the interface: icons are simple line drawings (`I.icon(name
 | 9 | قطط وكلاب (Cats and dogs) | `lessons/09-cats-dogs/` |
 | 10 | جسمي (My body) | `lessons/10-body/` |
 | 11 | وجوه ومشاعر (Faces and feelings) | `lessons/11-faces/` |
+| 12 | طعامنا (Things we eat) | `lessons/12-food/` |
 
 Each lesson folder holds `index.html`, `lesson.css`, `data.js` (all words, rounds and sound list), `art.js` (original SVG pictures), `game.js` and `cover.svg`. Pieces every lesson shares live in `assets/kit.js`: the therapist rating sheet, the book page flip, swipe, and the star burst.
 
@@ -138,6 +139,10 @@ Animals are drawn in layers, so parts come off and go back on. 1 the wheel: card
 ### Lesson 11 · وجوه ومشاعر
 
 1 draw a face (one part / two / two and then a third), 2 the five senses (sense / sense + thing / sense + two things), 3 how do they feel (feeling / who + feeling / who + feeling + because), 4 who is it (one feature / who + feature, some with «لا» / three features).
+
+### Lesson 12 · طعامنا
+
+1 I like it (food, then like or not / two foods + like or not / two foods «لكن» a third), 2 what will you eat (meal, then food / food + meal, some funny / description + meal), 3 make a plate (food or utensil / who + food / who + two foods), 4 our own food book, each name sounds like its food (food / who + food / the page before).
 
 ## Recording list (PDF)
 

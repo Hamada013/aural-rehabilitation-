@@ -1,0 +1,35 @@
+/* Lesson 12 · طعامنا. Builds on lesson 4's styles (../04-my-house/lesson.css): only this lesson's stations are here. */
+.hero{aspect-ratio:300/250}
+.pop12{animation:pop12 .4s cubic-bezier(.3,1.5,.6,1)}
+/* station 1 · like / don't like */
+.mat12{display:grid;grid-template-columns:1fr 1fr;gap:3cqw;width:100cqw;height:100cqh}
+.side12{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:2cqh;min-width:0;min-height:0;padding:8px;border:4px solid;border-radius:28px;transition:box-shadow .3s}
+.s-yes{border-color:#8fd0a5;background:#f0fbf4}.s-no{border-color:#f2b9a5;background:#fff4ef}
+.mood12{flex:none;display:grid;width:min(38cqw,46cqh);aspect-ratio:1}.mood12>svg,.shelf12 svg{width:100%;height:100%;min-width:0;min-height:0}
+.shelf12{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;width:100%}.shelf12>span{display:grid;width:min(20cqw,36cqh);aspect-ratio:1}
+.side12.glow,.stage.choose .side12{box-shadow:0 0 0 5px #f6c94c88}.side12.is-correct{box-shadow:0 0 0 5px #42a96f66}.side12.is-wrong{animation:shake .4s ease}
+.held-row:empty{display:none}
+@container stage (max-aspect-ratio:1/1){.mood12{width:min(40cqw,34cqh)}.shelf12{flex-direction:column;align-items:center;flex-wrap:nowrap}.shelf12>span{width:min(34cqw,26cqh)}}
+/* station 2 · the folded paper */
+.paper12{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:10px;width:min(100cqw,100cqh);aspect-ratio:1}
+.flap12{display:grid;place-items:center;min-width:0;min-height:0;padding:5%;border:3px solid #dceaf4;border-radius:26px;background:#fff}.flap12>svg{width:100%;height:100%;min-width:0;min-height:0}
+.stage.choose .flap12{border-color:#8fd0a5}.flap12.is-correct{border-color:var(--ok);box-shadow:0 0 0 4px #c7edd7}.flap12.is-wrong{animation:shake .4s ease;border-color:var(--bad)}
+.heart12{position:absolute;top:50%;left:50%;display:grid;place-items:center;width:30%;aspect-ratio:1;padding:3%;border:3px dashed #a9cfe2;border-radius:50%;background:#fff;transform:translate(-50%,-50%);pointer-events:none}.heart12 b{font-size:clamp(1.8rem,10cqmin,4rem);color:#a9cfe2}.heart12>svg{width:100%;height:100%;min-width:0;min-height:0}.heart12.full{border-style:solid;border-color:#f6c94c}
+.paper12.fold .heart12{animation:beat12 .5s ease-in-out 2}
+/* station 3 · plate */
+.table12{display:flex;align-items:center;justify-content:center;gap:3cqw;width:100cqw;height:100cqh}
+.plate12{position:relative;flex:none;display:grid;width:min(70cqw,96cqh);aspect-ratio:1}.plate12>svg{width:100%;height:100%;min-width:0;min-height:0}
+.onplate12{position:absolute;top:18%;right:18%;bottom:18%;left:18%;display:flex;flex-wrap:wrap;align-content:center;justify-content:center;gap:2%}.onplate12 i{display:grid;width:32%;aspect-ratio:1}.onplate12 svg,.rack12 svg,.own12 svg{width:100%;height:100%;min-width:0;min-height:0}
+.rack12{display:flex;flex-direction:column;gap:2cqh}.rack12 i{display:grid;width:min(20cqw,28cqh);aspect-ratio:1;border:3px dashed #c9dbe8;border-radius:20px;background:#fff}.rack12 i.on{border-style:solid;border-color:#8fd0a5}
+@container stage (max-aspect-ratio:1/1){.table12{flex-direction:column;gap:2cqh}.plate12{width:min(94cqw,74cqh)}.rack12{flex-direction:row;gap:3cqw}.rack12 i{width:min(26cqw,20cqh)}}
+.guests12{display:grid;grid-template-columns:repeat(4,auto);align-content:center;justify-content:center;gap:10px;width:100cqw;height:100cqh}
+.guest12{position:relative;display:grid;width:min(23cqw,94cqh);aspect-ratio:1;align-self:start;padding:6px;border:3px solid #dceaf4;border-radius:24px;background:#fff;transition:opacity .3s}.guest12>svg{width:100%;height:100%;min-width:0;min-height:0}
+@container stage (max-aspect-ratio:2/1){.guests12{grid-template-columns:repeat(2,auto)}.guest12{width:min(47cqw,47cqh)}}
+.guest12.is-wrong{animation:shake .4s ease;border-color:var(--bad)}.guest12.chosen{border-color:var(--ok);box-shadow:0 0 0 4px #c7edd7}.picked .guest12:not(.chosen){opacity:.3}
+.own12{position:absolute;inset-block-end:-8px;inset-inline:-6px;display:flex;justify-content:space-between;gap:2%}.own12>span{display:grid;width:34%;aspect-ratio:1;padding:2%;border-radius:50%;background:#fff;border:2px solid #f6c94c}
+/* station 4 · book */
+.page-pic{display:grid;place-items:center;min-width:0}.page-pic>svg{width:100%;height:100%;min-width:0;min-height:0}
+.ask12{display:grid;place-items:center;width:100%;height:100%;min-height:120px;border-radius:12px;background:#fff4e0;color:#f08a3c}.ask12 svg{width:46%;height:46%}
+.choice.k-eater{padding:3px}
+@keyframes pop12{from{transform:scale(.3);opacity:.3}}@keyframes beat12{50%{transform:translate(-50%,-50%) scale(1.2)}}
+@media (prefers-reduced-motion:reduce){.pop12,.paper12.fold .heart12{animation:none}}
