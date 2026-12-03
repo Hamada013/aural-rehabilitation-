@@ -1,0 +1,89 @@
+Sounds for lesson 23-colours · spoken: Syrian (written text in the app: standard Arabic)
+Record each Syrian line as sounds/sy/<number>.m4a (a girl line: <number>f.m4a); the English line goes in sounds/en/<number>.m4a. Missing files use the device voice until you add them.
+Columns: file, spoken line, English, use, written line.
+
+1.m4a	أهلاً! اليوم رح نلعب بالألوان.	Hello! Today we’ll play with colours.	(Start)	أهلاً! اليوم سنلعب بالألوان.
+2.m4a	اسمع منيح.	Listen carefully.	(Before each station)	اسمع جيداً.
+2f.m4a	اسمعي منيح.		(for a girl)	اسمعي جيداً.
+3.m4a	برافو!	Well done!	(Station done)	رائع!
+4.m4a	اسمع كمان مرة.	Listen again.	(After a wrong choice)	اسمع مرة أخرى.
+4f.m4a	اسمعي كمان مرة.		(for a girl)	اسمعي مرة أخرى.
+5.m4a	خلصنا! شاطر كتير.	All done! Great job.	(Lesson done)	انتهينا! عمل رائع.
+5f.m4a	خلصنا! شاطرة كتير.		(for a girl)	انتهينا! عمل رائع.
+6.m4a	يلا نحطّ قوس قزح عالصور.	Let’s put rainbows on the pictures.	(Colour cards · intro)	هيا نضع قوس قزح على الصور.
+7.m4a	يلا نعمل قوس قزح.	Let’s make a rainbow.	(Make a rainbow · intro)	هيا نصنع قوس قزح.
+8.m4a	مين؟ وشو عم يعمل؟ ووين؟	Who? Doing what? And where?	(Colourful sentences · intro)	من؟ وماذا يفعل؟ وأين؟
+9.m4a	يلا ناكل ألوان قوس قزح.	Let’s eat the colours of the rainbow.	(Eat a rainbow · intro)	هيا نأكل ألوان قوس قزح.
+10.m4a	وين… البالون؟	Where is… the balloon?	(Colour cards · L1)	أين… البالون؟
+11.m4a	وين… السيارة؟	Where is… the car?	(Colour cards · L1)	أين… السيارة؟
+12.m4a	وين… السمكة؟	Where is… the fish?	(Colour cards · L1)	أين… السمكة؟
+13.m4a	وين… الفنجان؟	Where is… the cup?	(Colour cards · L1)	أين… الفنجان؟
+14.m4a	وين… النجمة؟	Where is… the star?	(Colour cards · L1)	أين… النجمة؟
+15.m4a	وين… الوردة؟	Where is… the flower?	(Colour cards · L1)	أين… الزهرة؟
+16.m4a	وين السيارة الحمرا؟	Where is the red car?	(Colour cards · L2)	أين السيارة الحمراء؟
+17.m4a	وين البالون الأزرق؟	Where is the blue balloon?	(Colour cards · L2)	أين البالون الأزرق؟
+18.m4a	وين الفنجان الأصفر؟	Where is the yellow cup?	(Colour cards · L2)	أين الفنجان الأصفر؟
+19.m4a	وين النجمة الخضرا؟	Where is the green star?	(Colour cards · L2)	أين النجمة الخضراء؟
+20.m4a	وين الوردة البنفسجية؟	Where is the purple flower?	(Colour cards · L2)	أين الزهرة البنفسجية؟
+21.m4a	وين السمكة البرتقانية؟	Where is the orange fish?	(Colour cards · L2)	أين السمكة البرتقالية؟
+22.m4a	وين النجمة الزرقا الكبيرة؟	Where is the big blue star?	(Colour cards · L3 (size + colour + thing))	أين النجمة الزرقاء الكبيرة؟
+23.m4a	وين البالون الأحمر الصغير؟	Where is the small red balloon?	(Colour cards · L3 (size + colour + thing))	أين البالون الأحمر الصغير؟
+24.m4a	وين الفنجان الأخضر الكبير؟	Where is the big green cup?	(Colour cards · L3 (size + colour + thing))	أين الفنجان الأخضر الكبير؟
+25.m4a	وين السيارة الصفرا الصغيرة؟	Where is the small yellow car?	(Colour cards · L3 (size + colour + thing))	أين السيارة الصفراء الصغيرة؟
+26.m4a	وين السمكة البنفسجية الكبيرة؟	Where is the big purple fish?	(Colour cards · L3 (size + colour + thing))	أين السمكة البنفسجية الكبيرة؟
+27.m4a	لوتو!	Bingo!	(Colour cards · when the card is full, and after each round of L2 and L3)	لوتو!
+28.m4a	منلزّق اللون… الأحمر.	We stick on… red.	(Make a rainbow · L1)	نلصق اللون… الأحمر.
+29.m4a	منلزّق اللون… الأزرق.	We stick on… blue.	(Make a rainbow · L1)	نلصق اللون… الأزرق.
+30.m4a	منلزّق اللون… الأصفر.	We stick on… yellow.	(Make a rainbow · L1)	نلصق اللون… الأصفر.
+31.m4a	منلزّق اللون… الأخضر.	We stick on… green.	(Make a rainbow · L1)	نلصق اللون… الأخضر.
+32.m4a	منلزّق اللون… البرتقاني.	We stick on… orange.	(Make a rainbow · L1)	نلصق اللون… البرتقالي.
+33.m4a	منلزّق اللون… البنفسجي.	We stick on… purple.	(Make a rainbow · L1)	نلصق اللون… البنفسجي.
+34.m4a	أول شي الأحمر، وتاني شي الأزرق.	First red, second blue.	(Make a rainbow · L2 (first, second))	أولاً الأحمر، وثانياً الأزرق.
+35.m4a	أول شي الأخضر، وتاني شي الأصفر.	First green, second yellow.	(Make a rainbow · L2 (first, second))	أولاً الأخضر، وثانياً الأصفر.
+36.m4a	أول شي البنفسجي، وتاني شي البرتقاني.	First purple, second orange.	(Make a rainbow · L2 (first, second))	أولاً البنفسجي، وثانياً البرتقالي.
+37.m4a	أول شي الأصفر، وتاني شي الأحمر.	First yellow, second red.	(Make a rainbow · L2 (first, second))	أولاً الأصفر، وثانياً الأحمر.
+38.m4a	أول شي الأزرق، وتاني شي البنفسجي.	First blue, second purple.	(Make a rainbow · L2 (first, second))	أولاً الأزرق، وثانياً البنفسجي.
+39.m4a	أول شي البرتقاني، وتاني شي الأخضر.	First orange, second green.	(Make a rainbow · L2 (first, second))	أولاً البرتقالي، وثانياً الأخضر.
+40.m4a	منلزّق البرتقاني بعد الأحمر وقبل الأصفر.	We stick on orange after red and before yellow.	(Make a rainbow · L3 (after and before))	نلصق البرتقالي بعد الأحمر وقبل الأصفر.
+41.m4a	منلزّق الأخضر بعد الأزرق وقبل الأحمر.	We stick on green after blue and before red.	(Make a rainbow · L3 (after and before))	نلصق الأخضر بعد الأزرق وقبل الأحمر.
+42.m4a	منلزّق الأصفر بعد البنفسجي وقبل الأزرق.	We stick on yellow after purple and before blue.	(Make a rainbow · L3 (after and before))	نلصق الأصفر بعد البنفسجي وقبل الأزرق.
+43.m4a	منلزّق الأحمر بعد الأخضر وقبل البرتقاني.	We stick on red after green and before orange.	(Make a rainbow · L3 (after and before))	نلصق الأحمر بعد الأخضر وقبل البرتقالي.
+44.m4a	منلزّق الأزرق بعد الأصفر وقبل البنفسجي.	We stick on blue after yellow and before purple.	(Make a rainbow · L3 (after and before))	نلصق الأزرق بعد الأصفر وقبل البنفسجي.
+45.m4a	قوس قزح بالعالي، يا محلا ألوانك الغوالي!	A rainbow up in the sky, its colours shining bright and high!	(Make a rainbow · the end (sing it))	قوس قزح في السماء، ألوانه حلوة وفيها ضياء!
+46.m4a	القطة… عم تنام.	The cat… is sleeping.	(Colourful sentences · L1 (listen for the doing word))	القطّة… تنام.
+47.m4a	الكلب… عم ياكل.	The dog… is eating.	(Colourful sentences · L1 (listen for the doing word))	الكلب… يأكل.
+48.m4a	الأرنب… عم ينطّ.	The rabbit… is jumping.	(Colourful sentences · L1 (listen for the doing word))	الأرنب… يقفز.
+49.m4a	الفار… عم يبكي.	The mouse… is crying.	(Colourful sentences · L1 (listen for the doing word))	الفأر… يبكي.
+50.m4a	الكلب… عم ينام.	The dog… is sleeping.	(Colourful sentences · L1 (listen for the doing word))	الكلب… ينام.
+51.m4a	القطة… عم تنطّ.	The cat… is jumping.	(Colourful sentences · L1 (listen for the doing word))	القطّة… تقفز.
+52.m4a	الأرنب عم ينام.	The rabbit is sleeping.	(Colourful sentences · L2 (who + doing what))	الأرنب ينام.
+53.m4a	القطة عم تاكل.	The cat is eating.	(Colourful sentences · L2 (who + doing what))	القطّة تأكل.
+54.m4a	الكلب عم ينطّ.	The dog is jumping.	(Colourful sentences · L2 (who + doing what))	الكلب يقفز.
+55.m4a	الفار عم ينام.	The mouse is sleeping.	(Colourful sentences · L2 (who + doing what))	الفأر ينام.
+56.m4a	القطة عم تبكي.	The cat is crying.	(Colourful sentences · L2 (who + doing what))	القطّة تبكي.
+57.m4a	الأرنب عم ياكل.	The rabbit is eating.	(Colourful sentences · L2 (who + doing what))	الأرنب يأكل.
+58.m4a	الكلب عم ياكل بالمطبخ.	The dog is eating in the kitchen.	(Colourful sentences · L3 (who + doing what + where))	الكلب يأكل في المطبخ.
+59.m4a	القطة عم تنام بالحديقة.	The cat is sleeping in the garden.	(Colourful sentences · L3 (who + doing what + where))	القطّة تنام في الحديقة.
+60.m4a	الأرنب عم ينطّ بغرفة النوم.	The rabbit is jumping in the bedroom.	(Colourful sentences · L3 (who + doing what + where))	الأرنب يقفز في غرفة النوم.
+61.m4a	الفار عم يبكي بالمطبخ.	The mouse is crying in the kitchen.	(Colourful sentences · L3 (who + doing what + where))	الفأر يبكي في المطبخ.
+62.m4a	القطة عم تنطّ بالحديقة.	The cat is jumping in the garden.	(Colourful sentences · L3 (who + doing what + where))	القطّة تقفز في الحديقة.
+63.m4a	ما أحلى هالجملة!	What a nice sentence!	(Colourful sentences · after each)	جملة جميلة!
+64.m4a	يا حرام! يلا نساعد.	How sad! Let’s help.	(Colourful sentences · after a crying picture)	يا للحزن! هيا نساعد.
+65.m4a	بصحني… تفاحة!	On my plate there is… an apple!	(Eat a rainbow · L1)	في صحني… تفاحة!
+66.m4a	بصحني… جزرة!	On my plate there is… a carrot!	(Eat a rainbow · L1)	في صحني… جزرة!
+67.m4a	بصحني… موزة!	On my plate there is… a banana!	(Eat a rainbow · L1)	في صحني… موزة!
+68.m4a	بصحني… خيارة!	On my plate there is… a cucumber!	(Eat a rainbow · L1)	في صحني… خيارة!
+69.m4a	بصحني… عنقود عنب!	On my plate there is… a bunch of grapes!	(Eat a rainbow · L1)	في صحني… عنقود عنب!
+70.m4a	بصحني… نجاصة!	On my plate there is… a pear!	(Eat a rainbow · L1)	في صحني… إجّاصة!
+71.m4a	بصحني تلات تفاحات.	On my plate there are three apples.	(Eat a rainbow · L2 (number + food))	في صحني ثلاث تفاحات.
+72.m4a	بصحني جزرتين.	On my plate there are two carrots.	(Eat a rainbow · L2 (number + food))	في صحني جزرتان.
+73.m4a	بصحني أربع موزات.	On my plate there are four bananas.	(Eat a rainbow · L2 (number + food))	في صحني أربع موزات.
+74.m4a	بصحني خيارتين.	On my plate there are two cucumbers.	(Eat a rainbow · L2 (number + food))	في صحني خيارتان.
+75.m4a	بصحني تلات نجاصات.	On my plate there are three pears.	(Eat a rainbow · L2 (number + food))	في صحني ثلاث إجّاصات.
+76.m4a	بصحني أربع جزرات.	On my plate there are four carrots.	(Eat a rainbow · L2 (number + food))	في صحني أربع جزرات.
+77.m4a	بصحني تلات تفاحات حمر.	On my plate there are three red apples.	(Eat a rainbow · L3 (number + food + colour))	في صحني ثلاث تفاحات حمراء.
+78.m4a	بصحني نجاصتين صفر.	On my plate there are two yellow pears.	(Eat a rainbow · L3 (number + food + colour))	في صحني إجّاصتان صفراوان.
+79.m4a	بصحني أربع تفاحات خضر.	On my plate there are four green apples.	(Eat a rainbow · L3 (number + food + colour))	في صحني أربع تفاحات خضراء.
+80.m4a	بصحني نجاصتين خضر.	On my plate there are two green pears.	(Eat a rainbow · L3 (number + food + colour))	في صحني إجّاصتان خضراوان.
+81.m4a	بصحني تلات تفاحات صفر.	On my plate there are three yellow apples.	(Eat a rainbow · L3 (number + food + colour))	في صحني ثلاث تفاحات صفراء.
+82.m4a	طيّب! أكلنا ألوان قوس قزح.	Yummy! We ate the colours of the rainbow.	(Eat a rainbow · the end)	لذيذ! أكلنا ألوان قوس قزح.
