@@ -11,6 +11,9 @@
 // While the app is being built every lesson and level is open to everyone (2026-12-03, the user's request).
 // Before publishing set this to false: the unlocking rules above come back.
 const OPEN_ALL=true;
+// On this computer (Live Server) with no child yet, a preview child «تجربة» opens the app. It has its own key, so it never
+// joins the accounts or the clinic; it disappears when a real child is added.
+const PREVIEW='aural:preview',previewOn=()=>OPEN_ALL&&['localhost','127.0.0.1'].includes(location.hostname);
 const KEY='aural:v2',OLD={'my-house':'aural:my-house'},PASS=80,HARD=60,LOW=50,LOG=400;
 /* Since 2026-11-24 the kids live in the shared accounts format used by every app (VB-MAPP-style window, the
    children's dashboard): localStorage 'aural-rehabilitation-children-v1' = {schema:1, active, children, deletedChildren},
@@ -32,16 +35,18 @@ function read(){
  db={kids:kids.map(c=>({avatar:'lion',notes:'',...(c.aural?.kid||{}),id:c.id,name:c.name,created:Date.parse(c.created)||Date.now()})),current:kids.some(c=>c.id===saved.active)?saved.active:kids[0]?.id,progress:{},log:{},therapist:false};
  for(const c of kids){db.progress[c.id]=c.aural?.progress||{};db.log[c.id]=c.aural?.log||[];}
  try{db.therapist=localStorage.getItem(THERAPIST)==='on';}catch{}
+ if(!kids.length&&previewOn()){let d={};try{d=JSON.parse(localStorage.getItem(PREVIEW))||{};}catch{}db.kids=[{avatar:'lion',notes:'',gender:'boy',...(d.kid||{}),id:PREVIEW,name:'تجربة',created:Date.now()}];db.current=PREVIEW;db.progress[PREVIEW]=d.progress||{};db.log[PREVIEW]=d.log||[];}
 }
 const write=()=>{
  try{if(db.therapist)localStorage.setItem(THERAPIST,'on');else localStorage.removeItem(THERAPIST);}catch{}
+ const trial=db.kids.find(k=>k.id===PREVIEW);if(trial)try{localStorage.setItem(PREVIEW,JSON.stringify({kid:trial,progress:db.progress[PREVIEW],log:db.log[PREVIEW]}));}catch{}
  // Re-read the shared list first, so a child added or deleted by the accounts window is kept.
  let current=saved;try{const data=JSON.parse(localStorage.getItem(ACCOUNTS));if(data?.schema===1&&Array.isArray(data.children))current=data;}catch{}
  const gone={...(current.deletedChildren||{})},now=new Date().toISOString();
  for(const c of current.children)if(!gone[c.id]&&!db.kids.some(k=>k.id===c.id)&&saved.children.some(x=>x.id===c.id))gone[c.id]=now; // removed in this app
  const children=current.children.filter(c=>!gone[c.id]).map(c=>c);
- for(const k of db.kids){const {id,name,created,...kid}=k;let c=children.find(x=>x.id===id);if(!c){c={id,created:new Date(created||Date.now()).toISOString()};children.push(c);}Object.assign(c,{name,aural:{...(c.aural||{}),kid,progress:db.progress[id]||{},log:db.log[id]||[]}});if(newPlans[id])c.intervention=newPlans[id];}
- newPlans={};saved={...current,schema:1,active:db.current||null,children,deletedChildren:gone};
+ for(const k of db.kids){if(k.id===PREVIEW)continue;const {id,name,created,...kid}=k;let c=children.find(x=>x.id===id);if(!c){c={id,created:new Date(created||Date.now()).toISOString()};children.push(c);}Object.assign(c,{name,aural:{...(c.aural||{}),kid,progress:db.progress[id]||{},log:db.log[id]||[]}});if(newPlans[id])c.intervention=newPlans[id];}
+ newPlans={};saved={...current,schema:1,active:(db.current!==PREVIEW&&db.current)||null,children,deletedChildren:gone};
  try{localStorage.setItem(ACCOUNTS,JSON.stringify(saved));return true;}catch{return false;}
 };
 const uid=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,6);
@@ -149,5 +154,5 @@ const S={
 };
 window.AURAL_STORE=S;
 // 2026-12-01 (offline work, not committed): signIn opens or adds a child by name, for the clinic start screen and sync.
-window.AuralProgress={active:()=>{const k=S.current();return k&&{...k,aural:{kid:k,progress:db.progress[k.id]||{},log:db.log[k.id]||[]}};},intervention:()=>{S.syncPlan();return S.plan();},saveIntervention:p=>S.savePlan(p),children:()=>S.kids(),signIn:name=>{const n=String(name||'').trim();let k=S.kids().find(x=>x.name.trim()===n);if(!k)k=S.addKid({name:n});S.use(k.id);return S.current();}};
+window.AuralProgress={active:()=>{const k=S.current();return k&&k.id!==PREVIEW&&{...k,aural:{kid:k,progress:db.progress[k.id]||{},log:db.log[k.id]||[]}};},intervention:()=>{S.syncPlan();return S.plan();},saveIntervention:p=>S.savePlan(p),children:()=>S.kids().filter(k=>k.id!==PREVIEW),signIn:name=>{const n=String(name||'').trim();let k=S.kids().find(x=>x.name.trim()===n);if(!k)k=S.addKid({name:n});S.use(k.id);return S.current();}};
 })();
