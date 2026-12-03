@@ -1,0 +1,19 @@
+/* Lesson 15 · القرود. Builds on lesson 4's styles (../04-my-house/lesson.css): only this lesson's stations are here. */
+.hero{aspect-ratio:300/250}
+.choice.k-act,.choice.k-down,.choice.k-shirt,.choice.k-count{padding:4px}.choice.k-part{padding:10px}
+/* four picture tiles (stations 2 and 4) */
+.quad15{display:grid;grid-template-columns:repeat(2,min(48cqw,48cqh));grid-auto-rows:min(48cqw,48cqh);align-content:center;justify-content:center;gap:10px;width:100cqw;height:100cqh}
+@container stage (min-aspect-ratio:2/1){.quad15{grid-template-columns:repeat(4,min(23.5cqw,96cqh));grid-auto-rows:min(23.5cqw,96cqh)}}
+.tile15{position:relative;display:grid;min-width:0;min-height:0;padding:5px;border:3px solid #dceaf4;border-radius:24px;background:#fff;transition:transform .15s}.tile15>svg{width:100%;height:100%;min-width:0;min-height:0}.tile15:active{transform:scale(.97)}
+.stage.choose .tile15{border-color:#b9dcc6}.tile15.is-wrong{animation:shake .4s ease;border-color:var(--bad)}.tile15.right15{border-color:var(--ok);background:#f0fbf4;box-shadow:0 0 0 4px #c7edd7;animation:hop .45s ease}
+.tick15{position:absolute;inset-block-end:0;inset-inline-end:0;width:38%;aspect-ratio:1;animation:stick15 .4s cubic-bezier(.3,1.5,.6,1)}.tick15>svg{width:100%;height:100%}
+/* station 1 · the monkey */
+.make15{display:grid;place-items:center;width:100cqw;height:100cqh}.make15>svg{width:min(100cqw,80cqh);height:min(100cqh,124cqw);min-width:0;min-height:0}.make15 .new{animation:stick15 .45s cubic-bezier(.3,1.5,.6,1) both;transform-box:fill-box;transform-origin:center}.make15.go>svg{animation:hop15 .45s ease-in-out 3}
+/* station 2 · the hidden picture */
+.peek15{display:grid;place-items:center;width:min(96cqw,96cqh);aspect-ratio:1;padding:12px;border:4px dashed #c9dbe8;border-radius:32px;background:#fff}.peek15 b{font-size:clamp(2.4rem,16cqmin,6rem);color:#a9cfe2}.peek15.full{border-style:solid;border-color:#8fd0a5;animation:stick15 .4s ease-out}.peek15>svg{width:100%;height:100%;min-width:0;min-height:0}
+/* station 3 · the song book */
+.page-pic{display:grid;place-items:center;min-width:0}.page-pic>svg{width:100%;height:100%;min-width:0;min-height:0}
+.note15{display:grid;place-items:center;width:100%;height:100%;min-height:120px;border-radius:12px;background:#e8f5e2;color:#a8754c}.note15 svg{width:46%;height:46%;animation:hop15 1.4s ease-in-out infinite}
+.line15{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));align-items:center;direction:rtl;width:100%;height:100%;min-height:120px}.page-pic .line15>svg{width:100%;height:auto;aspect-ratio:116/134;min-width:0}
+@keyframes stick15{from{transform:scale(.3);opacity:.2}}@keyframes hop15{50%{transform:translateY(-6%)}}
+@media (prefers-reduced-motion:reduce){.tick15,.make15 .new,.make15.go>svg,.peek15.full,.note15 svg{animation:none}}

@@ -1,0 +1,107 @@
+Sounds for lesson 15-monkeys · spoken: Syrian (written text in the app: standard Arabic)
+Record each Syrian line as sounds/sy/<number>.m4a (a girl line: <number>f.m4a); the English line goes in sounds/en/<number>.m4a. Missing files use the device voice until you add them.
+Columns: file, spoken line, English, use, written line.
+
+1.m4a	أهلاً! اليوم رح نلعب مع القرود.	Hello! Today we’ll play with the monkeys.	(Start)	أهلاً! اليوم سنلعب مع القرود.
+2.m4a	اسمع منيح.	Listen carefully.	(Before each station)	اسمع جيداً.
+2f.m4a	اسمعي منيح.		(for a girl)	اسمعي جيداً.
+3.m4a	برافو!	Well done!	(Station done)	رائع!
+4.m4a	اسمع كمان مرة.	Listen again.	(After a wrong choice)	اسمع مرة أخرى.
+4f.m4a	اسمعي كمان مرة.		(for a girl)	اسمعي مرة أخرى.
+5.m4a	خلصنا! شاطر كتير.	All done! Great job.	(Lesson done)	انتهينا! عمل رائع.
+5f.m4a	خلصنا! شاطرة كتير.		(for a girl)	انتهينا! عمل رائع.
+6.m4a	يلا نركّب قرد.	Let’s make a monkey.	(Make a monkey · intro)	هيا نركّب قرداً.
+7.m4a	يلا نعرف شو عم تعمل القرود.	Let’s see what the monkeys are doing.	(Monkey cards · intro)	هيا نعرف ماذا تفعل القرود.
+8.m4a	يلا نغنّي: القرود عالشجرة.	Let’s sing: monkeys in the tree.	(Song · intro)	هيا نغنّي: القرود على الشجرة.
+9.m4a	يلا ندوّر عالقرد.	Let’s look for the monkey.	(Where is it · intro)	هيا نبحث عن القرد.
+10.m4a	ركّب… الراس.	Put on… the head.	(Make · L1)	ركّب… الرأس.
+10f.m4a	ركّبي… الراس.		(for a girl)	ركّبي… الرأس.
+11.m4a	ركّب… الديل.	Put on… the tail.	(Make · L1)	ركّب… الذيل.
+11f.m4a	ركّبي… الديل.		(for a girl)	ركّبي… الذيل.
+12.m4a	ركّب… الإيدين.	Put on… the arms.	(Make · L1)	ركّب… الذراعين.
+12f.m4a	ركّبي… الإيدين.		(for a girl)	ركّبي… الذراعين.
+13.m4a	ركّب… الرجلين.	Put on… the legs.	(Make · L1)	ركّب… الرجلين.
+13f.m4a	ركّبي… الرجلين.		(for a girl)	ركّبي… الرجلين.
+14.m4a	ركّب… الدينات.	Put on… the ears.	(Make · L1)	ركّب… الأذنين.
+14f.m4a	ركّبي… الدينات.		(for a girl)	ركّبي… الأذنين.
+15.m4a	ركّب الديل الطويل.	Put on the long tail.	(Make · L2)	ركّب الذيل الطويل.
+15f.m4a	ركّبي الديل الطويل.		(for a girl)	ركّبي الذيل الطويل.
+16.m4a	ركّب الدينات الصغار.	Put on the small ears.	(Make · L2)	ركّب الأذنين الصغيرتين.
+16f.m4a	ركّبي الدينات الصغار.		(for a girl)	ركّبي الأذنين الصغيرتين.
+17.m4a	ركّب الإيدين الطوال.	Put on the long arms.	(Make · L2)	ركّب الذراعين الطويلتين.
+17f.m4a	ركّبي الإيدين الطوال.		(for a girl)	ركّبي الذراعين الطويلتين.
+18.m4a	ركّب الرجلين القصار.	Put on the short legs.	(Make · L2)	ركّب الرجلين القصيرتين.
+18f.m4a	ركّبي الرجلين القصار.		(for a girl)	ركّبي الرجلين القصيرتين.
+19.m4a	ركّب الديل القصير.	Put on the short tail.	(Make · L2)	ركّب الذيل القصير.
+19f.m4a	ركّبي الديل القصير.		(for a girl)	ركّبي الذيل القصير.
+20.m4a	ركّب الدينات الكبار.	Put on the big ears.	(Make · L2)	ركّب الأذنين الكبيرتين.
+20f.m4a	ركّبي الدينات الكبار.		(for a girl)	ركّبي الأذنين الكبيرتين.
+21.m4a	قبل ما تركّب الديل، ركّب الراس والرجلين.	Before the tail, put on the head and the legs.	(Make · L3)	قبل أن تركّب الذيل، ركّب الرأس والرجلين.
+21f.m4a	قبل ما تركّبي الديل، ركّبي الراس والرجلين.		(for a girl)	قبل أن تركّبي الذيل، ركّبي الرأس والرجلين.
+22.m4a	بعد ما تركّب الراس، ركّب الديل والإيدين.	After the head, put on the tail and the arms.	(Make · L3)	بعد أن تركّب الرأس، ركّب الذيل والذراعين.
+22f.m4a	بعد ما تركّبي الراس، ركّبي الديل والإيدين.		(for a girl)	بعد أن تركّبي الرأس، ركّبي الذيل والذراعين.
+23.m4a	قبل ما تركّب الإيدين، ركّب الدينات والديل.	Before the arms, put on the ears and the tail.	(Make · L3)	قبل أن تركّب الذراعين، ركّب الأذنين والذيل.
+23f.m4a	قبل ما تركّبي الإيدين، ركّبي الدينات والديل.		(for a girl)	قبل أن تركّبي الذراعين، ركّبي الأذنين والذيل.
+24.m4a	بعد ما تركّب الرجلين، ركّب الدينات والراس.	After the legs, put on the ears and the head.	(Make · L3)	بعد أن تركّب الرجلين، ركّب الأذنين والرأس.
+24f.m4a	بعد ما تركّبي الرجلين، ركّبي الدينات والراس.		(for a girl)	بعد أن تركّبي الرجلين، ركّبي الأذنين والرأس.
+25.m4a	قبل ما تركّب الراس، ركّب الإيدين والرجلين.	Before the head, put on the arms and the legs.	(Make · L3)	قبل أن تركّب الرأس، ركّب الذراعين والرجلين.
+25f.m4a	قبل ما تركّبي الراس، ركّبي الإيدين والرجلين.		(for a girl)	قبل أن تركّبي الرأس، ركّبي الذراعين والرجلين.
+26.m4a	أهلاً، أنا القرد!	Hello, I’m the monkey!	(Make · when it is finished)	أهلاً، أنا القرد!
+27.m4a	القرد… عم ياكل.	The monkey is… eating.	(Cards · L1)	القرد… يأكل.
+28.m4a	القرد… عم يشرب.	The monkey is… drinking.	(Cards · L1)	القرد… يشرب.
+29.m4a	القرد… نايم.	The monkey is… sleeping.	(Cards · L1)	القرد… ينام.
+30.m4a	القرد… عم يقرا.	The monkey is… reading.	(Cards · L1)	القرد… يقرأ.
+31.m4a	القرد… عم يطبخ.	The monkey is… cooking.	(Cards · L1)	القرد… يطبخ.
+32.m4a	القرد… راكب البسكليت.	The monkey is… riding a bike.	(Cards · L1)	القرد… يركب الدراجة.
+33.m4a	القرد… عم يتحمّم.	The monkey is… having a bath.	(Cards · L1)	القرد… يستحمّ.
+34.m4a	القرد… عم يحكي بالتلفون.	The monkey is… talking on the phone.	(Cards · L1)	القرد… يتكلّم بالهاتف.
+35.m4a	القرد عم ياكل الموز.	The monkey is eating a banana.	(Cards · L2)	القرد يأكل الموز.
+36.m4a	القرد عم يقطّع الجزر.	The monkey is cutting a carrot.	(Cards · L2)	القرد يقطّع الجزر.
+37.m4a	القرد حامل التفاح.	The monkey is carrying an apple.	(Cards · L2)	القرد يحمل التفاح.
+38.m4a	القرد عم يغسل الموز.	The monkey is washing a banana.	(Cards · L2)	القرد يغسل الموز.
+39.m4a	القرد عم يقطّع التفاح.	The monkey is cutting an apple.	(Cards · L2)	القرد يقطّع التفاح.
+40.m4a	القرد حامل الجزر.	The monkey is carrying a carrot.	(Cards · L2)	القرد يحمل الجزر.
+41.m4a	القرد عم يغسل التفاح.	The monkey is washing an apple.	(Cards · L3)	القرد يغسل التفاح.
+42.m4a	القرود عم ياكلو الموز.	The monkeys are eating bananas.	(Cards · L3)	القرود تأكل الموز.
+43.m4a	القرود حاملين الجزر.	The monkeys are carrying carrots.	(Cards · L3)	القرود تحمل الجزر.
+44.m4a	القرد عم يقطّع الموز.	The monkey is cutting a banana.	(Cards · L3)	القرد يقطّع الموز.
+45.m4a	القرود عم يغسلو الجزر.	The monkeys are washing carrots.	(Cards · L3)	القرود تغسل الجزر.
+46.m4a	القرد عم ياكل التفاح.	The monkey is eating an apple.	(Cards · L3)	القرد يأكل التفاح.
+47.m4a	خود موزة!	Take a banana!	(Cards · after each)	خذ موزة!
+47f.m4a	خدي موزة!		(for a girl)	خذي موزة!
+48.m4a	كم قرد عالشجرة؟… خمسة!	How many monkeys in the tree?… five!	(Song · L1 (sing it))	كم قرداً على الشجرة؟… خمسة!
+49.m4a	كم قرد عالشجرة؟… أربعة!	How many monkeys in the tree?… four!	(Song · L1 (sing it))	كم قرداً على الشجرة؟… أربعة!
+50.m4a	كم قرد عالشجرة؟… تلاتة!	How many monkeys in the tree?… three!	(Song · L1 (sing it))	كم قرداً على الشجرة؟… ثلاثة!
+51.m4a	كم قرد عالشجرة؟… تنين!	How many monkeys in the tree?… two!	(Song · L1 (sing it))	كم قرداً على الشجرة؟… اثنان!
+52.m4a	كم قرد عالشجرة؟… واحد!	How many monkeys in the tree?… one!	(Song · L1 (sing it))	كم قرداً على الشجرة؟… واحد!
+53.m4a	ونزل قرد ياكل تمرة!	And one climbed down for a snack!	(Song · after each page (sing it))	ونزل قرد ليأكل ثمرة!
+54.m4a	نزل القرد الأحمر ياكل موزة.	The red monkey came down to eat a banana.	(Song · L2)	نزل القرد الأحمر ليأكل موزة.
+55.m4a	نزل القرد الأزرق يشرب مي.	The blue monkey came down to drink water.	(Song · L2)	نزل القرد الأزرق ليشرب الماء.
+56.m4a	نزل القرد الأصفر يلعب بالطابة.	The yellow monkey came down to play ball.	(Song · L2)	نزل القرد الأصفر ليلعب بالكرة.
+57.m4a	نزل القرد الأخضر ينطّ.	The green monkey came down to jump.	(Song · L2)	نزل القرد الأخضر ليقفز.
+58.m4a	نزل القرد البنفسجي يلبس برنيطة.	The purple monkey came down to put on a hat.	(Song · L2)	نزل القرد البنفسجي ليلبس قبعة.
+59.m4a	نزل الأحمر، وبعدين الأزرق، وبعدين الأصفر.	Down came red, then blue, then yellow.	(Song · L3)	نزل الأحمر، ثم الأزرق، ثم الأصفر.
+60.m4a	نزل الأخضر، وبعدين الأحمر، وبعدين البنفسجي.	Down came green, then red, then purple.	(Song · L3)	نزل الأخضر، ثم الأحمر، ثم البنفسجي.
+61.m4a	نزل الأصفر، وبعدين البنفسجي، وبعدين الأزرق.	Down came yellow, then purple, then blue.	(Song · L3)	نزل الأصفر، ثم البنفسجي، ثم الأزرق.
+62.m4a	نزل البنفسجي، وبعدين الأخضر، وبعدين الأحمر.	Down came purple, then green, then red.	(Song · L3)	نزل البنفسجي، ثم الأخضر، ثم الأحمر.
+63.m4a	نزل الأزرق، وبعدين الأصفر، وبعدين الأخضر.	Down came blue, then yellow, then green.	(Song · L3)	نزل الأزرق، ثم الأصفر، ثم الأخضر.
+64.m4a	القرد جنب… التخت.	The monkey is next to… the bed.	(Where · L1)	القرد بجانب… السرير.
+65.m4a	القرد جنب… الطاولة.	The monkey is next to… the table.	(Where · L1)	القرد بجانب… الطاولة.
+66.m4a	القرد جنب… الكرسي.	The monkey is next to… the chair.	(Where · L1)	القرد بجانب… الكرسي.
+67.m4a	القرد جنب… الخزانة.	The monkey is next to… the wardrobe.	(Where · L1)	القرد بجانب… الخزانة.
+68.m4a	القرد جنب… الكنباية.	The monkey is next to… the sofa.	(Where · L1)	القرد بجانب… الأريكة.
+69.m4a	القرد جنب… اللمبة.	The monkey is next to… the lamp.	(Where · L1)	القرد بجانب… المصباح.
+70.m4a	القرد تحت الطاولة.	The monkey is under the table.	(Where · L2)	القرد تحت الطاولة.
+71.m4a	القرد عالكرسي.	The monkey is on the chair.	(Where · L2)	القرد على الكرسي.
+72.m4a	القرد ورا الكنباية.	The monkey is behind the sofa.	(Where · L2)	القرد خلف الأريكة.
+73.m4a	القرد تحت التخت.	The monkey is under the bed.	(Where · L2)	القرد تحت السرير.
+74.m4a	القرد عالكنباية.	The monkey is on the sofa.	(Where · L2)	القرد على الأريكة.
+75.m4a	القرد ورا التخت.	The monkey is behind the bed.	(Where · L2)	القرد خلف السرير.
+76.m4a	قطتين تحت الطاولة.	Two cats under the table.	(Where · L3)	قطتان تحت الطاولة.
+77.m4a	تلات بطات عالتخت.	Three ducks on the bed.	(Where · L3)	ثلاث بطات على السرير.
+78.m4a	أرنبين ورا الكنباية.	Two rabbits behind the sofa.	(Where · L3)	أرنبان خلف الأريكة.
+79.m4a	تلات فيران تحت التخت.	Three mice under the bed.	(Where · L3)	ثلاثة فئران تحت السرير.
+80.m4a	تلات قطط عالكنباية.	Three cats on the sofa.	(Where · L3)	ثلاث قطط على الأريكة.
+81.m4a	بطتين ورا التخت.	Two ducks behind the bed.	(Where · L3)	بطتان خلف السرير.
+82.m4a	لقيناه!	Found it!	(Where · L1–L2 after each)	وجدناه!
+83.m4a	شو عم يعملو هون؟ بتضحّك!	What are they doing here? How funny!	(Where · L3 after each)	ماذا تفعل هنا؟ هذا مضحك!

@@ -49,6 +49,7 @@ No emoji anywhere in the interface: icons are simple line drawings (`I.icon(name
 | 12 | طعامنا (Things we eat) | `lessons/12-food/` |
 | 13 | فواكه وخضار (Fruit and vegetables) | `lessons/13-fruits/` |
 | 14 | حديقة الحيوان (The zoo) | `lessons/14-zoo/` |
+| 15 | القرود (Monkeys) | `lessons/15-monkeys/` |
 
 Each lesson folder holds `index.html`, `lesson.css`, `data.js` (all words, rounds and sound list), `art.js` (original SVG pictures), `game.js` and `cover.svg`. Pieces every lesson shares live in `assets/kit.js`: the therapist rating sheet, the book page flip, swipe, and the star burst.
 
@@ -153,6 +154,10 @@ Animals are drawn in layers, so parts come off and go back on. 1 the wheel: card
 ### Lesson 14 · حديقة الحيوان
 
 1 the zoo map (animal, then shape / animal + shape / animal + shape + colour), 2 the zoo song, a book with our own words (who / who does it / who was on the page before), 3 find the animal (one / top or bottom + animal / three in order), 4 cards and clues (memory card / two clues / three clues, some with «ليس»).
+
+### Lesson 15 · القرود
+
+1 make a monkey (part / size + part / before and after with three parts), 2 monkey cards (verb / verb + object / one or many + verb + object), 3 our own counting song book (how many / colour + action / three colours in order), 4 where is it hiding (furniture / on, under, behind + furniture / how many + animal + place).
 
 ## Recording list (PDF)
 

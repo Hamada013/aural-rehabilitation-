@@ -14,7 +14,8 @@ const LESSONS={
  '11-faces':w=>w.FACES_ART.hero(),
  '12-food':w=>w.FOOD_ART.hero(),
  '13-fruits':w=>w.FRUITS_ART.hero(),
- '14-zoo':w=>w.ZOO_ART.hero()
+ '14-zoo':w=>w.ZOO_ART.hero(),
+ '15-monkeys':w=>w.MONKEYS_ART.hero()
 };
 for(const[dir,draw]of Object.entries(LESSONS)){
 const d=path.join(root,'lessons',dir),w={};
