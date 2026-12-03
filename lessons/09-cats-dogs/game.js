@@ -179,7 +179,8 @@ async function pick(id,btn){
   run.S.wrong?.(id,btn);say('again',...stepSay());return;
  }
  tone(true);burst(btn);
-  btn.classList.add('is-correct');run.S.step?.(r,s,id,btn);
+ if(s.answers){run.got.push(id);btn.classList.add('done');btn.disabled=true;run.S.step?.(r,s,id,btn);if(run.got.length<s.answers.length)return;}
+ else{btn.classList.add('is-correct');run.S.step?.(r,s,id,btn);}
  run.busy=true;await wait(550);if(!run||cur()!==r)return;
  run.step++;run.got=[];
  if(run.step<r.steps.length){run.busy=false;renderStep();const ns=r.steps[run.step];if(ns.say)say(...ns.say);return;}

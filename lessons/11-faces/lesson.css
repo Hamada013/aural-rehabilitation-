@@ -1,0 +1,34 @@
+/* Lesson 11 · وجوه ومشاعر. Builds on lesson 4's styles (../04-my-house/lesson.css): only this lesson's stations are here. */
+.hero{aspect-ratio:300/250}
+/* station 1 · the drawing paper */
+.easel11{display:grid;place-items:center;width:100cqw;height:100cqh}
+.paper11{display:grid;place-items:center;width:min(96cqw,94cqh);aspect-ratio:1;padding:10px;background:#fffdf7;border:3px solid #e9dcc3;border-radius:26px;box-shadow:0 12px 26px #22445a1c}
+.paper11>svg{width:100%;height:100%;min-width:0;min-height:0}.paper11 .new{animation:drawn11 .5s cubic-bezier(.3,1.5,.6,1) both;transform-box:fill-box;transform-origin:center}
+.paper11.cheer{animation:nod11 .5s ease-in-out 2}
+.choice.k-part{padding:12px}
+/* station 2 · the senses wheel */
+.sense{display:flex;align-items:center;justify-content:center;gap:4cqw;width:100cqw;height:100cqh}
+.dial{flex:none;display:grid;width:min(46cqw,92cqh);aspect-ratio:1}.dial>svg{width:100%;height:100%;min-width:0;min-height:0}
+.dial .spinner{animation:spin11 1.3s cubic-bezier(.15,.7,.2,1);transform-origin:50px 50px}
+.dial.won11{padding:8%;border-radius:50%;background:#fff;border:4px solid #8fd0a5;animation:pop11 .4s ease-out}
+.found11{display:flex;gap:2cqw}.pod{display:grid;place-items:center;width:min(22cqw,46cqh);aspect-ratio:1;padding:8px;border:3px dashed #c9dbe8;border-radius:24px;background:#fff}.pod>svg{width:100%;height:100%;min-width:0;min-height:0}.pod.full{border-style:solid;border-color:#8fd0a5;animation:pop11 .4s ease-out}
+.pod b,.mirror b{font-size:clamp(2rem,12cqmin,4.5rem);color:#a9cfe2}
+@container stage (max-aspect-ratio:1/1){.sense{flex-direction:column;gap:2cqh}.dial{width:min(84cqw,56cqh)}.pod{width:min(42cqw,36cqh)}}
+/* station 3 · mirrors */
+.mirrors{display:flex;align-items:center;justify-content:center;gap:3cqw;width:100cqw;height:100cqh}
+.mirror{display:grid;place-items:center;width:min(90cqw,92cqh);aspect-ratio:1;padding:10px;border:8px solid #f2a7b8;border-radius:50%;background:#fff;overflow:hidden}.mirrors.n2 .mirror{width:min(47cqw,92cqh)}
+.mirror>svg{width:84%;height:84%;min-width:0;min-height:0}.mirror.full{animation:pop11 .4s ease-out}.mirror.cause{border-color:#7cc4e6}
+.mirror[data-feel=happy]>svg{animation:nod11 .5s ease-in-out 2}.mirror[data-feel=scared]>svg,.mirror[data-feel=angry]>svg{animation:shiver11 .12s linear 6}
+.choice.k-mood{padding:4px}
+@container stage (max-aspect-ratio:1/1){.mirrors.n2{flex-direction:column;gap:2cqh}.mirrors.n2 .mirror{width:min(90cqw,47cqh)}}
+/* station 4 · faces */
+.looks{display:grid;grid-template-columns:repeat(3,auto);align-content:center;justify-content:center;gap:12px;width:100cqw;height:100cqh}
+.look{display:grid;width:min(31cqw,92cqh);aspect-ratio:1;align-self:start;padding:6px;border:3px solid #dceaf4;border-radius:24px;background:#fff;transition:opacity .3s,transform .15s}.look>svg{width:100%;height:100%;min-width:0;min-height:0}.look:active{transform:scale(.97)}
+.looks.n4{grid-template-columns:repeat(4,auto)}.looks.n4 .look{width:min(23cqw,92cqh)}
+@container stage (max-aspect-ratio:2/1){.looks.n4{grid-template-columns:repeat(2,auto)}.looks.n4 .look{width:min(46cqw,47cqh)}}
+@container stage (max-aspect-ratio:1/1){.looks.n3{grid-template-columns:auto}.looks.n3 .look{width:min(80cqw,31cqh)}}
+.look.is-correct{border-color:var(--ok);box-shadow:0 0 0 4px #c7edd7;animation:hop .45s ease}.look.is-wrong{border-color:var(--bad);animation:shake .4s ease}
+.looks.solved .look:not(.is-correct){opacity:.25}
+.lens{display:grid;place-items:center;width:64px;height:64px;border-radius:50%;background:#f2f9fd;border:2px dashed #a9cfe2;color:#4f9bd9}.lens svg{width:34px;height:34px}
+@keyframes drawn11{from{transform:scale(.2);opacity:0}}@keyframes nod11{50%{transform:translateY(-4%)}}@keyframes spin11{from{transform:rotate(-900deg)}}@keyframes pop11{from{transform:scale(.6);opacity:.4}}@keyframes shiver11{50%{transform:translateX(3px)}}
+@media (prefers-reduced-motion:reduce){.paper11 .new,.paper11.cheer,.dial .spinner,.dial.won11,.pod.full,.mirror.full,.mirror>svg{animation:none!important}}

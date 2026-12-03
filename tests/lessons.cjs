@@ -112,5 +112,19 @@ for(const[o,v]of Object.entries(D.objects))assert.ok(Object.values(D.objects).fi
  for(const p of Object.keys(N.parts))assert.ok(A.parts.includes(p),p);for(const v of Object.keys(N.verbs))assert.ok(A.poses.includes(v),v);for(const o of [N.happened,N.doing,N.hit])for(const x of Object.keys(o))assert.ok(A.stories.includes(x)||A.poses.includes(x),x);
  console.log(`PASS: lesson 10 has ${N.sounds.length} sounds, all rounds and pictures complete.`);
 }
+// Lesson 11 · وجوه ومشاعر
+{
+ const d=path.join(root,'lessons/11-faces'),w={};for(const f of ['data.js','art.js'])new Function('window',fs.readFileSync(path.join(d,f),'utf8'))(w);
+ const N=w.MY_FACES,A=w.FACES_ART,k=new Set(N.sounds.map(s=>s.key)),n=x=>assert.ok(k.has(x),'lesson 11 missing sound '+x);
+ assert.equal(k.size,N.sounds.length);for(const s of N.sounds)assert.ok(s.text&&s.textEn&&!/undefined/.test(s.text+s.textEn),s.key);
+ ['welcome','listen','bravo','again','done','face.done','q.why','found',...N.stations.map(s=>'intro.'+s.id)].forEach(n);
+ N.d1.forEach(x=>{n('draw.'+x);assert.ok(A.pieces.includes(x));});N.d2.forEach(x=>n('draw2.'+x.join('.')));N.d3.forEach(x=>n('draw3.'+x.join('.')));
+ N.n1.forEach(x=>{n('sense.'+x[0]);n('sense2.'+x.join('.'));});N.n2.forEach(x=>n('sense2.'+x.join('.')));N.n3.forEach(x=>n('sense3.'+x.join('.')));
+ N.f1.forEach(x=>{n('feel.'+x);assert.ok(A.feelings.includes(x));});N.f2.forEach(x=>n('feel2.'+x.join('.')));N.f3.forEach(x=>{n('feel3.'+x.join('.'));assert.ok(A.reasons.includes(x[2]));});
+ N.faces.forEach((o,i)=>{for(const[x,l]of Object.entries(o)){n(['who.','who2.','who3.'][i]+x);assert.equal(new Set(l).size,l.length,x);assert.equal(new Set(l.map(A.byId)).size,l.length,'look-alike faces '+x);}});
+ console.log(`PASS: lesson 11 has ${N.sounds.length} sounds, all rounds and pictures complete.`);
+}
+// A step with several answers must wait for all of them.
+for(const l of fs.readdirSync(path.join(root,'lessons'))){const f=path.join(root,'lessons',l,'game.js');if(!fs.existsSync(f))continue;const s=fs.readFileSync(f,'utf8');if(/\banswers:/.test(s))assert.ok(s.includes('run.got.length<'),l+': a two-answer step ends after one');}
 execFileSync(process.execPath,[path.join(root,'scripts/sounds-list.cjs'),'--check'],{stdio:'inherit'});
 console.log(`PASS: lesson 4 has ${D.sounds.length} sounds, all rounds and pictures complete, sounds.txt up to date.`);

@@ -50,6 +50,7 @@ button{font:inherit;color:inherit}button:not(:disabled){cursor:pointer}
 .choice>svg{width:100%;height:100%}
 .choice.place{padding:4px;overflow:hidden}.choice.place>svg{border-radius:18px}
 .choice.is-correct{border-color:var(--ok);background:#f0fbf4;box-shadow:0 0 0 4px #c7edd7;animation:hop .45s ease}
+.choice.done{border-color:var(--ok);background:#f0fbf4;opacity:.5}
 .choice.is-wrong,.room.is-wrong{border-color:var(--bad);animation:shake .4s ease}
 .held{display:grid;place-items:center;width:calc(var(--card)*.72);height:calc(var(--card)*.72);padding:6px;background:#f2f9fd;border:2px dashed #a9cfe2;border-radius:20px}
 .held>svg{width:100%;height:100%}

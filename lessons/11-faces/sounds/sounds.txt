@@ -1,0 +1,121 @@
+Sounds for lesson 11-faces · spoken: Syrian (written text in the app: standard Arabic)
+Record each Syrian line as sounds/sy/<number>.m4a (a girl line: <number>f.m4a); the English line goes in sounds/en/<number>.m4a. Missing files use the device voice until you add them.
+Columns: file, spoken line, English, use, written line.
+
+1.m4a	أهلاً! اليوم رح نلعب مع الوجوه والمشاعر.	Hello! Today we’ll play with faces and feelings.	(Start)	أهلاً! اليوم سنلعب مع الوجوه والمشاعر.
+2.m4a	اسمع منيح.	Listen carefully.	(Before each station)	اسمع جيداً.
+2f.m4a	اسمعي منيح.		(for a girl)	اسمعي جيداً.
+3.m4a	برافو!	Well done!	(Station done)	رائع!
+4.m4a	اسمع كمان مرة.	Listen again.	(After a wrong choice)	اسمع مرة أخرى.
+4f.m4a	اسمعي كمان مرة.		(for a girl)	اسمعي مرة أخرى.
+5.m4a	خلصنا! شاطر كتير.	All done! Great job.	(Lesson done)	انتهينا! عمل رائع.
+5f.m4a	خلصنا! شاطرة كتير.		(for a girl)	انتهينا! عمل رائع.
+6.m4a	يلا نرسم وجّ.	Let’s draw a face.	(Draw · intro)	هيا نرسم وجهاً.
+7.m4a	يلا نبرم الدولاب ونلعب بالحواس الخمسة.	Let’s spin the wheel and play with our five senses.	(Senses · intro)	هيا نُدِر العجلة ونلعب بالحواس الخمس.
+8.m4a	يلا نعرف كيف حاسّين الولاد.	Let’s find out how the children feel.	(Feelings · intro)	هيا نعرف كيف يشعر الأولاد.
+9.m4a	يلا ندوّر عالوجّ الصح.	Let’s look for the right face.	(Who is it · intro)	هيا نبحث عن الوجه الصحيح.
+10.m4a	ارسم… العيون.	Draw… the eyes.	(Draw · L1)	ارسم… العينين.
+10f.m4a	ارسمي… العيون.		(for a girl)	ارسمي… العينين.
+11.m4a	ارسم… التمّ.	Draw… the mouth.	(Draw · L1)	ارسم… الفم.
+11f.m4a	ارسمي… التمّ.		(for a girl)	ارسمي… الفم.
+12.m4a	ارسم… الشعر.	Draw… the hair.	(Draw · L1)	ارسم… الشعر.
+12f.m4a	ارسمي… الشعر.		(for a girl)	ارسمي… الشعر.
+13.m4a	ارسم… الأنف.	Draw… the nose.	(Draw · L1)	ارسم… الأنف.
+13f.m4a	ارسمي… الأنف.		(for a girl)	ارسمي… الأنف.
+14.m4a	ارسم… الدينات.	Draw… the ears.	(Draw · L1)	ارسم… الأذنين.
+14f.m4a	ارسمي… الدينات.		(for a girl)	ارسمي… الأذنين.
+15.m4a	ارسم الشعر والدينات.	Draw the hair and the ears.	(Draw · L2)	ارسم الشعر والأذنين.
+15f.m4a	ارسمي الشعر والدينات.		(for a girl)	ارسمي الشعر والأذنين.
+16.m4a	ارسم العيون والتمّ.	Draw the eyes and the mouth.	(Draw · L2)	ارسم العينين والفم.
+16f.m4a	ارسمي العيون والتمّ.		(for a girl)	ارسمي العينين والفم.
+17.m4a	ارسم الأنف والشعر.	Draw the nose and the hair.	(Draw · L2)	ارسم الأنف والشعر.
+17f.m4a	ارسمي الأنف والشعر.		(for a girl)	ارسمي الأنف والشعر.
+18.m4a	ارسم الدينات والعيون.	Draw the ears and the eyes.	(Draw · L2)	ارسم الأذنين والعينين.
+18f.m4a	ارسمي الدينات والعيون.		(for a girl)	ارسمي الأذنين والعينين.
+19.m4a	ارسم التمّ والأنف.	Draw the mouth and the nose.	(Draw · L2)	ارسم الفم والأنف.
+19f.m4a	ارسمي التمّ والأنف.		(for a girl)	ارسمي الفم والأنف.
+20.m4a	ارسم الشعر والعيون.	Draw the hair and the eyes.	(Draw · L2)	ارسم الشعر والعينين.
+20f.m4a	ارسمي الشعر والعيون.		(for a girl)	ارسمي الشعر والعينين.
+21.m4a	ارسم العيون والتمّ، وبعدين الشعر.	Draw the eyes and the mouth, and then the hair.	(Draw · L3)	ارسم العينين والفم، ثم الشعر.
+21f.m4a	ارسمي العيون والتمّ، وبعدين الشعر.		(for a girl)	ارسمي العينين والفم، ثم الشعر.
+22.m4a	ارسم الأنف والدينات، وبعدين التمّ.	Draw the nose and the ears, and then the mouth.	(Draw · L3)	ارسم الأنف والأذنين، ثم الفم.
+22f.m4a	ارسمي الأنف والدينات، وبعدين التمّ.		(for a girl)	ارسمي الأنف والأذنين، ثم الفم.
+23.m4a	ارسم الشعر والعيون، وبعدين الأنف.	Draw the hair and the eyes, and then the nose.	(Draw · L3)	ارسم الشعر والعينين، ثم الأنف.
+23f.m4a	ارسمي الشعر والعيون، وبعدين الأنف.		(for a girl)	ارسمي الشعر والعينين، ثم الأنف.
+24.m4a	ارسم الدينات والتمّ، وبعدين العيون.	Draw the ears and the mouth, and then the eyes.	(Draw · L3)	ارسم الأذنين والفم، ثم العينين.
+24f.m4a	ارسمي الدينات والتمّ، وبعدين العيون.		(for a girl)	ارسمي الأذنين والفم، ثم العينين.
+25.m4a	ارسم الأنف والشعر، وبعدين الدينات.	Draw the nose and the hair, and then the ears.	(Draw · L3)	ارسم الأنف والشعر، ثم الأذنين.
+25f.m4a	ارسمي الأنف والشعر، وبعدين الدينات.		(for a girl)	ارسمي الأنف والشعر، ثم الأذنين.
+26.m4a	ما أحلى هالوجّ!	What a lovely face!	(Draw · after each face)	ما أجمل هذا الوجه!
+27.m4a	بشو… منشوف؟	What do we use to… see?	(Senses · L1)	بماذا… نرى؟
+28.m4a	بشو… منسمع؟	What do we use to… hear?	(Senses · L1)	بماذا… نسمع؟
+29.m4a	بشو… منشمّ؟	What do we use to… smell?	(Senses · L1)	بماذا… نشمّ؟
+30.m4a	بشو… منلمس؟	What do we use to… touch?	(Senses · L1)	بماذا… نلمس؟
+31.m4a	بشو… مندوق؟	What do we use to… taste?	(Senses · L1)	بماذا… نتذوّق؟
+32.m4a	منشوف النجمة.	We see the star.	(Senses · L1 (after the answer) and L2)	نرى النجمة.
+33.m4a	منسمع الجرس.	We hear the bell.	(Senses · L1 (after the answer) and L2)	نسمع الجرس.
+34.m4a	منشمّ الوردة.	We smell the rose.	(Senses · L1 (after the answer) and L2)	نشمّ الوردة.
+35.m4a	منلمس الدبدوب.	We touch the teddy.	(Senses · L1 (after the answer) and L2)	نلمس الدبدوب.
+36.m4a	مندوق الموزة.	We taste the banana.	(Senses · L1 (after the answer) and L2)	نتذوّق الموزة.
+37.m4a	منشوف العصفور.	We see the bird.	(Senses · L1 (after the answer) and L2)	نرى العصفور.
+38.m4a	منشمّ الموزة.	We smell the banana.	(Senses · L1 (after the answer) and L2)	نشمّ الموزة.
+39.m4a	منلمس الطابة.	We touch the ball.	(Senses · L1 (after the answer) and L2)	نلمس الكرة.
+40.m4a	مندوق البوظة.	We taste the ice cream.	(Senses · L1 (after the answer) and L2)	نتذوّق المثلّجات.
+41.m4a	منشوف الوردة.	We see the rose.	(Senses · L1 (after the answer) and L2)	نرى الوردة.
+42.m4a	منسمع العصفور والجرس.	We hear the bird and the bell.	(Senses · L3)	نسمع العصفور والجرس.
+43.m4a	منشمّ الوردة والصابون.	We smell the rose and the soap.	(Senses · L3)	نشمّ الوردة والصابون.
+44.m4a	منشوف النجمة وقوس قزح.	We see the star and the rainbow.	(Senses · L3)	نرى النجمة وقوس قزح.
+45.m4a	منلمس الدبدوب والطابة.	We touch the teddy and the ball.	(Senses · L3)	نلمس الدبدوب والكرة.
+46.m4a	مندوق الموزة والبوظة.	We taste the banana and the ice cream.	(Senses · L3)	نتذوّق الموزة والمثلّجات.
+47.m4a	منشوف العصفور والوردة.	We see the bird and the rose.	(Senses · L3)	نرى العصفور والوردة.
+48.m4a	الصبي… مبسوط.	The boy is… happy.	(Feelings · L1)	الولد… سعيد.
+49.m4a	الصبي… زعلان.	The boy is… sad.	(Feelings · L1)	الولد… حزين.
+50.m4a	الصبي… معصّب.	The boy is… angry.	(Feelings · L1)	الولد… غاضب.
+51.m4a	الصبي… خايف.	The boy is… scared.	(Feelings · L1)	الولد… خائف.
+52.m4a	الصبي… تعبان.	The boy is… tired.	(Feelings · L1)	الولد… متعب.
+53.m4a	الصبي… مريض.	The boy is… sick.	(Feelings · L1)	الولد… مريض.
+54.m4a	الصبي… جوعان.	The boy is… hungry.	(Feelings · L1)	الولد… جائع.
+55.m4a	الصبي… عطشان.	The boy is… thirsty.	(Feelings · L1)	الولد… عطشان.
+56.m4a	البنت خايفة.	The girl is scared.	(Feelings · L2)	البنت خائفة.
+57.m4a	الصبي تعبان.	The boy is tired.	(Feelings · L2)	الولد متعب.
+58.m4a	البنت مبسوطة.	The girl is happy.	(Feelings · L2)	البنت سعيدة.
+59.m4a	الصبي معصّب.	The boy is angry.	(Feelings · L2)	الولد غاضب.
+60.m4a	البنت عطشانة.	The girl is thirsty.	(Feelings · L2)	البنت عطشى.
+61.m4a	الصبي مريض.	The boy is sick.	(Feelings · L2)	الولد مريض.
+62.m4a	البنت مبسوطة لأنها أخدت هدية.	The girl is happy because she got a present.	(Feelings · L3)	البنت سعيدة لأنها أخذت هدية.
+63.m4a	الصبي زعلان لأنو سيارته انكسرت.	The boy is sad because he broke his car.	(Feelings · L3)	الولد حزين لأن سيارته انكسرت.
+64.m4a	البنت خايفة لأنها بالعتمة.	The girl is scared because she is in the dark.	(Feelings · L3)	البنت خائفة لأنها في الظلام.
+65.m4a	الصبي معصّب لأنو صورته انشقّت.	The boy is angry because he tore his picture.	(Feelings · L3)	الولد غاضب لأن صورته تمزّقت.
+66.m4a	البنت زعلانة لأنو بوظتها وقعت.	The girl is sad because she dropped her ice cream.	(Feelings · L3)	البنت حزينة لأن مثلّجاتها وقعت.
+67.m4a	الصبي جوعان لأنو صحنه فاضي.	The boy is hungry because he has an empty plate.	(Feelings · L3)	الولد جائع لأن صحنه فارغ.
+68.m4a	ليش؟	Why?	(Feelings · L3)	لماذا؟
+69.m4a	وين الوجّ… بنضّارة؟	Where is the face with… glasses?	(Who is it · L1)	أين الوجه… بنظارة؟
+70.m4a	وين الوجّ… ببرنيطة؟	Where is the face with… a hat?	(Who is it · L1)	أين الوجه… بقبعة؟
+71.m4a	وين الوجّ… بشعر طويل؟	Where is the face with… long hair?	(Who is it · L1)	أين الوجه… بشعر طويل؟
+72.m4a	وين الوجّ… بشعر أسود؟	Where is the face with… black hair?	(Who is it · L1)	أين الوجه… بشعر أسود؟
+73.m4a	وين الوجّ… بشعر أصفر؟	Where is the face with… yellow hair?	(Who is it · L1)	أين الوجه… بشعر أصفر؟
+74.m4a	وين الوجّ… بشعر بنّي؟	Where is the face with… brown hair?	(Who is it · L1)	أين الوجه… بشعر بنّي؟
+75.m4a	دوّر عالبنت اللي لابسة نضّارة.	Find the girl who is wearing glasses.	(Who is it · L2)	ابحث عن البنت التي تلبس نظارة.
+75f.m4a	دوّري عالبنت اللي لابسة نضّارة.		(for a girl)	ابحثي عن البنت التي تلبس نظارة.
+76.m4a	دوّر عالصبي اللي لابس برنيطة.	Find the boy who is wearing a hat.	(Who is it · L2)	ابحث عن الولد الذي يلبس قبعة.
+76f.m4a	دوّري عالصبي اللي لابس برنيطة.		(for a girl)	ابحثي عن الولد الذي يلبس قبعة.
+77.m4a	دوّر عالبنت اللي مو لابسة برنيطة.	Find the girl who is not wearing a hat.	(Who is it · L2)	ابحث عن البنت التي لا تلبس قبعة.
+77f.m4a	دوّري عالبنت اللي مو لابسة برنيطة.		(for a girl)	ابحثي عن البنت التي لا تلبس قبعة.
+78.m4a	دوّر عالصبي اللي مو لابس نضّارة.	Find the boy who is not wearing glasses.	(Who is it · L2)	ابحث عن الولد الذي لا يلبس نظارة.
+78f.m4a	دوّري عالصبي اللي مو لابس نضّارة.		(for a girl)	ابحثي عن الولد الذي لا يلبس نظارة.
+79.m4a	دوّر عالبنت اللي شعرها أصفر.	Find the girl with yellow hair.	(Who is it · L2)	ابحث عن البنت ذات الشعر الأصفر.
+79f.m4a	دوّري عالبنت اللي شعرها أصفر.		(for a girl)	ابحثي عن البنت ذات الشعر الأصفر.
+80.m4a	دوّر عالصبي اللي شعره أسود.	Find the boy with black hair.	(Who is it · L2)	ابحث عن الولد ذي الشعر الأسود.
+80f.m4a	دوّري عالصبي اللي شعره أسود.		(for a girl)	ابحثي عن الولد ذي الشعر الأسود.
+81.m4a	دوّر عالبنت اللي شعرها أسود ولابسة نضّارة.	Find the girl with black hair who is wearing glasses.	(Who is it · L3)	ابحث عن البنت ذات الشعر الأسود التي تلبس نظارة.
+81f.m4a	دوّري عالبنت اللي شعرها أسود ولابسة نضّارة.		(for a girl)	ابحثي عن البنت ذات الشعر الأسود التي تلبس نظارة.
+82.m4a	دوّر عالصبي اللي شعره أصفر ومو لابس نضّارة.	Find the boy with yellow hair who is not wearing glasses.	(Who is it · L3)	ابحث عن الولد ذي الشعر الأصفر الذي لا يلبس نظارة.
+82f.m4a	دوّري عالصبي اللي شعره أصفر ومو لابس نضّارة.		(for a girl)	ابحثي عن الولد ذي الشعر الأصفر الذي لا يلبس نظارة.
+83.m4a	دوّر عالبنت اللي شعرها أصفر ومو لابسة برنيطة.	Find the girl with yellow hair who is not wearing a hat.	(Who is it · L3)	ابحث عن البنت ذات الشعر الأصفر التي لا تلبس قبعة.
+83f.m4a	دوّري عالبنت اللي شعرها أصفر ومو لابسة برنيطة.		(for a girl)	ابحثي عن البنت ذات الشعر الأصفر التي لا تلبس قبعة.
+84.m4a	دوّر عالصبي اللي شعره أسود ولابس نضّارة.	Find the boy with black hair who is wearing glasses.	(Who is it · L3)	ابحث عن الولد ذي الشعر الأسود الذي يلبس نظارة.
+84f.m4a	دوّري عالصبي اللي شعره أسود ولابس نضّارة.		(for a girl)	ابحثي عن الولد ذي الشعر الأسود الذي يلبس نظارة.
+85.m4a	دوّر عالبنت اللي شعرها بنّي ولابسة برنيطة.	Find the girl with brown hair who is wearing a hat.	(Who is it · L3)	ابحث عن البنت ذات الشعر البنّي التي تلبس قبعة.
+85f.m4a	دوّري عالبنت اللي شعرها بنّي ولابسة برنيطة.		(for a girl)	ابحثي عن البنت ذات الشعر البنّي التي تلبس قبعة.
+86.m4a	لقيته!	You found it!	(Who is it · after each)	وجدته!
+86f.m4a	لقيتيه!		(for a girl)	وجدتِه!
