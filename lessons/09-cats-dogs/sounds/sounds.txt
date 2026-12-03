@@ -1,0 +1,111 @@
+Sounds for lesson 09-cats-dogs · spoken: Syrian (written text in the app: standard Arabic)
+Record each Syrian line as sounds/sy/<number>.m4a (a girl line: <number>f.m4a); the English line goes in sounds/en/<number>.m4a. Missing files use the device voice until you add them.
+Columns: file, spoken line, English, use, written line.
+
+1.m4a	أهلاً! اليوم رح نلعب مع البسّات والكلاب.	Hello! Today we’ll play with cats and dogs.	(Start)	أهلاً! اليوم سنلعب مع القطط والكلاب.
+2.m4a	اسمع منيح.	Listen carefully.	(Before each station)	اسمع جيداً.
+2f.m4a	اسمعي منيح.		(for a girl)	اسمعي جيداً.
+3.m4a	برافو!	Well done!	(Station done)	رائع!
+4.m4a	اسمع كمان مرة.	Listen again.	(After a wrong choice)	اسمع مرة أخرى.
+4f.m4a	اسمعي كمان مرة.		(for a girl)	اسمعي مرة أخرى.
+5.m4a	خلصنا! شاطر كتير.	All done! Great job.	(Lesson done)	انتهينا! عمل رائع.
+5f.m4a	خلصنا! شاطرة كتير.		(for a girl)	انتهينا! عمل رائع.
+6.m4a	شو عم يعمل؟ يلا نشوف.	What is it doing? Let’s see.	(Doing · intro)	ماذا يفعل؟ هيا نرَ.
+7.m4a	يلا نروح عدكّان الكلاب.	Let’s visit the dog shop.	(Shop · intro)	هيا نزور دكان الكلاب.
+8.m4a	البسّة متخبّية! يلا نلاقيها.	The cat is hiding! Let’s find it.	(Where · intro)	القطة تختبئ! هيا نجدها.
+9.m4a	يلا نلوّن البسّة والكلب.	Let’s colour the cat and the dog.	(Colouring · intro)	هيا نلوّن القطة والكلب.
+10.m4a	مياو… معي بسّة.	Meow… I’ve got a cat.	(Doing · L1)	مياو… معي قطة.
+11.m4a	هاو هاو… معي كلب.	Woof woof… I’ve got a dog.	(Doing · L1)	هاو هاو… معي كلب.
+12.m4a	شو عم تعمل البسّة؟ … نايمة.	What is the cat doing? … It’s sleeping.	(Doing · L1)	ماذا تفعل القطة؟ … تنام.
+13.m4a	شو عم يعمل الكلب؟ … عم ياكل.	What is the dog doing? … It’s eating.	(Doing · L1)	ماذا يفعل الكلب؟ … يأكل.
+14.m4a	شو عم تعمل البسّة؟ … عم تنطّ.	What is the cat doing? … It’s jumping.	(Doing · L1)	ماذا تفعل القطة؟ … تقفز.
+15.m4a	شو عم يعمل الكلب؟ … عم يلعب.	What is the dog doing? … It’s playing.	(Doing · L1)	ماذا يفعل الكلب؟ … يلعب.
+16.m4a	شو عم تعمل البسّة؟ … قاعدة.	What is the cat doing? … It’s sitting.	(Doing · L1)	ماذا تفعل القطة؟ … تجلس.
+17.m4a	شو عم يعمل الكلب؟ … عم يمشي.	What is the dog doing? … It’s walking.	(Doing · L1)	ماذا يفعل الكلب؟ … يمشي.
+18.m4a	البسّة نايمة.	The cat is sleeping.	(Doing · L2)	القطة تنام.
+19.m4a	الكلب نايم.	The dog is sleeping.	(Doing · L2)	الكلب ينام.
+20.m4a	البسّة عم تاكل.	The cat is eating.	(Doing · L2)	القطة تأكل.
+21.m4a	الكلب عم ينطّ.	The dog is jumping.	(Doing · L2)	الكلب يقفز.
+22.m4a	البسّة عم تلعب.	The cat is playing.	(Doing · L2)	القطة تلعب.
+23.m4a	الكلب قاعد.	The dog is sitting.	(Doing · L2)	الكلب يجلس.
+24.m4a	البسّة عم تمشي.	The cat is walking.	(Doing · L2)	القطة تمشي.
+25.m4a	البسّات نايمين.	The cats are sleeping.	(Doing · L3)	القطتان تنامان.
+26.m4a	الكلب نايم.	The dog is sleeping.	(Doing · L3)	الكلب ينام.
+27.m4a	الكلاب عم ينطّوا.	The dogs are jumping.	(Doing · L3)	الكلبان يقفزان.
+28.m4a	البسّة عم تنطّ.	The cat is jumping.	(Doing · L3)	القطة تقفز.
+29.m4a	البسّات عم يلعبوا.	The cats are playing.	(Doing · L3)	القطتان تلعبان.
+30.m4a	الكلاب عم ياكلوا.	The dogs are eating.	(Doing · L3)	الكلبان يأكلان.
+31.m4a	يا كلب الدكّان الحلو، مين بياخدك عالبيت؟	Little dog in the shop so sweet, who will take you home?	(Shop · song (sing it))	يا كلب الدكان الجميل، من سيأخذك إلى البيت؟
+32.m4a	بدّي الكلب يلّي… بتمّه عصاية.	I want the dog… with a stick in its mouth.	(Shop · L1)	أريد الكلب الذي… في فمه عصا.
+33.m4a	بدّي الكلب يلّي… عراسه شبرة.	I want the dog… with a bow on its head.	(Shop · L1)	أريد الكلب الذي… على رأسه ربطة.
+34.m4a	بدّي الكلب يلّي… معه طابة.	I want the dog… with a ball.	(Shop · L1)	أريد الكلب الذي… معه كرة.
+35.m4a	بدّي الكلب يلّي… وشّه موسّخ.	I want the dog… with a muddy face.	(Shop · L1)	أريد الكلب الذي… وجهه متّسخ.
+36.m4a	بدّي الكلب يلّي… عم يهزّ دنبه.	I want the dog… wagging its tail.	(Shop · L1)	أريد الكلب الذي… يهزّ ذيله.
+37.m4a	بدّي الكلب الأبيض يلّي بتمّه عصاية.	I want the white dog with a stick in its mouth.	(Shop · L2)	أريد الكلب الأبيض الذي في فمه عصا.
+38.m4a	بدّي الكلب البني يلّي عراسه شبرة.	I want the brown dog with a bow on its head.	(Shop · L2)	أريد الكلب البني الذي على رأسه ربطة.
+39.m4a	بدّي الكلب الرمادي يلّي معه طابة.	I want the grey dog with a ball.	(Shop · L2)	أريد الكلب الرمادي الذي معه كرة.
+40.m4a	بدّي الكلب الأبيض يلّي وشّه موسّخ.	I want the white dog with a muddy face.	(Shop · L2)	أريد الكلب الأبيض الذي وجهه متّسخ.
+41.m4a	بدّي الكلب البني يلّي عم يهزّ دنبه.	I want the brown dog wagging its tail.	(Shop · L2)	أريد الكلب البني الذي يهزّ ذيله.
+42.m4a	بدّي الكلب الرمادي يلّي بتمّه عصاية.	I want the grey dog with a stick in its mouth.	(Shop · L2)	أريد الكلب الرمادي الذي في فمه عصا.
+43.m4a	بدّي الكلب الكبير الأبيض يلّي بتمّه عصاية.	I want the big white dog with a stick in its mouth.	(Shop · L3)	أريد الكلب الكبير الأبيض الذي في فمه عصا.
+44.m4a	بدّي الكلب الصغير البني يلّي عراسه شبرة.	I want the little brown dog with a bow on its head.	(Shop · L3)	أريد الكلب الصغير البني الذي على رأسه ربطة.
+45.m4a	بدّي الكلب الكبير الرمادي يلّي معه طابة.	I want the big grey dog with a ball.	(Shop · L3)	أريد الكلب الكبير الرمادي الذي معه كرة.
+46.m4a	بدّي الكلب الصغير الأبيض يلّي وشّه موسّخ.	I want the little white dog with a muddy face.	(Shop · L3)	أريد الكلب الصغير الأبيض الذي وجهه متّسخ.
+47.m4a	بدّي الكلب الكبير البني يلّي عم يهزّ دنبه.	I want the big brown dog wagging its tail.	(Shop · L3)	أريد الكلب الكبير البني الذي يهزّ ذيله.
+48.m4a	بدّي الكلب الصغير الرمادي يلّي بتمّه عصاية.	I want the little grey dog with a stick in its mouth.	(Shop · L3)	أريد الكلب الصغير الرمادي الذي في فمه عصا.
+49.m4a	يلا عالبيت!	Let’s go home!	(Shop · after choosing)	هيا إلى البيت!
+50.m4a	غمّض عيونك… وين البسّة؟	Close your eyes… where is the cat?	(Where · start)	أغمض عينيك… أين القطة؟
+50f.m4a	غمّضي عيونك… وين البسّة؟		(for a girl)	أغمضي عينيك… أين القطة؟
+51.m4a	البسّة تحت… التخت.	The cat is under… the bed.	(Where · L1)	القطة تحت… السرير.
+52.m4a	البسّة تحت… الكرسي.	The cat is under… the chair.	(Where · L1)	القطة تحت… الكرسي.
+53.m4a	البسّة تحت… الطاولة.	The cat is under… the table.	(Where · L1)	القطة تحت… الطاولة.
+54.m4a	البسّة تحت… الصوفا.	The cat is under… the sofa.	(Where · L1)	القطة تحت… الأريكة.
+55.m4a	البسّة تحت… الخزانة.	The cat is under… the cupboard.	(Where · L1)	القطة تحت… الخزانة.
+56.m4a	البسّة البرتقانية تحت الكرسي.	The orange cat is under the chair.	(Where · L2)	القطة البرتقالية تحت الكرسي.
+57.m4a	البسّة الرمادية تحت التخت.	The grey cat is under the bed.	(Where · L2)	القطة الرمادية تحت السرير.
+58.m4a	البسّة البيضا تحت الطاولة.	The white cat is under the table.	(Where · L2)	القطة البيضاء تحت الطاولة.
+59.m4a	البسّة البرتقانية تحت الصوفا.	The orange cat is under the sofa.	(Where · L2)	القطة البرتقالية تحت الأريكة.
+60.m4a	البسّة الرمادية تحت الخزانة.	The grey cat is under the cupboard.	(Where · L2)	القطة الرمادية تحت الخزانة.
+61.m4a	البسّة البيضا تحت التخت.	The white cat is under the bed.	(Where · L2)	القطة البيضاء تحت السرير.
+62.m4a	البسّة الصغيرة الرمادية تحت الطاولة.	The little grey cat is under the table.	(Where · L3)	القطة الصغيرة الرمادية تحت الطاولة.
+63.m4a	البسّة الكبيرة البرتقانية تحت التخت.	The big orange cat is under the bed.	(Where · L3)	القطة الكبيرة البرتقالية تحت السرير.
+64.m4a	البسّة الصغيرة البيضا تحت الكرسي.	The little white cat is under the chair.	(Where · L3)	القطة الصغيرة البيضاء تحت الكرسي.
+65.m4a	البسّة الكبيرة الرمادية تحت الصوفا.	The big grey cat is under the sofa.	(Where · L3)	القطة الكبيرة الرمادية تحت الأريكة.
+66.m4a	البسّة الصغيرة البرتقانية تحت الخزانة.	The little orange cat is under the cupboard.	(Where · L3)	القطة الصغيرة البرتقالية تحت الخزانة.
+67.m4a	البسّة الكبيرة البيضا تحت الطاولة.	The big white cat is under the table.	(Where · L3)	القطة الكبيرة البيضاء تحت الطاولة.
+68.m4a	لقيناها!	We found it!	(Where · after finding)	وجدناها!
+69.m4a	لوّن… الدنب.	Colour… the tail.	(Colouring · L1)	لوّن… الذيل.
+69f.m4a	لوّني… الدنب.		(for a girl)	لوّني… الذيل.
+70.m4a	لوّن… الدينات.	Colour… the ears.	(Colouring · L1)	لوّن… الأذنين.
+70f.m4a	لوّني… الدينات.		(for a girl)	لوّني… الأذنين.
+71.m4a	لوّن… الرجلين.	Colour… the legs.	(Colouring · L1)	لوّن… الأرجل.
+71f.m4a	لوّني… الرجلين.		(for a girl)	لوّني… الأرجل.
+72.m4a	لوّن… الراس.	Colour… the head.	(Colouring · L1)	لوّن… الرأس.
+72f.m4a	لوّني… الراس.		(for a girl)	لوّني… الرأس.
+73.m4a	لوّن… البطن.	Colour… the tummy.	(Colouring · L1)	لوّن… البطن.
+73f.m4a	لوّني… البطن.		(for a girl)	لوّني… البطن.
+74.m4a	لوّن دنب البسّة.	Colour the cat’s tail.	(Colouring · L2)	لوّن ذيل القطة.
+74f.m4a	لوّني دنب البسّة.		(for a girl)	لوّني ذيل القطة.
+75.m4a	لوّن دينات الكلب.	Colour the dog’s ears.	(Colouring · L2)	لوّن أذني الكلب.
+75f.m4a	لوّني دينات الكلب.		(for a girl)	لوّني أذني الكلب.
+76.m4a	لوّن رجلين البسّة.	Colour the cat’s legs.	(Colouring · L2)	لوّن أرجل القطة.
+76f.m4a	لوّني رجلين البسّة.		(for a girl)	لوّني أرجل القطة.
+77.m4a	لوّن دنب الكلب.	Colour the dog’s tail.	(Colouring · L2)	لوّن ذيل الكلب.
+77f.m4a	لوّني دنب الكلب.		(for a girl)	لوّني ذيل الكلب.
+78.m4a	لوّن راس البسّة.	Colour the cat’s head.	(Colouring · L2)	لوّن رأس القطة.
+78f.m4a	لوّني راس البسّة.		(for a girl)	لوّني رأس القطة.
+79.m4a	لوّن بطن الكلب.	Colour the dog’s tummy.	(Colouring · L2)	لوّن بطن الكلب.
+79f.m4a	لوّني بطن الكلب.		(for a girl)	لوّني بطن الكلب.
+80.m4a	لوّن دنب البسّة بالأخضر.	Colour the cat’s tail green.	(Colouring · L3)	لوّن ذيل القطة بالأخضر.
+80f.m4a	لوّني دنب البسّة بالأخضر.		(for a girl)	لوّني ذيل القطة بالأخضر.
+81.m4a	لوّن دينات الكلب بالأزرق.	Colour the dog’s ears blue.	(Colouring · L3)	لوّن أذني الكلب بالأزرق.
+81f.m4a	لوّني دينات الكلب بالأزرق.		(for a girl)	لوّني أذني الكلب بالأزرق.
+82.m4a	لوّن بطن البسّة بالأصفر.	Colour the cat’s tummy yellow.	(Colouring · L3)	لوّن بطن القطة بالأصفر.
+82f.m4a	لوّني بطن البسّة بالأصفر.		(for a girl)	لوّني بطن القطة بالأصفر.
+83.m4a	لوّن دنب الكلب بالأحمر.	Colour the dog’s tail red.	(Colouring · L3)	لوّن ذيل الكلب بالأحمر.
+83f.m4a	لوّني دنب الكلب بالأحمر.		(for a girl)	لوّني ذيل الكلب بالأحمر.
+84.m4a	لوّن رجلين البسّة بالأزرق.	Colour the cat’s legs blue.	(Colouring · L3)	لوّن أرجل القطة بالأزرق.
+84f.m4a	لوّني رجلين البسّة بالأزرق.		(for a girl)	لوّني أرجل القطة بالأزرق.
+85.m4a	لوّن راس الكلب بالأصفر.	Colour the dog’s head yellow.	(Colouring · L3)	لوّن رأس الكلب بالأصفر.
+85f.m4a	لوّني راس الكلب بالأصفر.		(for a girl)	لوّني رأس الكلب بالأصفر.
+86.m4a	شو حلوين!	How lovely they look!	(Colouring · end)	ما أجملهما!

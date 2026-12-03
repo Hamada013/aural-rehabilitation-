@@ -20,7 +20,13 @@ const still=()=>matchMedia('(prefers-reduced-motion:reduce)').matches;
 
 // The kid's picture: the drawn head from the shared accounts window (the same one as on the dashboard).
 const face=k=>window.SuiteAccounts?.avatarFor(k)?.outerHTML||I.avatar(k.avatar);
-// The line for this child: the girl's wording (assets/girl-lines.js) when the account is a girl's, else null.
+// Spoken Arabic: the dialect's line for a sound number of this lesson (assets/dialects/<id>.js). Written text stays standard.
+const DIALECT='sy',LESSON_DIR=location.pathname.split('/').at(-2);
+function spoken(s){
+ const d=window.AURAL_DIALECTS?.[DIALECT],girl=S?.girl()&&d?.girl[LESSON_DIR]?.[s.n];
+ return EN?{file:`en/${s.n}`,text:s.textEn||s.text}:{file:`${DIALECT}/${s.n}${girl?'f':''}`,text:girl||d?.lines[LESSON_DIR]?.[s.n]||s.text};
+}
+// The written line for this child: the girl's wording (assets/girl-lines.js) when the account is a girl's, else null.
 const girlLine=text=>!EN&&S?.girl()&&window.AURAL_GIRL?.[text]||null;
 const forKid=text=>girlLine(text)||(!EN&&S?.girl()&&window.AURAL_GIRL_SHOWN?.[text])||text;
 // Started from «اليوم»: one big tap first, because browsers play no sound before a touch.
@@ -157,5 +163,5 @@ function swipe(el,onForward,onBack){
   if(Math.abs(dx)<50||Math.abs(dx)<Math.abs(dy)*1.5||Date.now()-t0>900)return;((dx>0)!==EN?onForward:onBack)?.();});
  el.addEventListener('pointercancel',()=>x0=null);
 }
-window.AURAL_KIT={ar,esc,t,P,EN,face,girlLine,forKid,tapToStart,burst,rate,book,bookTools,guide,swipe,dragPick};
+window.AURAL_KIT={ar,esc,t,P,EN,face,girlLine,forKid,spoken,DIALECT,tapToStart,burst,rate,book,bookTools,guide,swipe,dragPick};
 })();

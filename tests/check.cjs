@@ -20,6 +20,9 @@ for(const l of lessons){assert.ok(Array.isArray(l.stations)&&l.stations.length,'
 const sw=fs.readFileSync(path.join(root,'sw.js'),'utf8');for(const f of JSON.parse(sw.match(/SHELL=(\[[^\]]*\])/)[1].replace(/'/g,'"')))if(f!=='./')assert.ok(fs.existsSync(path.join(root,f)),'offline file missing '+f);
 console.log(`PASS: stands alone, manifest and icons valid, ${lessons.length} lessons, offline files present.`);
 require('child_process').execFileSync(process.execPath,[path.join(root,'scripts/recording-pdf.cjs'),'--check'],{stdio:'inherit'});
-// every girl line matches a line that still exists
-{const gw={};new Function('window',fs.readFileSync(path.join(root,'assets/girl-lines.js'),'utf8'))(gw);const all=walk('lessons').filter(f=>f.endsWith('sounds.txt')).map(f=>fs.readFileSync(path.join(root,f),'utf8')).join('\n');
-for(const k of Object.keys(gw.AURAL_GIRL))assert.ok(all.includes('\t'+k+'\t'),'girl line without its boy line: '+k);}
+// every sound has its spoken (dialect) line and nothing is left over; written text holds no common dialect words
+{const gw={};for(const f of ['dialects/sy','girl-lines'])new Function('window',fs.readFileSync(path.join(root,`assets/${f}.js`),'utf8'))(gw);
+for(const f of walk('lessons').filter(f=>f.endsWith('sounds.txt'))){const d=f.split('/')[1],rows=fs.readFileSync(path.join(root,f),'utf8').split('\n').map(l=>l.split('\t')).filter(c=>/^\d+\.m4a$/.test(c[0])),D=gw.AURAL_DIALECTS.sy;
+ assert.ok(!rows.some(r=>r[1]==='MISSING'),d+': a sound has no spoken line');assert.deepEqual(Object.keys(D.lines[d]).map(Number),rows.map(r=>parseInt(r[0])),d+': spoken lines and sounds differ');for(const n of Object.keys(D.girl[d]||{}))assert.ok(D.lines[d][n],d+': girl line '+n);}
+const bad=/(^|[\s«(…،])(شو|وين|مين|هلّق|منيح|كمان|هاد|هاي|هون|يلّي|اللي|بدّي|بدّه|بدها|لازم|متل|تلات|عم|رح|ليش|حطّ|حطّوا|جيبوا|خلّوه|بيصير|دنب|دينات|البسّة|الباص|تيتا|جدّو|عالطاولة|شوي|لاقي|شيل|الصبي)(?=[\s».،؟!…:)]|$)/;
+for(const f of ['assets/lessons.js','assets/i18n.js',...walk('lessons').filter(f=>/(data|guides)\.js$/.test(f))]){const src=fs.readFileSync(path.join(root,f),'utf8').replace(/\/\*[\s\S]*?\*\//g,'').replace(/^\s*\/\/.*$/gm,'');for(const m of src.matchAll(/(['"`])((?:(?!\1)[^\\\n])*)\1/g))assert.ok(!bad.test(m[2]),`dialect word in written text, ${f}: ${m[2]}`);}}

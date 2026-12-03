@@ -28,7 +28,7 @@ To build a new lesson from a therapy kit PDF, use the `new-lesson` skill (`.clau
 - 4 stations × 3 levels. Level = units of information to listen for: L1 one, L2 two, L3 three (or two directions in a row).
 - A station is `{intro, rounds(), init(), round(r), step(r,s,id,btn), tray(r,s), finish(r), tools(r), manual}` in `game.js`.
   A round has `say:[sound keys]` and `steps:[{where:'tray'|'stage', kind, options, answer | answers | taps, only, say}]`.
-- Sounds: every key in `data.js` `sounds` → `sounds/<n>.m4a`; missing files fall back to the device's Arabic voice, then a caption.
+- Sounds: every key in `data.js` `sounds` → `sounds/sy/<n>.m4a` (English `sounds/en/`); missing files fall back to the device's Arabic voice, then a caption.
   After editing `data.js`, run `node scripts/sounds-list.cjs`. Keep numbers stable once recorded.
 - Unlocking: finishing a level (every station played) opens the next level; finishing L1 of a lesson opens L1 of the next.
   Therapist mode (side list switch, code `013`) opens everything and shows 20/40/60/80% goal ratings after each station.
@@ -52,7 +52,8 @@ To build a new lesson from a therapy kit PDF, use the `new-lesson` skill (`.clau
   is unreliable (the book uses a two-half opacity swap instead); `form.name` is the form's name (use `form.elements.name`).
 - **VS Code Live Server** injects a script before the first `</svg>` of an `.svg` file: covers must be a single `<svg>`
   (`scripts/cover.cjs` flattens nested ones; `tests/check.cjs` enforces it).
-- **Arabic:** Syrian dialect, short sentences. L1: put the new word last (acoustic highlighting). Arabic-Indic digits via
+- **Arabic:** written text = simple Modern Standard Arabic everywhere (screens, books, goals, guides). Spoken lines = Syrian, in
+  `assets/dialects/sy.js` by lesson and sound number; recordings in `sounds/sy/`. More dialects may come: one file + one folder each. Short sentences. L1: put the new word last (acoustic highlighting). Arabic-Indic digits via
   `ar()`; write counts as «٣ من ٨», not «٣/٨». All text in HTML, never inside pictures.
 - **Kits:** activity ideas may come from published kits (e.g. MED-EL Lesson Kits). Words, rounds and pictures must be our own —
   never copy their text or images.
@@ -60,7 +61,7 @@ To build a new lesson from a therapy kit PDF, use the `new-lesson` skill (`.clau
 - **Test only what changed** (the user asked): a targeted browser run, e.g. `APP_LESSON=08-animals APP_ONLY=phone,ipad`, or a small
   Playwright script on the changed screen. Never the full suite (all lessons × sizes × engines ≈ 20 min) unless asked.
 
-- **Boy / girl:** a line that speaks to the child and changes for a girl goes in `assets/girl-lines.js` (boy text → girl text); its recording is `<n>f.m4a`.
+- **Boy / girl:** a line that speaks to the child and changes for a girl has its spoken form in `assets/dialects/sy.js` `girl` (recording `sounds/sy/<n>f.m4a`) and its written form in `assets/girl-lines.js`.
 - **Missed items:** every station (except read-along books) ends with one unscored repeat round of the missed items (`repeatMissed` in each `game.js`).
 - **Recording list:** after adding a lesson, changing a spoken line or adding recordings, run `node scripts/sounds-list.cjs` then
   `NODE_PATH=../vocabulary-builder/node_modules node scripts/recording-pdf.cjs` (rebuilds `recordings.pdf`, the user's list to record; `tests/check.cjs` fails if it is old).

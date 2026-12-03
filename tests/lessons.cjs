@@ -89,5 +89,28 @@ for(const[o,v]of Object.entries(D.objects))assert.ok(Object.values(D.objects).fi
  N.book.forEach(b=>{['ask.','says.','rhyme.'].forEach(x=>need8(x+b.p));need8('it.'+b.k);assert.ok(NA.places.includes(b.p)&&N.soundsLike.some(g=>g.includes(b.k)));});
  console.log(`PASS: lesson 8 has ${N.sounds.length} sounds, all rounds and pictures complete.`);
 }
+// Lesson 9 · قطط وكلاب
+{
+ const d9=path.join(root,'lessons/09-cats-dogs'),w9={};for(const f of ['data.js','art.js'])new Function('window',fs.readFileSync(path.join(d9,f),'utf8'))(w9);
+ const N=w9.MY_PETS,NA=w9.PETS_ART,k9=new Set(N.sounds.map(s=>s.key)),n9=k=>assert.ok(k9.has(k),'lesson 9 missing sound '+k);
+ assert.equal(k9.size,N.sounds.length);for(const s of N.sounds)assert.ok(s.text&&s.textEn&&!/undefined/.test(s.text+s.textEn),s.key);
+ ['welcome','listen','bravo','again','done','have.cat','have.dog','song','home','eyes','found','pretty',...N.stations.map(s=>'intro.'+s.id)].forEach(n9);
+ N.l1.forEach(x=>n9('do.'+x.join('.')));N.l2.forEach(x=>n9('is.'+x.join('.')));N.l3.forEach(x=>n9('num.'+x.join('.')));
+ for(const[i,l]of['s1','s2','s3'].entries())N[l].forEach(x=>n9(`shop${i+1}.`+[].concat(x).join('.')));for(const[i,l]of['w1','w2','w3'].entries())N[l].forEach(x=>n9((i?`under${i+1}.`:'under.')+[].concat(x).join('.')));for(const[i,l]of['k1','k2','k3'].entries())N[l].forEach(x=>n9(`col${i+1}.`+[].concat(x).join('.')));
+ for(const v of Object.keys(N.verbs))for(const k of ['cat','dog'])assert.ok(NA.poses.includes(v)&&NA.pet(k,'grey',v).length>300);for(const f of N.w1)assert.ok(NA.furn.includes(f));for(const f of N.s1)assert.ok(!/undefined/.test(NA.shopDog('white',f)));
+ for(const k of ['cat','dog'])for(const p of N.k1)assert.equal(NA.SPOT[k][p].length,4);
+ console.log(`PASS: lesson 9 has ${N.sounds.length} sounds, all rounds and pictures complete.`);
+}
+// Lesson 10 · جسمي
+{
+ const d=path.join(root,'lessons/10-body'),w={};for(const f of ['data.js','art.js'])new Function('window',fs.readFileSync(path.join(d,f),'utf8'))(w);
+ const N=w.MY_BODY,A=w.BODY_ART,k=new Set(N.sounds.map(s=>s.key)),n=x=>assert.ok(k.has(x),'lesson 10 missing sound '+x);
+ assert.equal(k.size,N.sounds.length);for(const s of N.sounds)assert.ok(s.text&&s.textEn&&!/undefined/.test(s.text+s.textEn),s.key);
+ ['welcome','listen','bravo','again','done','rule','fooled','together','q.hit','q.where','better',...N.stations.map(s=>'intro.'+s.id)].forEach(n);
+ N.s1.forEach(x=>n('touch.'+x));N.s2.forEach(x=>n('touch2.'+x.join('.')));N.s3.forEach(x=>n('touch3.'+x.slice(1).join('.')));N.m1.forEach(x=>n('do.'+x));N.m2.forEach(x=>n('do2.'+x.join('.')));N.m3.forEach(x=>n('do3.'+x.join('.')));
+ N.b1.forEach(x=>n('hurt.'+x));N.b2.forEach(x=>n('hap.'+x.join('.')));N.b3.forEach(x=>n('story.'+x.join('.')));N.song.forEach((x,i)=>{n('sing.'+x);n('which.'+x);if(i)n('before.'+x);assert.ok(A.poses.includes(x));});N.n2.forEach(x=>n('two.'+x.join('.')));
+ for(const p of Object.keys(N.parts))assert.ok(A.parts.includes(p),p);for(const v of Object.keys(N.verbs))assert.ok(A.poses.includes(v),v);for(const o of [N.happened,N.doing,N.hit])for(const x of Object.keys(o))assert.ok(A.stories.includes(x)||A.poses.includes(x),x);
+ console.log(`PASS: lesson 10 has ${N.sounds.length} sounds, all rounds and pictures complete.`);
+}
 execFileSync(process.execPath,[path.join(root,'scripts/sounds-list.cjs'),'--check'],{stdio:'inherit'});
 console.log(`PASS: lesson 4 has ${D.sounds.length} sounds, all rounds and pictures complete, sounds.txt up to date.`);

@@ -28,22 +28,22 @@ const player=new Audio();player.preload='auto';
 const files=new Map();
 const SILENT='data:audio/wav;base64,UklGRiQAAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YQAAAAA=';
 function file(n){
- if(!files.has(n))files.set(n,(async()=>{try{const r=await fetch(`sounds/${EN?'en/':''}${n}.m4a`);const t=r.headers.get('content-type')||'';if(!r.ok||t.includes('text/html'))return null;const b=await r.blob();return b.size?URL.createObjectURL(b):null;}catch{return null;}})());
+ if(!files.has(n))files.set(n,(async()=>{try{const r=await fetch(`sounds/${n}.m4a`);const t=r.headers.get('content-type')||'';if(!r.ok||t.includes('text/html'))return null;const b=await r.blob();return b.size?URL.createObjectURL(b):null;}catch{return null;}})());
  return files.get(n);
 }
 let voice=null;const pickVoice=()=>{try{voice=speechSynthesis.getVoices().find(v=>(EN?/^en/i:/^ar/i).test(v.lang))||null;}catch{voice=null;}};
 if('speechSynthesis' in window){pickVoice();speechSynthesis.addEventListener?.('voiceschanged',pickVoice);}
 let capTimer=0;
 function caption(text){const c=$('caption');c.textContent=text;c.hidden=false;clearTimeout(capTimer);capTimer=setTimeout(()=>c.hidden=true,2600);}
-function speak(text){return new Promise(res=>{if(!voice)pickVoice();
- if(!voice){caption(text);setTimeout(res,1500);return;}
+function speak(text,shown=text){return new Promise(res=>{if(!voice)pickVoice();
+ if(!voice){caption(shown);setTimeout(res,1500);return;}
  const u=new SpeechSynthesisUtterance(text);u.voice=voice;u.lang=voice.lang;u.rate=.85;u.onend=u.onerror=()=>res();
  speechSynthesis.speak(u);setTimeout(res,Math.max(2500,text.length*160));});}
 async function sayOne(key){
  const s=SOUND[key];if(!s)return;
- const girl=window.AURAL_KIT.girlLine(s.text),url=await file(girl?s.n+'f':s.n);
+ const sp=window.AURAL_KIT.spoken(s),url=await file(sp.file);
  if(url){player.src=url;await new Promise(res=>{player.onended=player.onerror=player.onpause=res;player.play().catch(res);});}
- else await speak(girl||P(s,'text'));
+ else await speak(sp.text,EN?s.textEn:window.AURAL_KIT.forKid(s.text));
 }
 let chain=0;
 function hush(){chain++;player.pause();try{speechSynthesis.cancel();}catch{}document.body.classList.remove('speaking');}
@@ -59,7 +59,7 @@ function tone(ok){if(!ctx)return;const t=ctx.currentTime;(ok?[660,880,1175]:[330
 /* ---------- pictures and names for every kind of choice ---------- */
 const passId=p=>`${p.kind}-${p.hair}-${p.shirt}`,passOf=id=>{const[kind,hair,shirt]=id.split('-');return{kind,hair,shirt};};
 const verse=id=>D.song.find(v=>v.id===id);
-const passName=id=>{const p=passOf(id);return EN?`the ${p.kind} with ${D.hair[p.hair].en} hair and a ${P(D.colors[p.shirt],'name')} top`:p.kind==='girl'?`البنت يلّي شعرها ${D.hair[p.hair].ar} ولابسة كنزة ${D.colors[p.shirt].fem}`:`الصبي يلّي شعره ${D.hair[p.hair].ar} ولابس كنزة ${D.colors[p.shirt].fem}`;};
+const passName=id=>{const p=passOf(id);return EN?`the ${p.kind} with ${D.hair[p.hair].en} hair and a ${P(D.colors[p.shirt],'name')} top`:p.kind==='girl'?`البنت التي شعرها ${D.hair[p.hair].ar} وتلبس كنزة ${D.colors[p.shirt].fem}`:`الولد الذي شعره ${D.hair[p.hair].ar} ويلبس كنزة ${D.colors[p.shirt].fem}`;};
 const NAME={part:id=>P(D.parts[id],'name'),pass:passName,spart:id=>EN?verse(id).partEn:verse(id).part,sact:id=>EN?verse(id).actEn:verse(id).act,
  dice:n=>ar(n),person:id=>P(D.people[id],'name'),thing:id=>P(D.things[id],'name')};
 const ART={part:A.part,pass:id=>A.passenger(passOf(id)),spart:A.songPart,sact:A.songAct,dice:n=>A.dice(+n),person:id=>PEOPLE_ART.person(id),thing:A.thing};

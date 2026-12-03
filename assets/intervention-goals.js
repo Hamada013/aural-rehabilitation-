@@ -8,7 +8,7 @@
     const APP = { id: 'aural', name: 'التأهيل السمعي', therapistKey: 'aural-rehabilitation-therapist', progress: () => root.AuralProgress };
     const LESSONS = root.AURAL_LESSONS || [];
     const GOALS = LESSONS.map(lesson => ({
-        id: lesson.id, title: lesson.title, text: 'يسمع الطفل ويفهم ويحكي في درس «' + lesson.title + '»: ' + (lesson.subtitle || '') + '.', sources: lesson.source ? ['medel-babies', 'asha-hl'] : ['medel', 'asha-hl'],
+        id: lesson.id, title: lesson.title, text: 'يسمع الطفل ويفهم ويتكلّم في درس «' + lesson.title + '»: ' + (lesson.subtitle || '') + '.', sources: lesson.source ? ['medel-babies', 'asha-hl'] : ['medel', 'asha-hl'],
         short: [1, 2, 3].flatMap(level => (lesson.goals?.[level]?.items || []).map((goal, index) => ({
             id: `${lesson.id}.${level}.${index}`, text: goal.text, where: `${lesson.title} · المستوى ${level}`,
             lesson: lesson.id, level, stations: goal.stations || lesson.stations.map(s => s.id), speak: !!goal.speak
@@ -21,7 +21,7 @@
     };
     // Ready plans; the plan also fills itself with the level the child is playing (assets/store.js, syncPlan).
     const pick = (ids, level) => GOALS.filter(g => ids.includes(g.id)).flatMap(g => g.short.filter(s => s.level === level).map(s => s.id));
-    const FIRST = ['b-routines', 'b-mess', 'b-move'], NEXT = ['my-house', 'my-kitchen', 'transport', 'buses', 'animals'];
+    const FIRST = ['b-routines', 'b-mess', 'b-move'], NEXT = ['my-house', 'my-kitchen', 'transport', 'buses', 'animals', 'pets', 'body'];
     const PLANS = [
         { id: 'start', title: 'بداية', text: 'أصوات اللعب: الدروس ١–٣، المستوى الأول', goals: pick(FIRST, 1) },
         { id: 'middle', title: 'متوسط', text: 'معلومة واحدة: الدروس من ٤، المستوى الأول', goals: pick(NEXT, 1) },

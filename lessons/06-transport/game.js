@@ -28,22 +28,22 @@ const player=new Audio();player.preload='auto';
 const files=new Map();
 const SILENT='data:audio/wav;base64,UklGRiQAAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YQAAAAA=';
 function file(n){
- if(!files.has(n))files.set(n,(async()=>{try{const r=await fetch(`sounds/${EN?'en/':''}${n}.m4a`);const t=r.headers.get('content-type')||'';if(!r.ok||t.includes('text/html'))return null;const b=await r.blob();return b.size?URL.createObjectURL(b):null;}catch{return null;}})());
+ if(!files.has(n))files.set(n,(async()=>{try{const r=await fetch(`sounds/${n}.m4a`);const t=r.headers.get('content-type')||'';if(!r.ok||t.includes('text/html'))return null;const b=await r.blob();return b.size?URL.createObjectURL(b):null;}catch{return null;}})());
  return files.get(n);
 }
 let voice=null;const pickVoice=()=>{try{voice=speechSynthesis.getVoices().find(v=>(EN?/^en/i:/^ar/i).test(v.lang))||null;}catch{voice=null;}};
 if('speechSynthesis' in window){pickVoice();speechSynthesis.addEventListener?.('voiceschanged',pickVoice);}
 let capTimer=0;
 function caption(text){const c=$('caption');c.textContent=text;c.hidden=false;clearTimeout(capTimer);capTimer=setTimeout(()=>c.hidden=true,2600);}
-function speak(text){return new Promise(res=>{if(!voice)pickVoice();
- if(!voice){caption(text);setTimeout(res,1500);return;}
+function speak(text,shown=text){return new Promise(res=>{if(!voice)pickVoice();
+ if(!voice){caption(shown);setTimeout(res,1500);return;}
  const u=new SpeechSynthesisUtterance(text);u.voice=voice;u.lang=voice.lang;u.rate=.85;u.onend=u.onerror=()=>res();
  speechSynthesis.speak(u);setTimeout(res,Math.max(2500,text.length*160));});}
 async function sayOne(key){
  const s=SOUND[key];if(!s)return;
- const girl=window.AURAL_KIT.girlLine(s.text),url=await file(girl?s.n+'f':s.n);
+ const sp=window.AURAL_KIT.spoken(s),url=await file(sp.file);
  if(url){player.src=url;await new Promise(res=>{player.onended=player.onerror=player.onpause=res;player.play().catch(res);});}
- else await speak(girl||P(s,'text'));
+ else await speak(sp.text,EN?s.textEn:window.AURAL_KIT.forKid(s.text));
 }
 let chain=0;
 function hush(){chain++;player.pause();try{speechSynthesis.cancel();}catch{}document.body.classList.remove('speaking');}
@@ -119,7 +119,7 @@ const ST={
    return D.grid.map((g,i)=>({item:g.item,say:['grid.'+(i+1)],steps:[{where:'tray',kind:'item',options:mix(g.item,2),answer:g.item},{where:'stage',only:'.cell3',answer:`cell:${g.row}-${g.col}`}]}));
   },
   init(){
-   if(level<3){stage.innerHTML=`<div class="mats">${['animals','transport'].map(m=>`<button class="mat m-${m}" type="button" data-choice="mat:${m}" aria-label="${esc(P(D.sounds.find(s=>s.key==='mat.'+m),'text'))}" disabled><span class="mat-head">${m==='animals'?A.animal('cat')+A.animal('dog'):A.vehicle('plane')+A.vehicle('bus')}<b>${EN?(m==='animals'?'Animals':'Transport'):(m==='animals'?'حيوانات':'مواصلات')}</b></span><span class="mat-items"></span></button>`).join('')}</div>`;return;}
+   if(level<3){stage.innerHTML=`<div class="mats">${['animals','transport'].map(m=>`<button class="mat m-${m}" type="button" data-choice="mat:${m}" aria-label="${esc(P(D.sounds.find(s=>s.key==='mat.'+m),'text'))}" disabled><span class="mat-head">${m==='animals'?A.animal('cat')+A.animal('dog'):A.vehicle('plane')+A.vehicle('bus')}<b>${EN?(m==='animals'?'Animals':'Transport'):(m==='animals'?'حيوانات':'وسائل نقل')}</b></span><span class="mat-items"></span></button>`).join('')}</div>`;return;}
    stage.innerHTML=`<div class="grid3">${[0,1,2].map(r=>[0,1,2].map(c=>`<button class="cell3" type="button" data-choice="cell:${r}-${c}" aria-label="${r+1}·${c+1}" disabled></button>`).join('')).join('')}</div>`;
   },
   tray(r,s){return s.where==='stage'?held('item',r.item):'';},
@@ -167,7 +167,7 @@ const ST={
   },
   init(){scene.book=KIT.book(stage);},
   page(from,to,n,legs){
-   const lines=[P(D.sounds.find(s=>s.key==='page.'+from),'text'),to?`${EN?'Next stop:':'المحطة الجاية:'} ${P(D.trip[to],'name')}`:''];
+   const lines=[P(D.sounds.find(s=>s.key==='page.'+from),'text'),to?`${EN?'Next stop:':'المحطة التالية:'} ${P(D.trip[to],'name')}`:''];
    scene.book.show({pic:`<div class="trip-pic">${A.trip(from)}<span class="girl">${PEOPLE_ART.person('girl')}</span>${legs?`<span class="trip-slots">${legs.map(()=>'<i class="tslot"></i>').join('')}</span>`:''}</div>`,
     text:`<p class="page-text"><span>${esc(lines[0])}</span><span>${esc(lines[1])}</span></p>`,num:ar(n)});
   },

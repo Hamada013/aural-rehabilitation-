@@ -1,121 +1,121 @@
-Sounds for lesson 06-transport
-Record each line as sounds/<number>.m4a (for example 1.m4a); the English line goes in sounds/en/<number>.m4a. Missing files use the device voice until you add them.
-Online, new files are picked up automatically; once played they also work offline.
+Sounds for lesson 06-transport · spoken: Syrian (written text in the app: standard Arabic)
+Record each Syrian line as sounds/sy/<number>.m4a (a girl line: <number>f.m4a); the English line goes in sounds/en/<number>.m4a. Missing files use the device voice until you add them.
+Columns: file, spoken line, English, use, written line.
 
-1.m4a	أهلاً! اليوم رح نلعب بالمواصلات.	Hello! Today we’ll play with things that go.	(Lesson start)
-2.m4a	اسمع منيح.	Listen carefully.	(Before the first round)
-2f.m4a	اسمعي منيح.		(for a girl)
-3.m4a	برافو!	Well done!	(End of a station)
-4.m4a	اسمع كمان مرة.	Listen again.	(After a wrong choice)
-4f.m4a	اسمعي كمان مرة.		(for a girl)
-5.m4a	خلصنا! وصلنا لكل مكان.	All done! We went everywhere.	(All four stations finished)
-6.m4a	يلا نلعب بصندوق البريد.	Let’s play the posting box.	(Station 1 start)
-7.m4a	يلا نرتّب: الحيوانات لحال، والمواصلات لحال.	Let’s sort: animals here, transport there.	(Station 2 start)
-8.m4a	وين بتروح كل وحدة؟	Where does each one go?	(Station 3 start)
-9.m4a	الطريق طويل للدكّان. يلا نساعد البنت توصل.	It’s a long way to the shop. Let’s help the girl get there.	(Station 4 start)
-10.m4a	حطّها جوّا!	Put it in!	(Posting box · after a match)
-10f.m4a	حطّيها جوّا!		(for a girl)
-11.m4a	بيب بيب! معي… سيارة.	Beep beep! I’ve got… a car.	(Post · L1)
-12.m4a	هووون هووون! معي… باص.	Honk honk! I’ve got… a bus.	(Post · L1)
-13.m4a	تشو تشو! معي… قطار.	Choo choo! I’ve got… a train.	(Post · L1)
-14.m4a	ووووووو! معي… طيارة.	Zoooom! I’ve got… a plane.	(Post · L1)
-15.m4a	تك تك تك! معي… هليكوبتر.	Chop chop chop! I’ve got… a helicopter.	(Post · L1)
-16.m4a	توووووت! معي… سفينة.	Toot toot! I’ve got… a ship.	(Post · L1)
-17.m4a	برررررم! معي… موتور.	Vroom vroom! I’ve got… a motorbike.	(Post · L1)
-18.m4a	ني نو ني نو! معي… سيارة إطفاء.	Nee-naw nee-naw! I’ve got… a fire engine.	(Post · L1)
-19.m4a	عندك القطار والسفينة؟	Do you have the train and the ship?	(Post · L2)
-20.m4a	عندك الطيارة والباص؟	Do you have the plane and the bus?	(Post · L2)
-21.m4a	عندك الموتور والقطار؟	Do you have the motorbike and the train?	(Post · L2)
-22.m4a	عندك السيارة والهليكوبتر؟	Do you have the car and the helicopter?	(Post · L2)
-23.m4a	عندك سيارة الإطفاء والطيارة؟	Do you have the fire engine and the plane?	(Post · L2)
-24.m4a	عندك الباص والسفينة؟	Do you have the bus and the ship?	(Post · L2)
-25.m4a	عندك القطار، والسفينة، والهليكوبتر؟	Do you have the train, the ship and the helicopter?	(Post · L3)
-26.m4a	عندك الباص، والطيارة، والسيارة؟	Do you have the bus, the plane and the car?	(Post · L3)
-27.m4a	عندك الموتور، والباص، والقطار؟	Do you have the motorbike, the bus and the train?	(Post · L3)
-28.m4a	عندك سيارة الإطفاء، والهليكوبتر، والسفينة؟	Do you have the fire engine, the helicopter and the ship?	(Post · L3)
-29.m4a	عندك السيارة، والقطار، والموتور؟	Do you have the car, the train and the motorbike?	(Post · L3)
-30.m4a	عندك الطيارة، والسفينة، وسيارة الإطفاء؟	Do you have the plane, the ship and the fire engine?	(Post · L3)
-31.m4a	معي… بسّة.	I’ve got… a cat.	(Sort · L1)
-32.m4a	معي… كلب.	I’ve got… a dog.	(Sort · L1)
-33.m4a	معي… بقرة.	I’ve got… a cow.	(Sort · L1)
-34.m4a	معي… حصان.	I’ve got… a horse.	(Sort · L1)
-35.m4a	معي… عنزة.	I’ve got… a goat.	(Sort · L1)
-36.m4a	معي… ثعلب.	I’ve got… a fox.	(Sort · L1)
-37.m4a	معي… فارة.	I’ve got… a mouse.	(Sort · L1)
-38.m4a	معي… خاروف.	I’ve got… a sheep.	(Sort · L1)
-39.m4a	معي… سيارة.	I’ve got… a car.	(Sort · L1, Where · L1)
-40.m4a	معي… باص.	I’ve got… a bus.	(Sort · L1, Where · L1)
-41.m4a	معي… قطار.	I’ve got… a train.	(Sort · L1, Where · L1)
-42.m4a	معي… طيارة.	I’ve got… a plane.	(Sort · L1, Where · L1)
-43.m4a	معي… قارب.	I’ve got… a rowboat.	(Sort · L1, Where · L1)
-44.m4a	معي… موتور.	I’ve got… a motorbike.	(Sort · L1, Where · L1)
-45.m4a	معي… هليكوبتر.	I’ve got… a helicopter.	(Sort · L1, Where · L1)
-46.m4a	معي… كميون.	I’ve got… a truck.	(Sort · L1, Where · L1)
-47.m4a	وين منحطّها؟ مع الحيوانات، ولا مع المواصلات؟	Where shall we put it? With the animals, or with the transport?	(Sort · choose the mat)
-48.m4a	مع الحيوانات!	With the animals!	(Sort · after placing)
-49.m4a	مع المواصلات!	With the transport!	(Sort · after placing)
-50.m4a	هو حيوان… بيعيش بالمزرعة… وجلده فيه بقع.	It’s an animal… it lives on a farm… and it has spots.	(Sort · L2)
-51.m4a	هو من المواصلات… بيمشي عالطريق… وبيحمل أغراض تقيلة.	It’s a vehicle… it goes on the road… and it carries heavy things.	(Sort · L2)
-52.m4a	هو حيوان… بيعيش بالغابة… ولونه برتقالي.	It’s an animal… it lives in the forest… and it is orange.	(Sort · L2)
-53.m4a	هي من المواصلات… بتطير بالسما… وإلها جناحين.	It’s a vehicle… it flies in the sky… and it has two wings.	(Sort · L2)
-54.m4a	هو حيوان… بيعيش بالمزرعة… وصوفه أبيض.	It’s an animal… it lives on a farm… and its wool is white.	(Sort · L2)
-55.m4a	هو من المواصلات… بيمشي عالمي… ومنجدّف فيه.	It’s a vehicle… it goes on the water… and we row it.	(Sort · L2)
-56.m4a	حطّ القطار بالنص، بالصف التحتاني.	Put the train in the middle in the bottom row.	(Sort · L3)
-56f.m4a	حطّي القطار بالنص، بالصف التحتاني.		(for a girl)
-57.m4a	حطّ الحصان بالأول، بالصف الفوقاني.	Put the horse first in the top row.	(Sort · L3)
-57f.m4a	حطّي الحصان بالأول، بالصف الفوقاني.		(for a girl)
-58.m4a	حطّ الباص بالآخر، بالصف النصّاني.	Put the bus last in the middle row.	(Sort · L3)
-58f.m4a	حطّي الباص بالآخر، بالصف النصّاني.		(for a girl)
-59.m4a	حطّ البسّة بالأول، بالصف التحتاني.	Put the cat first in the bottom row.	(Sort · L3)
-59f.m4a	حطّي البسّة بالأول، بالصف التحتاني.		(for a girl)
-60.m4a	حطّ الطيارة بالآخر، بالصف الفوقاني.	Put the plane last in the top row.	(Sort · L3)
-60f.m4a	حطّي الطيارة بالآخر، بالصف الفوقاني.		(for a girl)
-61.m4a	حطّ البقرة بالنص، بالصف النصّاني.	Put the cow in the middle in the middle row.	(Sort · L3)
-61f.m4a	حطّي البقرة بالنص، بالصف النصّاني.		(for a girl)
-62.m4a	وين بتروح؟	Where does it go?	(Where · L1 · after picking)
-63.m4a	الطريق	the road	(Where · after placing)
-64.m4a	السما	the sky	(Where · after placing)
-65.m4a	البحر	the sea	(Where · after placing)
-66.m4a	البحيرة	the lake	(Where · after placing)
-67.m4a	سكّة القطار	the train track	(Where · after placing)
-68.m4a	الجسر	the bridge	(Where · after placing)
-69.m4a	السيارة بتروح… عالجسر.	The car goes… over the bridge.	(Where · L2)
-70.m4a	الطيارة بتروح… بالسما.	The plane goes… in the sky.	(Where · L2)
-71.m4a	السفينة بتروح… بالبحر.	The ship goes… on the sea.	(Where · L2)
-72.m4a	القطار بيروح… عالسكّة.	The train goes… on the track.	(Where · L2)
-73.m4a	القارب بيروح… بالبحيرة.	The rowboat goes… on the lake.	(Where · L2)
-74.m4a	الباص بيروح… عالطريق.	The bus goes… on the road.	(Where · L2)
-75.m4a	الهليكوبتر بيروح… بالسما.	The helicopter goes… in the sky.	(Where · L2)
-76.m4a	الكميون بيروح… عالجسر.	The truck goes… over the bridge.	(Where · L2)
-77.m4a	بابا بيسوق السيارة عالجسر كل يوم الصبح.	Dad drives the car over the bridge every morning.	(Where · L3 · story)
-78.m4a	مين بيسوق السيارة؟	Who drives the car?	(Where · L3 · question)
-79.m4a	ماما ركبت الباص عالطريق لتروح عالسوق.	Mum took the bus along the road to the market.	(Where · L3 · story)
-80.m4a	شو ركبت ماما؟	What did Mum ride in?	(Where · L3 · question)
-81.m4a	جدّو راح بالقارب بالبحيرة ليصيد سمك.	Grandpa went on the lake in the rowboat to catch fish.	(Where · L3 · story)
-82.m4a	وين راح جدّو؟	Where did Grandpa go?	(Where · L3 · question)
-83.m4a	البنت طارت بالطيارة بالسما لعند تيتا.	The girl flew in the plane in the sky to Grandma’s.	(Where · L3 · story)
-84.m4a	كيف راحت البنت لعند تيتا؟	How did the girl get to Grandma’s?	(Where · L3 · question)
-85.m4a	الصبي ركب القطار مع بابا، والقطار مشي عالسكّة.	The boy rode the train with Dad, and the train went along the track.	(Where · L3 · story)
-86.m4a	مين ركب مع الصبي؟	Who rode with the boy?	(Where · L3 · question)
-87.m4a	السفينة الكبيرة مشيت بالبحر وفيها ناس كتير.	The big ship sailed on the sea with lots of people.	(Where · L3 · story)
-88.m4a	وين مشيت السفينة؟	Where did the ship sail?	(Where · L3 · question)
-89.m4a	البنت بالجزيرة.	The girl is on the island.	(Trip · page)
-90.m4a	البنت وصلت عالشط.	The girl has reached the beach.	(Trip · page)
-91.m4a	البنت وصلت عالغابة.	The girl has reached the forest.	(Trip · page)
-92.m4a	البنت وصلت عالجبال.	The girl has reached the mountains.	(Trip · page)
-93.m4a	البنت وصلت لمحطة القطار.	The girl has reached the train station.	(Trip · page)
-94.m4a	البنت وصلت عالمدينة.	The girl has reached the city.	(Trip · page)
-95.m4a	البنت وصلت عالدكّان.	The girl has reached the shop.	(Trip · page)
-96.m4a	لتروح عالشط، خلّيها تركب… قارب.	To get to the beach, let her take… the rowboat.	(Trip · L1)
-97.m4a	لتروح عالغابة، خلّيها تركب… بسكليت.	To get to the forest, let her take… the bicycle.	(Trip · L1)
-98.m4a	لتروح عالجبال، خلّيها تركب… تراكتور.	To get to the mountains, let her take… the tractor.	(Trip · L1)
-99.m4a	لتروح لمحطة القطار، خلّيها تركب… تكسي.	To get to the train station, let her take… the taxi.	(Trip · L1)
-100.m4a	لتروح عالمدينة، خلّيها تركب… قطار.	To get to the city, let her take… the train.	(Trip · L1)
-101.m4a	لتروح عالدكّان، خلّيها تركب… باص.	To get to the shop, let her take… the bus.	(Trip · L1)
-102.m4a	ركبت القارب، وبعدين البسكليت.	She took the rowboat, and then the bicycle.	(Trip · L2)
-103.m4a	ركبت التراكتور، وبعدين التكسي.	She took the tractor, and then the taxi.	(Trip · L2)
-104.m4a	ركبت القطار، وبعدين الباص.	She took the train, and then the bus.	(Trip · L2)
-105.m4a	رح تركب القارب، وبعدين البسكليت، وبعدين التراكتور.	She will take the rowboat, then the bicycle, and then the tractor.	(Trip · L3)
-106.m4a	رح تركب التكسي، وبعدين القطار، وبعدين الباص.	She will take the taxi, then the train, and then the bus.	(Trip · L3)
-107.m4a	وصلت عالدكّان! اشترت موز وتفاح وحليب. يا سلام!	She made it to the shop! She bought bananas, apples and milk. Hooray!	(Trip · the end)
-108.m4a	معي… سفينة.	I’ve got… a ship.	(Where · L1)
+1.m4a	أهلاً! اليوم رح نلعب بالمواصلات.	Hello! Today we’ll play with things that go.	(Lesson start)	أهلاً! اليوم سنلعب بوسائل النقل.
+2.m4a	اسمع منيح.	Listen carefully.	(Before the first round)	اسمع جيداً.
+2f.m4a	اسمعي منيح.		(for a girl)	اسمعي جيداً.
+3.m4a	برافو!	Well done!	(End of a station)	رائع!
+4.m4a	اسمع كمان مرة.	Listen again.	(After a wrong choice)	اسمع مرة أخرى.
+4f.m4a	اسمعي كمان مرة.		(for a girl)	اسمعي مرة أخرى.
+5.m4a	خلصنا! وصلنا لكل مكان.	All done! We went everywhere.	(All four stations finished)	انتهينا! وصلنا إلى كل مكان.
+6.m4a	يلا نلعب بصندوق البريد.	Let’s play the posting box.	(Station 1 start)	هيا نلعب بصندوق البريد.
+7.m4a	يلا نرتّب: الحيوانات لحال، والمواصلات لحال.	Let’s sort: animals here, transport there.	(Station 2 start)	هيا نرتّب: الحيوانات هنا، ووسائل النقل هناك.
+8.m4a	وين بتروح كل وحدة؟	Where does each one go?	(Station 3 start)	أين تسير كل واحدة؟
+9.m4a	الطريق طويل للدكّان. يلا نساعد البنت توصل.	It’s a long way to the shop. Let’s help the girl get there.	(Station 4 start)	الطريق إلى الدكان طويل. هيا نساعد البنت لتصل.
+10.m4a	حطّها جوّا!	Put it in!	(Posting box · after a match)	ضعها في الداخل!
+10f.m4a	حطّيها جوّا!		(for a girl)	ضعيها في الداخل!
+11.m4a	بيب بيب! معي… سيارة.	Beep beep! I’ve got… a car.	(Post · L1)	بيب بيب! معي… سيارة.
+12.m4a	هووون هووون! معي… باص.	Honk honk! I’ve got… a bus.	(Post · L1)	هووون هووون! معي… حافلة.
+13.m4a	تشو تشو! معي… قطار.	Choo choo! I’ve got… a train.	(Post · L1)	تشو تشو! معي… قطار.
+14.m4a	ووووووو! معي… طيارة.	Zoooom! I’ve got… a plane.	(Post · L1)	ووووووو! معي… طائرة.
+15.m4a	تك تك تك! معي… هليكوبتر.	Chop chop chop! I’ve got… a helicopter.	(Post · L1)	تك تك تك! معي… مروحية.
+16.m4a	توووووت! معي… سفينة.	Toot toot! I’ve got… a ship.	(Post · L1)	توووووت! معي… سفينة.
+17.m4a	برررررم! معي… موتور.	Vroom vroom! I’ve got… a motorbike.	(Post · L1)	برررررم! معي… دراجة نارية.
+18.m4a	ني نو ني نو! معي… سيارة إطفاء.	Nee-naw nee-naw! I’ve got… a fire engine.	(Post · L1)	ني نو ني نو! معي… سيارة إطفاء.
+19.m4a	عندك القطار والسفينة؟	Do you have the train and the ship?	(Post · L2)	هل عندك القطار والسفينة؟
+20.m4a	عندك الطيارة والباص؟	Do you have the plane and the bus?	(Post · L2)	هل عندك الطائرة والحافلة؟
+21.m4a	عندك الموتور والقطار؟	Do you have the motorbike and the train?	(Post · L2)	هل عندك الدراجة النارية والقطار؟
+22.m4a	عندك السيارة والهليكوبتر؟	Do you have the car and the helicopter?	(Post · L2)	هل عندك السيارة والمروحية؟
+23.m4a	عندك سيارة الإطفاء والطيارة؟	Do you have the fire engine and the plane?	(Post · L2)	هل عندك سيارة الإطفاء والطائرة؟
+24.m4a	عندك الباص والسفينة؟	Do you have the bus and the ship?	(Post · L2)	هل عندك الحافلة والسفينة؟
+25.m4a	عندك القطار، والسفينة، والهليكوبتر؟	Do you have the train, the ship and the helicopter?	(Post · L3)	هل عندك القطار، والسفينة، والمروحية؟
+26.m4a	عندك الباص، والطيارة، والسيارة؟	Do you have the bus, the plane and the car?	(Post · L3)	هل عندك الحافلة، والطائرة، والسيارة؟
+27.m4a	عندك الموتور، والباص، والقطار؟	Do you have the motorbike, the bus and the train?	(Post · L3)	هل عندك الدراجة النارية، والحافلة، والقطار؟
+28.m4a	عندك سيارة الإطفاء، والهليكوبتر، والسفينة؟	Do you have the fire engine, the helicopter and the ship?	(Post · L3)	هل عندك سيارة الإطفاء، والمروحية، والسفينة؟
+29.m4a	عندك السيارة، والقطار، والموتور؟	Do you have the car, the train and the motorbike?	(Post · L3)	هل عندك السيارة، والقطار، والدراجة النارية؟
+30.m4a	عندك الطيارة، والسفينة، وسيارة الإطفاء؟	Do you have the plane, the ship and the fire engine?	(Post · L3)	هل عندك الطائرة، والسفينة، وسيارة الإطفاء؟
+31.m4a	معي… بسّة.	I’ve got… a cat.	(Sort · L1)	معي… قطة.
+32.m4a	معي… كلب.	I’ve got… a dog.	(Sort · L1)	معي… كلب.
+33.m4a	معي… بقرة.	I’ve got… a cow.	(Sort · L1)	معي… بقرة.
+34.m4a	معي… حصان.	I’ve got… a horse.	(Sort · L1)	معي… حصان.
+35.m4a	معي… عنزة.	I’ve got… a goat.	(Sort · L1)	معي… عنزة.
+36.m4a	معي… ثعلب.	I’ve got… a fox.	(Sort · L1)	معي… ثعلب.
+37.m4a	معي… فارة.	I’ve got… a mouse.	(Sort · L1)	معي… فأرة.
+38.m4a	معي… خاروف.	I’ve got… a sheep.	(Sort · L1)	معي… خروف.
+39.m4a	معي… سيارة.	I’ve got… a car.	(Sort · L1, Where · L1)	معي… سيارة.
+40.m4a	معي… باص.	I’ve got… a bus.	(Sort · L1, Where · L1)	معي… حافلة.
+41.m4a	معي… قطار.	I’ve got… a train.	(Sort · L1, Where · L1)	معي… قطار.
+42.m4a	معي… طيارة.	I’ve got… a plane.	(Sort · L1, Where · L1)	معي… طائرة.
+43.m4a	معي… قارب.	I’ve got… a rowboat.	(Sort · L1, Where · L1)	معي… قارب.
+44.m4a	معي… موتور.	I’ve got… a motorbike.	(Sort · L1, Where · L1)	معي… دراجة نارية.
+45.m4a	معي… هليكوبتر.	I’ve got… a helicopter.	(Sort · L1, Where · L1)	معي… مروحية.
+46.m4a	معي… كميون.	I’ve got… a truck.	(Sort · L1, Where · L1)	معي… شاحنة.
+47.m4a	وين منحطّها؟ مع الحيوانات، ولا مع المواصلات؟	Where shall we put it? With the animals, or with the transport?	(Sort · choose the mat)	أين نضعها؟ مع الحيوانات أم مع وسائل النقل؟
+48.m4a	مع الحيوانات!	With the animals!	(Sort · after placing)	مع الحيوانات!
+49.m4a	مع المواصلات!	With the transport!	(Sort · after placing)	مع وسائل النقل!
+50.m4a	هو حيوان… بيعيش بالمزرعة… وجلده فيه بقع.	It’s an animal… it lives on a farm… and it has spots.	(Sort · L2)	هو حيوان… يعيش في المزرعة… وعلى جلده بقع.
+51.m4a	هو من المواصلات… بيمشي عالطريق… وبيحمل أغراض تقيلة.	It’s a vehicle… it goes on the road… and it carries heavy things.	(Sort · L2)	هي من وسائل النقل… تسير على الطريق… وتحمل أشياء ثقيلة.
+52.m4a	هو حيوان… بيعيش بالغابة… ولونه برتقالي.	It’s an animal… it lives in the forest… and it is orange.	(Sort · L2)	هو حيوان… يعيش في الغابة… ولونه برتقالي.
+53.m4a	هي من المواصلات… بتطير بالسما… وإلها جناحين.	It’s a vehicle… it flies in the sky… and it has two wings.	(Sort · L2)	هي من وسائل النقل… تطير في السماء… ولها جناحان.
+54.m4a	هو حيوان… بيعيش بالمزرعة… وصوفه أبيض.	It’s an animal… it lives on a farm… and its wool is white.	(Sort · L2)	هو حيوان… يعيش في المزرعة… وصوفه أبيض.
+55.m4a	هو من المواصلات… بيمشي عالمي… ومنجدّف فيه.	It’s a vehicle… it goes on the water… and we row it.	(Sort · L2)	هو من وسائل النقل… يسير على الماء… ونجدّف فيه.
+56.m4a	حطّ القطار بالنص، بالصف التحتاني.	Put the train in the middle in the bottom row.	(Sort · L3)	ضع القطار في الوسط، في الصف السفلي.
+56f.m4a	حطّي القطار بالنص، بالصف التحتاني.		(for a girl)	ضعي القطار في الوسط، في الصف السفلي.
+57.m4a	حطّ الحصان بالأول، بالصف الفوقاني.	Put the horse first in the top row.	(Sort · L3)	ضع الحصان في البداية، في الصف العلوي.
+57f.m4a	حطّي الحصان بالأول، بالصف الفوقاني.		(for a girl)	ضعي الحصان في البداية، في الصف العلوي.
+58.m4a	حطّ الباص بالآخر، بالصف النصّاني.	Put the bus last in the middle row.	(Sort · L3)	ضع الحافلة في النهاية، في الصف الأوسط.
+58f.m4a	حطّي الباص بالآخر، بالصف النصّاني.		(for a girl)	ضعي الحافلة في النهاية، في الصف الأوسط.
+59.m4a	حطّ البسّة بالأول، بالصف التحتاني.	Put the cat first in the bottom row.	(Sort · L3)	ضع القطة في البداية، في الصف السفلي.
+59f.m4a	حطّي البسّة بالأول، بالصف التحتاني.		(for a girl)	ضعي القطة في البداية، في الصف السفلي.
+60.m4a	حطّ الطيارة بالآخر، بالصف الفوقاني.	Put the plane last in the top row.	(Sort · L3)	ضع الطائرة في النهاية، في الصف العلوي.
+60f.m4a	حطّي الطيارة بالآخر، بالصف الفوقاني.		(for a girl)	ضعي الطائرة في النهاية، في الصف العلوي.
+61.m4a	حطّ البقرة بالنص، بالصف النصّاني.	Put the cow in the middle in the middle row.	(Sort · L3)	ضع البقرة في الوسط، في الصف الأوسط.
+61f.m4a	حطّي البقرة بالنص، بالصف النصّاني.		(for a girl)	ضعي البقرة في الوسط، في الصف الأوسط.
+62.m4a	وين بتروح؟	Where does it go?	(Where · L1 · after picking)	أين تسير؟
+63.m4a	الطريق	the road	(Where · after placing)	الطريق
+64.m4a	السما	the sky	(Where · after placing)	السماء
+65.m4a	البحر	the sea	(Where · after placing)	البحر
+66.m4a	البحيرة	the lake	(Where · after placing)	البحيرة
+67.m4a	سكّة القطار	the train track	(Where · after placing)	سكّة القطار
+68.m4a	الجسر	the bridge	(Where · after placing)	الجسر
+69.m4a	السيارة بتروح… عالجسر.	The car goes… over the bridge.	(Where · L2)	السيارة تسير… على الجسر.
+70.m4a	الطيارة بتروح… بالسما.	The plane goes… in the sky.	(Where · L2)	الطائرة تطير… في السماء.
+71.m4a	السفينة بتروح… بالبحر.	The ship goes… on the sea.	(Where · L2)	السفينة تسير… في البحر.
+72.m4a	القطار بيروح… عالسكّة.	The train goes… on the track.	(Where · L2)	القطار يسير… على السكّة.
+73.m4a	القارب بيروح… بالبحيرة.	The rowboat goes… on the lake.	(Where · L2)	القارب يسير… في البحيرة.
+74.m4a	الباص بيروح… عالطريق.	The bus goes… on the road.	(Where · L2)	الحافلة تسير… على الطريق.
+75.m4a	الهليكوبتر بيروح… بالسما.	The helicopter goes… in the sky.	(Where · L2)	المروحية تطير… في السماء.
+76.m4a	الكميون بيروح… عالجسر.	The truck goes… over the bridge.	(Where · L2)	الشاحنة تسير… على الجسر.
+77.m4a	بابا بيسوق السيارة عالجسر كل يوم الصبح.	Dad drives the car over the bridge every morning.	(Where · L3 · story)	بابا يقود السيارة على الجسر كل صباح.
+78.m4a	مين بيسوق السيارة؟	Who drives the car?	(Where · L3 · question)	من يقود السيارة؟
+79.m4a	ماما ركبت الباص عالطريق لتروح عالسوق.	Mum took the bus along the road to the market.	(Where · L3 · story)	ركبت ماما الحافلة على الطريق لتذهب إلى السوق.
+80.m4a	شو ركبت ماما؟	What did Mum ride in?	(Where · L3 · question)	ماذا ركبت ماما؟
+81.m4a	جدّو راح بالقارب بالبحيرة ليصيد سمك.	Grandpa went on the lake in the rowboat to catch fish.	(Where · L3 · story)	ذهب جدّي بالقارب في البحيرة ليصيد السمك.
+82.m4a	وين راح جدّو؟	Where did Grandpa go?	(Where · L3 · question)	أين ذهب جدّي؟
+83.m4a	البنت طارت بالطيارة بالسما لعند تيتا.	The girl flew in the plane in the sky to Grandma’s.	(Where · L3 · story)	طارت البنت بالطائرة في السماء إلى بيت جدّتي.
+84.m4a	كيف راحت البنت لعند تيتا؟	How did the girl get to Grandma’s?	(Where · L3 · question)	كيف ذهبت البنت إلى جدّتي؟
+85.m4a	الصبي ركب القطار مع بابا، والقطار مشي عالسكّة.	The boy rode the train with Dad, and the train went along the track.	(Where · L3 · story)	ركب الولد القطار مع بابا، وسار القطار على السكّة.
+86.m4a	مين ركب مع الصبي؟	Who rode with the boy?	(Where · L3 · question)	من ركب مع الولد؟
+87.m4a	السفينة الكبيرة مشيت بالبحر وفيها ناس كتير.	The big ship sailed on the sea with lots of people.	(Where · L3 · story)	سارت السفينة الكبيرة في البحر وفيها ناس كثيرون.
+88.m4a	وين مشيت السفينة؟	Where did the ship sail?	(Where · L3 · question)	أين سارت السفينة؟
+89.m4a	البنت بالجزيرة.	The girl is on the island.	(Trip · page)	البنت في الجزيرة.
+90.m4a	البنت وصلت عالشط.	The girl has reached the beach.	(Trip · page)	البنت وصلت إلى الشاطئ.
+91.m4a	البنت وصلت عالغابة.	The girl has reached the forest.	(Trip · page)	البنت وصلت إلى الغابة.
+92.m4a	البنت وصلت عالجبال.	The girl has reached the mountains.	(Trip · page)	البنت وصلت إلى الجبال.
+93.m4a	البنت وصلت لمحطة القطار.	The girl has reached the train station.	(Trip · page)	البنت وصلت إلى محطة القطار.
+94.m4a	البنت وصلت عالمدينة.	The girl has reached the city.	(Trip · page)	البنت وصلت إلى المدينة.
+95.m4a	البنت وصلت عالدكّان.	The girl has reached the shop.	(Trip · page)	البنت وصلت إلى الدكان.
+96.m4a	لتروح عالشط، خلّيها تركب… قارب.	To get to the beach, let her take… the rowboat.	(Trip · L1)	لتذهب إلى الشاطئ، تركب… القارب.
+97.m4a	لتروح عالغابة، خلّيها تركب… بسكليت.	To get to the forest, let her take… the bicycle.	(Trip · L1)	لتذهب إلى الغابة، تركب… الدراجة.
+98.m4a	لتروح عالجبال، خلّيها تركب… تراكتور.	To get to the mountains, let her take… the tractor.	(Trip · L1)	لتذهب إلى الجبال، تركب… الجرّار.
+99.m4a	لتروح لمحطة القطار، خلّيها تركب… تكسي.	To get to the train station, let her take… the taxi.	(Trip · L1)	لتذهب إلى محطة القطار، تركب… سيارة الأجرة.
+100.m4a	لتروح عالمدينة، خلّيها تركب… قطار.	To get to the city, let her take… the train.	(Trip · L1)	لتذهب إلى المدينة، تركب… القطار.
+101.m4a	لتروح عالدكّان، خلّيها تركب… باص.	To get to the shop, let her take… the bus.	(Trip · L1)	لتذهب إلى الدكان، تركب… الحافلة.
+102.m4a	ركبت القارب، وبعدين البسكليت.	She took the rowboat, and then the bicycle.	(Trip · L2)	ركبت القارب، ثم الدراجة.
+103.m4a	ركبت التراكتور، وبعدين التكسي.	She took the tractor, and then the taxi.	(Trip · L2)	ركبت الجرّار، ثم سيارة الأجرة.
+104.m4a	ركبت القطار، وبعدين الباص.	She took the train, and then the bus.	(Trip · L2)	ركبت القطار، ثم الحافلة.
+105.m4a	رح تركب القارب، وبعدين البسكليت، وبعدين التراكتور.	She will take the rowboat, then the bicycle, and then the tractor.	(Trip · L3)	ستركب القارب، ثم الدراجة، ثم الجرّار.
+106.m4a	رح تركب التكسي، وبعدين القطار، وبعدين الباص.	She will take the taxi, then the train, and then the bus.	(Trip · L3)	ستركب سيارة الأجرة، ثم القطار، ثم الحافلة.
+107.m4a	وصلت عالدكّان! اشترت موز وتفاح وحليب. يا سلام!	She made it to the shop! She bought bananas, apples and milk. Hooray!	(Trip · the end)	وصلت إلى الدكان! اشترت الموز والتفاح والحليب. يا سلام!
+108.m4a	معي… سفينة.	I’ve got… a ship.	(Where · L1)	معي… سفينة.

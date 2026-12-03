@@ -8,7 +8,9 @@ const LESSONS={
  '05-my-kitchen':w=>w.KITCHEN_ART.hero(),
  '06-transport':w=>w.TRANSPORT_ART.hero(),
  '07-buses':w=>w.BUSES_ART.hero(),
- '08-animals':w=>w.ANIMALS_ART.hero()
+ '08-animals':w=>w.ANIMALS_ART.hero(),
+ '09-cats-dogs':w=>w.PETS_ART.hero(),
+ '10-body':w=>w.BODY_ART.hero()
 };
 for(const[dir,draw]of Object.entries(LESSONS)){
 const d=path.join(root,'lessons',dir),w={};

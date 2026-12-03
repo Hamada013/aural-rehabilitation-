@@ -22,21 +22,21 @@ $('brand-sub').textContent=t('lesson',{n:ar(LI+1)});
 document.querySelectorAll('[data-lv]').forEach(e=>e.textContent=t('level',{n:ar(+e.dataset.lv)}));
 I.apply();$('lang-slot').outerHTML=I.button();
 document.querySelectorAll('[data-t-parent="forParents"]').forEach(e=>e.textContent=EN?'For the parent':'للأهل');
-$('coach-go').textContent=EN?'Let’s play':'يلّا نلعب';
+$('coach-go').textContent=EN?'Let’s play':'هيا نلعب';
 
 /* ---------- sound: recorded file (sounds/<n>.m4a) first, then the device's Arabic voice, then a caption ---------- */
 const BY=new Map(SOUNDS.map(s=>[s.text,s]));
 const player=new Audio();player.preload='auto';const files=new Map();
 const SILENT='data:audio/wav;base64,UklGRiQAAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YQAAAAA=';
-function file(n){if(!files.has(n))files.set(n,(async()=>{try{const r=await fetch(`sounds/${EN?'en/':''}${n}.m4a`);const ty=r.headers.get('content-type')||'';if(!r.ok||ty.includes('text/html'))return null;const b=await r.blob();return b.size?URL.createObjectURL(b):null;}catch{return null;}})());return files.get(n);}
+function file(n){if(!files.has(n))files.set(n,(async()=>{try{const r=await fetch(`sounds/${n}.m4a`);const ty=r.headers.get('content-type')||'';if(!r.ok||ty.includes('text/html'))return null;const b=await r.blob();return b.size?URL.createObjectURL(b):null;}catch{return null;}})());return files.get(n);}
 let voice=null;const pickVoice=()=>{try{voice=speechSynthesis.getVoices().find(v=>(EN?/^en/i:/^ar/i).test(v.lang))||null;}catch{voice=null;}};
 if(window.speechSynthesis){pickVoice();speechSynthesis.addEventListener?.('voiceschanged',pickVoice);}
 let capTimer=0;function caption(text){const c=$('caption');c.textContent=text;c.hidden=false;clearTimeout(capTimer);capTimer=setTimeout(()=>c.hidden=true,2600);}
-function speak(text){return new Promise(res=>{if(!voice)pickVoice();if(!voice){caption(text);setTimeout(res,1500);return;}
+function speak(text,shown=text){return new Promise(res=>{if(!voice)pickVoice();if(!voice){caption(shown);setTimeout(res,1500);return;}
  const u=new SpeechSynthesisUtterance(text);u.voice=voice;u.lang=voice.lang;u.rate=.8;u.onend=u.onerror=()=>res();speechSynthesis.speak(u);setTimeout(res,Math.max(2500,text.length*160));});}
 // a line is given in Arabic; the English twin comes from the sound list
-async function sayOne(text){const s=BY.get(text);const girl=s&&KIT.girlLine(s.text),url=s?await file(girl?s.n+'f':s.n):null;
- if(url){player.src=url;await new Promise(res=>{player.onended=player.onerror=player.onpause=res;player.play().catch(res);});}else await speak(girl||(EN&&s?.textEn)||text);}
+async function sayOne(text){const s=BY.get(text);const sp=s?KIT.spoken(s):{text},url=s?await file(sp.file):null;
+ if(url){player.src=url;await new Promise(res=>{player.onended=player.onerror=player.onpause=res;player.play().catch(res);});}else await speak(sp.text,EN?sp.text:KIT.forKid(text));}
 let chain=0;function hush(){chain++;player.pause();try{speechSynthesis.cancel();}catch{}document.body.classList.remove('speaking');}
 async function say(...lines){hush();const me=chain;document.body.classList.add('speaking');for(const l of lines){if(me!==chain)return;await sayOne(l);}if(me===chain)document.body.classList.remove('speaking');}
 let ctx=null;
@@ -68,7 +68,7 @@ const SCENE={
  face:()=>`<div class="b-scene"><div class="b-face" id="face">${A.face([])}</div></div>`,
  table:()=>`<div class="b-scene"><div class="b-land big" id="land">${A.pic('mess:messy')}</div></div>`,
  tower:()=>`<div class="b-scene"><div class="b-land big" id="land">${A.pic('tower:up')}</div></div>`,
- road:()=>`<div class="b-scene b-road"><div class="b-lane"></div><div class="b-land" id="land"></div><span class="b-go" id="go" hidden>${EN?'Go!':'يلّا!'}</span></div>`,
+ road:()=>`<div class="b-scene b-road"><div class="b-lane"></div><div class="b-land" id="land"></div><span class="b-go" id="go" hidden>${EN?'Go!':'هيا!'}</span></div>`,
  acts:()=>`<div class="b-scene"><div class="b-land big" id="land"></div></div>`,
  book:()=>`<div class="b-scene"><div class="b-page" id="page"></div></div>`,
  song:()=>`<div class="b-scene"><div class="b-page" id="page"></div></div>`
@@ -167,7 +167,7 @@ const GOAL_TAG={done:t('tDone'),now:t('tNow'),hard:t('tHard'),later:t('tLater')}
 $('open-goals').hidden=!Store.therapist(); // goals are the therapist's
 $('open-goals').addEventListener('click',()=>{const g=LESSON.goals||{};
  $('goals-body').innerHTML=[1,2].map(l=>`<section class="goal-level${l===level?' current':''}"><h3>${t('level',{n:ar(l)})} <small>${esc(P(g[l]||{},'unit'))}</small></h3><ul class="goal-list">${(g[l]?.items||[]).map(x=>{const s=Store.goalStatus(LID,l,x);return`<li class="g-${s}">${esc(P(x,'text'))} <span class="g-tag">${GOAL_TAG[s]}</span>${x.speak?` <span class="g-talk">${I.icon('talk')}${t('tTalk')}</span>`:''}</li>`;}).join('')}</ul></section>`).join('')+
-  `<p class="b-source">${EN?'Ideas from':'الأفكار من'} MED-EL Lesson Kits for Babies. ${EN?'Words, games and pictures are our own.':'الكلمات والألعاب والرسوم من عنّا.'}</p>`;
+  `<p class="b-source">${EN?'Ideas from':'الأفكار من'} MED-EL Lesson Kits for Babies. ${EN?'Words, games and pictures are our own.':'الكلمات والألعاب والرسوم من إعدادنا.'}</p>`;
  $('goals').showModal();});
 document.querySelectorAll('dialog [data-close]').forEach(b=>b.addEventListener('click',()=>b.closest('dialog').close()));
 document.querySelectorAll('dialog.goals').forEach(d=>d.addEventListener('click',e=>{if(e.target===d)d.close();}));

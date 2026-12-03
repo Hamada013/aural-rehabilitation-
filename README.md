@@ -43,6 +43,8 @@ No emoji anywhere in the interface: icons are simple line drawings (`I.icon(name
 | 6 | مواصلات (Transport) | `lessons/06-transport/` |
 | 7 | الباصات (Buses) | `lessons/07-buses/` |
 | 8 | الحيوانات (Animals) | `lessons/08-animals/` |
+| 9 | قطط وكلاب (Cats and dogs) | `lessons/09-cats-dogs/` |
+| 10 | جسمي (My body) | `lessons/10-body/` |
 
 Each lesson folder holds `index.html`, `lesson.css`, `data.js` (all words, rounds and sound list), `art.js` (original SVG pictures), `game.js` and `cover.svg`. Pieces every lesson shares live in `assets/kit.js`: the therapist rating sheet, the book page flip, swipe, and the star burst.
 
@@ -123,6 +125,14 @@ each lesson folder has its own `index.html` (`<body data-lesson="b-routines|b-me
 ### Lesson 8 · الحيوانات
 
 Animals are drawn in layers, so parts come off and go back on. 1 the wheel: cards are face up while the name is said, then turn over (L2 two animals or size; L3 «معي… مين معه…؟»). 2 whose piece is it (part / animal + part / animal + two parts). 3 what does it eat (food → animal; animal + food, some funny on purpose so the child listens; three clues). 4 who is hiding, a book with our own Arabic rhymes (L3 finds the rhyme; choices never rhyme with each other).
+
+### Lesson 9 · قطط وكلاب
+
+1 what is it doing (sound or verb / animal + verb / one or two + verb), 2 the dog shop (our own song, then one, two or three details), 3 where is the cat (furniture / colour / size + colour), 4 colouring (part / animal + part / + crayon).
+
+### Lesson 10 · جسمي
+
+1 Sami says (one part / two / three in order, and keep still without «سامي يقول»), 2 the moving dice (one, two, three actions in order), 3 plasters (where / what happened + where / a three-part story), 4 the body song, a book with our own words.
 
 ## Recording list (PDF)
 

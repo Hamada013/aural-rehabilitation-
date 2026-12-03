@@ -20,7 +20,7 @@ The kit has 4 activities, each at Level 1/2/3 with listening, speaking and think
   End it with a short playful moment (catch the cookies, etc.).
 - Speaking goals (the child says/repeats) become `speak:true` goals: the therapist rates them; never fake them.
 - Add one creative touch per station (cards that fly and land, dice in a box, a character that reacts).
-- Write all words in Syrian Arabic, each with an English twin (`textEn`, `nameEn`, `titleEn`…). Never copy the kit's text or pictures; ideas only.
+- Write all words in simple Modern Standard Arabic, each with an English twin (`textEn`, `nameEn`, `titleEn`…). Never copy the kit's text or pictures; ideas only.
 - No emoji anywhere: line icons (`I.icon`) and drawn pictures only.
 
 Show the user the 4-station plan in a few lines before writing code if anything is a real design choice.
@@ -38,7 +38,7 @@ Show the user the 4-station plan in a few lines before writing code if anything 
 5. `lessons/NN-name/lesson.css` — only this lesson's stations. Use container units (`cqw/cqh/cqmin`) so it fits the stage.
    Don't reuse class names lesson 4's CSS already styles (e.g. `.slot`, `.page`, `.room`, `.held`) unless you mean it.
 6. `lessons/NN-name/guides.js` — parents' guide for every station × level, `{ar:{goal,home:[],say:[],tip},en:{…}}`, in friendly
-   Syrian Arabic: what the child learns, how to play it at home with household things, examples of what to say, one tip.
+   simple Modern Standard Arabic: what the child learns, how to play it at home with household things, examples of what to say, one tip.
 
 ## 3. Wire it in
 
@@ -50,7 +50,7 @@ Show the user the 4-station plan in a few lines before writing code if anything 
 - `sw.js`: add every new file to `SHELL`, bump `VERSION`.
 - `tests/lessons.cjs`: add a block checking every sound key the rounds use and every picture exists.
 - `tests/browser.cjs` plays every lesson by itself (it reads `assets/lessons.js` and the lesson's `_TEST` hook): just run it with `APP_LESSON=NN-name`.
-- Lines that speak to the child and change for a girl go in `assets/girl-lines.js`; missed items repeat by themselves (`repeatMissed`).
+- Write `data.js` and guides in simple Modern Standard Arabic; put the Syrian spoken line of every sound (and girl lines) in `assets/dialects/sy.js`, and written girl lines in `assets/girl-lines.js`; missed items repeat by themselves (`repeatMissed`).
 - Reports page: add the lesson's name to `skills` of the `aural` app in `tools/tools/accounts/dashboard.js`, and its id to `NEXT` in `assets/intervention-goals.js`.
 - `README.md`: add the lesson to the table and a short description of its stations.
 

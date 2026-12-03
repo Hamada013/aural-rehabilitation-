@@ -1,0 +1,33 @@
+/* Lesson 9 · قطط وكلاب. Builds on lesson 4's styles (../04-my-house/lesson.css): only this lesson's stations are here. */
+.hero{aspect-ratio:300/250}
+/* station 1 · picture cards and the button */
+.pgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(8px,2.4cqmin,18px);width:min(100cqw,100cqh);height:min(100cqw,100cqh)}
+.pgrid.n2{width:min(100cqw,200cqh);height:min(50cqw,100cqh)}
+.pcard{position:relative;display:grid;place-items:center;min-width:0;min-height:0;padding:6%;border:3px solid #dceaf4;border-radius:24px;background:#fff;box-shadow:0 8px 20px #22445a18}
+.pcard>svg{width:100%;height:100%;min-height:0}.pcard.is-correct{border-color:var(--ok);box-shadow:0 0 0 5px #c7edd7}.pcard.is-wrong{animation:shake .4s ease;border-color:var(--bad)}
+.button-on{position:absolute;inset-block-end:6%;inset-inline-end:6%;display:grid;grid-template-columns:repeat(2,7px);place-content:center;gap:5px;width:clamp(44px,26%,72px);aspect-ratio:1;border:3px solid var(--ink);border-radius:50%;background:#e5646e;animation:land .35s ease-out}.button-on i{width:7px;height:7px;border-radius:50%;background:var(--ink)}
+@container stage (min-aspect-ratio:2/1){.pgrid.n4{grid-template-columns:repeat(4,minmax(0,1fr));width:min(100cqw,400cqh);height:min(100cqh,25cqw)}}
+/* station 2 · the shop */
+.shopfront{display:grid;grid-template-rows:auto minmax(0,1fr);width:min(100cqw,170cqh);height:min(100cqh,190cqw);border:4px solid var(--ink);border-radius:22px;background:#fff8ec;overflow:hidden}
+.awning{height:clamp(22px,9cqh,54px);background:repeating-linear-gradient(90deg,#e5646e 0 34px,#fff 34px 68px);border-bottom:4px solid var(--ink)}
+.dogs{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:2%;padding:2%;min-height:0;background:linear-gradient(#cdeefa 72%,#e8cfa6 72%)}
+.sdog{position:relative;display:grid;place-items:center;min-width:0;min-height:0;padding:2%;border:3px solid transparent;border-radius:18px;background:none}.sdog>svg{width:100%;height:100%;min-height:0}
+.stage.choose .sdog:not(:disabled){border-color:#ffffffb0}.sdog.is-wrong{animation:shake .4s ease;border-color:var(--bad)!important}.sdog.is-correct{border-color:var(--ok)!important;background:#f0fbf4}
+.sdog.going>svg{animation:go-home .9s ease-in .2s both}@keyframes go-home{40%{transform:translateY(-12%)}to{transform:translateX(130%) scale(.7);opacity:0}}
+.sdog.f-wag>svg{animation:wag 1.1s ease-in-out infinite}.sdog.going.f-wag>svg{animation:go-home .9s ease-in .2s both}@keyframes wag{50%{transform:rotate(1.6deg)}}
+@container stage (max-aspect-ratio:1/1){.dogs{grid-auto-flow:row;grid-auto-columns:auto;grid-template-columns:1fr;grid-auto-rows:minmax(0,1fr);background:#e3f2fb}.dogs.n4{grid-template-columns:1fr 1fr}}
+.dogs.n4{grid-auto-flow:row;grid-auto-columns:auto;grid-template-columns:1fr 1fr;grid-auto-rows:minmax(0,1fr);background:#e3f2fb}
+/* station 3 · the room */
+.room4{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(8px,2cqmin,16px);width:min(100cqw,120cqh);height:min(100cqh,84cqw)}
+.furn{display:grid;place-items:center;min-width:0;min-height:0;padding:4%;border:3px dashed #e0cfb6;border-radius:22px;background:#fff8ec}.furn>svg{width:100%;height:100%;min-height:0}
+.stage.choose .furn:not(:disabled){border-color:#8fd0a5;border-style:solid}.furn.is-wrong{animation:shake .4s ease;border-color:var(--bad)!important}.furn.is-correct{border-color:var(--ok)!important}
+.peek{animation:peek .5s cubic-bezier(.3,1.5,.5,1)}@keyframes peek{from{transform:translateY(-16px);opacity:0}}
+/* station 4 · colouring */
+.easel{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:3cqw;place-items:center;width:100cqw;height:100cqh}
+.sheet-pic{position:relative;width:min(96cqw,96cqh);aspect-ratio:106/102;border:3px solid #dceaf4;border-radius:22px;background:#fff}.easel.n2 .sheet-pic{width:min(47cqw,96cqh)}
+.sheet-pic>svg{width:100%;height:100%}.sheet-pic path,.sheet-pic ellipse{transition:fill .5s,stroke .5s}
+.spot{position:absolute;padding:0;border:3px dashed transparent;border-radius:16px;background:none}.stage.choose .spot:not(:disabled){border-color:#4f9bd955}.spot.is-wrong{border-color:var(--bad)!important;animation:shake .4s ease}
+.held.pen{background:#fff;border-style:solid}.choice.k-crayon{padding:10px}
+@container stage (max-aspect-ratio:1/1){.easel.n2{grid-auto-flow:row;grid-auto-rows:minmax(0,1fr)}.easel.n2 .sheet-pic{width:min(96cqw,49cqh)}}
+@keyframes land{from{transform:rotate(-12deg) scale(1.2);opacity:.6}}
+@media (prefers-reduced-motion:reduce){.sdog.f-wag>svg,.sdog.going>svg,.peek{animation:none}}

@@ -13,8 +13,8 @@ const titleOf=d=>{const ls=LESSONS.filter(l=>l.href.startsWith(`lessons/${d}/`))
 const sections=dirs.map(d=>{
  const lines=fs.readFileSync(path.join(root,'lessons',d,'sounds/sounds.txt'),'utf8').split('\n')
   .map(l=>l.split('\t')).filter(c=>/^\d+f?(\.m4a)?$/.test(c[0]))
-  .map(([n,ar,en,use])=>{n=n.replace('.m4a','');return{n,ar,en,use:(use||'').replace(/^\(|\)$/g,''),
-   done:fs.existsSync(path.join(root,'lessons',d,'sounds',n+'.m4a')),doneEn:fs.existsSync(path.join(root,'lessons',d,'sounds/en',n+'.m4a'))};});
+  .map(([n,ar,en,use,msa])=>{n=n.replace('.m4a','');return{n,ar,en,msa,use:(use||'').replace(/^\(|\)$/g,''),
+   done:fs.existsSync(path.join(root,'lessons',d,'sounds/sy',n+'.m4a')),doneEn:fs.existsSync(path.join(root,'lessons',d,'sounds/en',n+'.m4a'))};});
  return{d,title:titleOf(d),lines};
 });
 const total=sections.reduce((a,s)=>a+s.lines.length,0),done=sections.reduce((a,s)=>a+s.lines.filter(l=>l.done).length,0);
@@ -32,18 +32,18 @@ th{font-size:9pt;color:#587082;text-align:start;border-bottom:1.5px solid #22445
 td{border-bottom:1px solid #dbe7ee;padding:5px 4px;vertical-align:top}
 tr.f td{background:#fdf0f4}td.n{width:30px;font-weight:700;text-align:center}td.f{width:54px;direction:ltr;text-align:center;color:#587082;font-size:9pt}
 td.ar{font-size:12.5pt;font-weight:600;width:38%}td.en{direction:ltr;text-align:left;color:#3d5566;font-size:10pt}
-.use{display:block;color:#8a9aa6;font-size:8.5pt;font-weight:400;direction:ltr;text-align:right}
+.msa{display:block;font-weight:400;font-size:9.5pt;color:#587082}.use{display:block;color:#8a9aa6;font-size:8.5pt;font-weight:400;direction:ltr;text-align:right}
 td.ok{width:44px;text-align:center}.box{display:inline-block;width:13px;height:13px;border:1.5px solid #22445a;border-radius:3px;vertical-align:middle}
 .box.on{background:#2e9e5b;border-color:#2e9e5b}.box.on::after{content:"";display:block;width:4px;height:7px;margin:1px 0 0 4px;border:solid #fff;border-width:0 2px 2px 0;transform:rotate(45deg)}
 </style></head><body>
 <h1>التأهيل السمعي · أصوات للتسجيل</h1>
 <p class="meta"><bdi dir="ltr">${date}</bdi> · ${total} جملة · مسجّل منها ${done}</p>
-<div class="how">سجّل كل جملة بملف اسمه رقمها، مثلاً الجملة ١٢ ← <bdi dir="ltr"><b>12.m4a</b></bdi>، وحطّه بمجلد <b dir="ltr">sounds</b> تبع الدرس، والإنكليزي بـ <b dir="ltr">sounds/en</b>.
+<div class="how">سجّل كل جملة بملف اسمه رقمها، مثلاً الجملة ١٢ ← <bdi dir="ltr"><b>12.m4a</b></bdi>، وضعه في مجلد <b dir="ltr">sounds/sy</b> في الدرس، والإنكليزي في <b dir="ltr">sounds/en</b>. سجّل السطر الكبير (اللهجة السورية)؛ والسطر الصغير تحته هو النص المكتوب في التطبيق بالفصحى.
 السطر الوردي هو نفس الجملة للبنت، وملفه رقمها مع حرف f، مثلاً <bdi dir="ltr"><b>12f.m4a</b></bdi>.
-صوت دافي وغنائي وبطيء شوي، والمربّع الأخضر يعني الملف موجود. بعد ما تضيف درس جديد شغّل السكربت مرة تانية لينطبع الملف من جديد.</div>
-${sections.map(s=>`<h2>${esc(s.title)} <small dir="ltr">lessons/${esc(s.d)}/sounds · ${s.lines.length}</small></h2>
+صوت دافئ وغنائي وبطيء قليلاً، والمربّع الأخضر يعني أن الملف موجود. يُحدَّث هذا الملف مع كل درس جديد.</div>
+${sections.map(s=>`<h2>${esc(s.title)} <small dir="ltr">lessons/${esc(s.d)}/sounds/sy · ${s.lines.length}</small></h2>
 <table><thead><tr><th>#</th><th>عربي</th><th>English</th><th>ملف</th><th>ع / En</th></tr></thead><tbody>
-${s.lines.map(l=>`<tr${/f$/.test(l.n)?' class="f"':''}><td class="n">${l.n}</td><td class="ar">${esc(l.ar)}${/f$/.test(l.n)?'<span class="use" style="display:block">للبنت</span>':l.use?`<span class="use" style="display:block">${esc(l.use)}</span>`:''}</td><td class="en">${esc(l.en)}</td><td class="f">${l.n}.m4a</td><td class="ok"><span class="box${l.done?' on':''}"></span> ${/f$/.test(l.n)?'':`<span class="box${l.doneEn?' on':''}"></span>`}</td></tr>`).join('')}
+${s.lines.map(l=>`<tr${/f$/.test(l.n)?' class="f"':''}><td class="n">${l.n}</td><td class="ar">${esc(l.ar)}<span class="msa">${esc(l.msa)}</span>${/f$/.test(l.n)?'<span class="use" style="display:block">للبنت</span>':l.use?`<span class="use" style="display:block">${esc(l.use)}</span>`:''}</td><td class="en">${esc(l.en)}</td><td class="f">${l.n}.m4a</td><td class="ok"><span class="box${l.done?' on':''}"></span> ${/f$/.test(l.n)?'':`<span class="box${l.doneEn?' on':''}"></span>`}</td></tr>`).join('')}
 </tbody></table>`).join('')}
 </body></html>`;
 // recordings.pdf.hash remembers which lines the PDF was made from: --check (run by tests/check.cjs) fails when it is old.

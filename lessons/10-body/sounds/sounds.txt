@@ -1,0 +1,139 @@
+Sounds for lesson 10-body · spoken: Syrian (written text in the app: standard Arabic)
+Record each Syrian line as sounds/sy/<number>.m4a (a girl line: <number>f.m4a); the English line goes in sounds/en/<number>.m4a. Missing files use the device voice until you add them.
+Columns: file, spoken line, English, use, written line.
+
+1.m4a	أهلاً! اليوم رح نلعب مع جسمنا.	Hello! Today we’ll play with our body.	(Start)	أهلاً! اليوم سنلعب مع جسمنا.
+2.m4a	اسمع منيح.	Listen carefully.	(Before each station)	اسمع جيداً.
+2f.m4a	اسمعي منيح.		(for a girl)	اسمعي جيداً.
+3.m4a	برافو!	Well done!	(Station done)	رائع!
+4.m4a	اسمع كمان مرة.	Listen again.	(After a wrong choice)	اسمع مرة أخرى.
+4f.m4a	اسمعي كمان مرة.		(for a girl)	اسمعي مرة أخرى.
+5.m4a	خلصنا! شاطر كتير.	All done! Great job.	(Lesson done)	انتهينا! عمل رائع.
+5f.m4a	خلصنا! شاطرة كتير.		(for a girl)	انتهينا! عمل رائع.
+6.m4a	يلا نلعب: سامي بيقول.	Let’s play Sami says.	(Sami says · intro)	هيا نلعب: سامي يقول.
+7.m4a	يلا نرمي الزهر ونتحرّك.	Let’s roll the dice and move.	(Dice · intro)	هيا نرمِ النرد ونتحرّك.
+8.m4a	سامي عم يتوجّع. يلا نحطّ له لزقة.	Sami is hurt. Let’s put a plaster on.	(Plasters · intro)	سامي يتألّم. هيا نضع له لاصقة.
+9.m4a	يلا نغنّي غنية الجسم.	Let’s sing the body song.	(Song · intro)	هيا نغنّي أغنية الجسم.
+10.m4a	المس… الأنف.	Touch… the nose.	(Sami says · L1)	المس… الأنف.
+10f.m4a	المسي… الأنف.		(for a girl)	المسي… الأنف.
+11.m4a	المس… الركب.	Touch… the knees.	(Sami says · L1)	المس… الركبتين.
+11f.m4a	المسي… الركب.		(for a girl)	المسي… الركبتين.
+12.m4a	المس… العيون.	Touch… the eyes.	(Sami says · L1)	المس… العينين.
+12f.m4a	المسي… العيون.		(for a girl)	المسي… العينين.
+13.m4a	المس… الإيدين.	Touch… the hands.	(Sami says · L1)	المس… اليدين.
+13f.m4a	المسي… الإيدين.		(for a girl)	المسي… اليدين.
+14.m4a	المس… الدينات.	Touch… the ears.	(Sami says · L1)	المس… الأذنين.
+14f.m4a	المسي… الدينات.		(for a girl)	المسي… الأذنين.
+15.m4a	المس… البطن.	Touch… the tummy.	(Sami says · L1)	المس… البطن.
+15f.m4a	المسي… البطن.		(for a girl)	المسي… البطن.
+16.m4a	المس… الرجلين.	Touch… the feet.	(Sami says · L1)	المس… القدمين.
+16f.m4a	المسي… الرجلين.		(for a girl)	المسي… القدمين.
+17.m4a	المس… التمّ.	Touch… the mouth.	(Sami says · L1)	المس… الفم.
+17f.m4a	المسي… التمّ.		(for a girl)	المسي… الفم.
+18.m4a	سامي بيقول: المس الراس والركب.	Sami says: touch the head and the knees.	(Sami says · L2)	سامي يقول: المس الرأس والركبتين.
+18f.m4a	سامي بيقول: المسي الراس والركب.		(for a girl)	سامي يقول: المسي الرأس والركبتين.
+19.m4a	سامي بيقول: المس الأنف والرجلين.	Sami says: touch the nose and the feet.	(Sami says · L2)	سامي يقول: المس الأنف والقدمين.
+19f.m4a	سامي بيقول: المسي الأنف والرجلين.		(for a girl)	سامي يقول: المسي الأنف والقدمين.
+20.m4a	سامي بيقول: المس الدينات والبطن.	Sami says: touch the ears and the tummy.	(Sami says · L2)	سامي يقول: المس الأذنين والبطن.
+20f.m4a	سامي بيقول: المسي الدينات والبطن.		(for a girl)	سامي يقول: المسي الأذنين والبطن.
+21.m4a	سامي بيقول: المس التمّ والإيدين.	Sami says: touch the mouth and the hands.	(Sami says · L2)	سامي يقول: المس الفم واليدين.
+21f.m4a	سامي بيقول: المسي التمّ والإيدين.		(for a girl)	سامي يقول: المسي الفم واليدين.
+22.m4a	سامي بيقول: المس العيون والكتاف.	Sami says: touch the eyes and the shoulders.	(Sami says · L2)	سامي يقول: المس العينين والكتفين.
+22f.m4a	سامي بيقول: المسي العيون والكتاف.		(for a girl)	سامي يقول: المسي العينين والكتفين.
+23.m4a	سامي بيقول: المس الكوع والأنف.	Sami says: touch the elbow and the nose.	(Sami says · L2)	سامي يقول: المس الكوع والأنف.
+23f.m4a	سامي بيقول: المسي الكوع والأنف.		(for a girl)	سامي يقول: المسي الكوع والأنف.
+24.m4a	إذا ما سمعت «سامي بيقول»، لا تتحرّك!	If you don’t hear “Sami says”, don’t move!	(Sami says · L3 · rule)	إذا لم تسمع «سامي يقول»، لا تتحرّك!
+24f.m4a	إذا ما سمعتي «سامي بيقول»، لا تتحرّكي!		(for a girl)	إذا لم تسمعي «سامي يقول»، لا تتحرّكي!
+25.m4a	سامي بيقول: المس الأنف والركب وبعدين الرجلين.	Sami says: touch the nose and the knees and then the feet.	(Sami says · L3)	سامي يقول: المس الأنف والركبتين ثم القدمين.
+25f.m4a	سامي بيقول: المسي الأنف والركب وبعدين الرجلين.		(for a girl)	سامي يقول: المسي الأنف والركبتين ثم القدمين.
+26.m4a	سامي بيقول: المس العيون والإيدين وبعدين البطن.	Sami says: touch the eyes and the hands and then the tummy.	(Sami says · L3)	سامي يقول: المس العينين واليدين ثم البطن.
+26f.m4a	سامي بيقول: المسي العيون والإيدين وبعدين البطن.		(for a girl)	سامي يقول: المسي العينين واليدين ثم البطن.
+27.m4a	المس الراس والكوع وبعدين الرجلين.	Touch the head and the elbow and then the feet.	(Sami says · L3 · trick (no “Sami says”))	المس الرأس والكوع ثم القدمين.
+27f.m4a	المسي الراس والكوع وبعدين الرجلين.		(for a girl)	المسي الرأس والكوع ثم القدمين.
+28.m4a	سامي بيقول: المس التمّ والكتاف وبعدين الركب.	Sami says: touch the mouth and the shoulders and then the knees.	(Sami says · L3)	سامي يقول: المس الفم والكتفين ثم الركبتين.
+28f.m4a	سامي بيقول: المسي التمّ والكتاف وبعدين الركب.		(for a girl)	سامي يقول: المسي الفم والكتفين ثم الركبتين.
+29.m4a	المس الدينات والأنف وبعدين البطن.	Touch the ears and the nose and then the tummy.	(Sami says · L3 · trick (no “Sami says”))	المس الأذنين والأنف ثم البطن.
+29f.m4a	المسي الدينات والأنف وبعدين البطن.		(for a girl)	المسي الأذنين والأنف ثم البطن.
+30.m4a	سامي بيقول: المس الراس والإيدين وبعدين الرجلين.	Sami says: touch the head and the hands and then the feet.	(Sami says · L3)	سامي يقول: المس الرأس واليدين ثم القدمين.
+30f.m4a	سامي بيقول: المسي الراس والإيدين وبعدين الرجلين.		(for a girl)	سامي يقول: المسي الرأس واليدين ثم القدمين.
+31.m4a	ما تحرّكت! شاطر.	You didn’t move! Well done.	(Sami says · L3 · after a trick)	لم تتحرّك! أحسنت.
+31f.m4a	ما تحرّكتي! شاطرة.		(for a girl)	لم تتحرّكي! أحسنتِ.
+32.m4a	يلا… اركض!	Let’s… run!	(Dice · L1)	هيا… اركض!
+32f.m4a	يلا… اركضي!		(for a girl)	هيا… اركضي!
+33.m4a	يلا… صفّق!	Let’s… clap!	(Dice · L1)	هيا… صفّق!
+33f.m4a	يلا… صفّقي!		(for a girl)	هيا… صفّقي!
+34.m4a	يلا… نطّ!	Let’s… jump!	(Dice · L1)	هيا… اقفز!
+34f.m4a	يلا… نطّي!		(for a girl)	هيا… اقفزي!
+35.m4a	يلا… نام!	Let’s… sleep!	(Dice · L1)	هيا… نم!
+35f.m4a	يلا… نامي!		(for a girl)	هيا… نامي!
+36.m4a	يلا… لوّح بإيدك!	Let’s… wave!	(Dice · L1)	هيا… لوّح بيدك!
+36f.m4a	يلا… لوّحي بإيدك!		(for a girl)	هيا… لوّحي بيدك!
+37.m4a	يلا… ازحف!	Let’s… crawl!	(Dice · L1)	هيا… ازحف!
+37f.m4a	يلا… ازحفي!		(for a girl)	هيا… ازحفي!
+38.m4a	أول شي اركض، وبعدين نطّ.	First run, and then jump.	(Dice · L2)	أولاً اركض، ثم اقفز.
+38f.m4a	أول شي اركضي، وبعدين نطّي.		(for a girl)	أولاً اركضي، ثم اقفزي.
+39.m4a	أول شي صفّق، وبعدين نام.	First clap, and then sleep.	(Dice · L2)	أولاً صفّق، ثم نم.
+39f.m4a	أول شي صفّقي، وبعدين نامي.		(for a girl)	أولاً صفّقي، ثم نامي.
+40.m4a	أول شي امشي، وبعدين لوّح بإيدك.	First walk, and then wave.	(Dice · L2)	أولاً امشِ، ثم لوّح بيدك.
+40f.m4a	أول شي امشي، وبعدين لوّحي بإيدك.		(for a girl)	أولاً امشي، ثم لوّحي بيدك.
+41.m4a	أول شي ارقص، وبعدين ازحف.	First dance, and then crawl.	(Dice · L2)	أولاً ارقص، ثم ازحف.
+41f.m4a	أول شي ارقصي، وبعدين ازحفي.		(for a girl)	أولاً ارقصي، ثم ازحفي.
+42.m4a	أول شي نطّ، وبعدين صفّق.	First jump, and then clap.	(Dice · L2)	أولاً اقفز، ثم صفّق.
+42f.m4a	أول شي نطّي، وبعدين صفّقي.		(for a girl)	أولاً اقفزي، ثم صفّقي.
+43.m4a	أول شي نام، وبعدين اركض.	First sleep, and then run.	(Dice · L2)	أولاً نم، ثم اركض.
+43f.m4a	أول شي نامي، وبعدين اركضي.		(for a girl)	أولاً نامي، ثم اركضي.
+44.m4a	أول شي اركض، وتاني شي صفّق، وتالت شي نام.	First run, second clap, third sleep.	(Dice · L3)	أولاً اركض، وثانياً صفّق، وثالثاً نم.
+44f.m4a	أول شي اركضي، وتاني شي صفّقي، وتالت شي نامي.		(for a girl)	أولاً اركضي، وثانياً صفّقي، وثالثاً نامي.
+45.m4a	أول شي نطّ، وتاني شي لوّح بإيدك، وتالت شي ازحف.	First jump, second wave, third crawl.	(Dice · L3)	أولاً اقفز، وثانياً لوّح بيدك، وثالثاً ازحف.
+45f.m4a	أول شي نطّي، وتاني شي لوّحي بإيدك، وتالت شي ازحفي.		(for a girl)	أولاً اقفزي، وثانياً لوّحي بيدك، وثالثاً ازحفي.
+46.m4a	أول شي امشي، وتاني شي ارقص، وتالت شي صفّق.	First walk, second dance, third clap.	(Dice · L3)	أولاً امشِ، وثانياً ارقص، وثالثاً صفّق.
+46f.m4a	أول شي امشي، وتاني شي ارقصي، وتالت شي صفّقي.		(for a girl)	أولاً امشي، وثانياً ارقصي، وثالثاً صفّقي.
+47.m4a	أول شي ازحف، وتاني شي نطّ، وتالت شي اركض.	First crawl, second jump, third run.	(Dice · L3)	أولاً ازحف، وثانياً اقفز، وثالثاً اركض.
+47f.m4a	أول شي ازحفي، وتاني شي نطّي، وتالت شي اركضي.		(for a girl)	أولاً ازحفي، وثانياً اقفزي، وثالثاً اركضي.
+48.m4a	أول شي لوّح بإيدك، وتاني شي نام، وتالت شي ارقص.	First wave, second sleep, third dance.	(Dice · L3)	أولاً لوّح بيدك، وثانياً نم، وثالثاً ارقص.
+48f.m4a	أول شي لوّحي بإيدك، وتاني شي نامي، وتالت شي ارقصي.		(for a girl)	أولاً لوّحي بيدك، وثانياً نامي، وثالثاً ارقصي.
+49.m4a	هلّق دورك، تحرّك معنا!	Now it’s your turn, move with us!	(Dice · after each round)	والآن دورك، تحرّك معنا!
+49f.m4a	هلّق دورك، تحرّكي معنا!		(for a girl)	والآن دورك، تحرّكي معنا!
+50.m4a	آخ! سامي عم توجعه… ركبته.	Ouch! What hurts Sami is his… knee.	(Plasters · L1)	آخ! سامي يتألّم من… الركبة.
+51.m4a	آخ! سامي عم توجعه… إيده.	Ouch! What hurts Sami is his… hand.	(Plasters · L1)	آخ! سامي يتألّم من… اليد.
+52.m4a	آخ! سامي عم يوجعه… راسه.	Ouch! What hurts Sami is his… head.	(Plasters · L1)	آخ! سامي يتألّم من… الرأس.
+53.m4a	آخ! سامي عم يوجعه… أنفه.	Ouch! What hurts Sami is his… nose.	(Plasters · L1)	آخ! سامي يتألّم من… الأنف.
+54.m4a	آخ! سامي عم يوجعه… كوعه.	Ouch! What hurts Sami is his… elbow.	(Plasters · L1)	آخ! سامي يتألّم من… الكوع.
+55.m4a	آخ! سامي عم توجعه… رجله.	Ouch! What hurts Sami is his… foot.	(Plasters · L1)	آخ! سامي يتألّم من… القدم.
+56.m4a	سامي وقع وجرح ركبته.	Sami fell down and hurt his knee.	(Plasters · L2)	سامي وقع وجرح ركبته.
+57.m4a	سامي خبط بالباب وجرح أنفه.	Sami bumped into the door and hurt his nose.	(Plasters · L2)	سامي اصطدم بالباب وجرح أنفه.
+58.m4a	سامي كان عم يستعمل المقصّ وجرح إيده.	Sami was using scissors and hurt his hand.	(Plasters · L2)	سامي كان يستعمل المقصّ وجرح يده.
+59.m4a	سامي وقع وجرح كوعه.	Sami fell down and hurt his elbow.	(Plasters · L2)	سامي وقع وجرح كوعه.
+60.m4a	سامي خبط بالباب وجرح راسه.	Sami bumped into the door and hurt his head.	(Plasters · L2)	سامي اصطدم بالباب وجرح رأسه.
+61.m4a	سامي وقع وجرح رجله.	Sami fell down and hurt his foot.	(Plasters · L2)	سامي وقع وجرح قدمه.
+62.m4a	سامي كان راكب البسكليت، خبط بالشجرة وجرح كوعه.	Sami was riding his bike, hit the tree and hurt his elbow.	(Plasters · L3)	كان سامي يركب الدراجة، فاصطدم بالشجرة وجرح كوعه.
+63.m4a	سامي كان عم يركض، خبط بالحجر وجرح ركبته.	Sami was running, hit the stone and hurt his knee.	(Plasters · L3)	كان سامي يركض، فاصطدم بالحجر وجرح ركبته.
+64.m4a	سامي كان عم يلعب بالطابة، خبط بالباب وجرح راسه.	Sami was playing ball, hit the door and hurt his head.	(Plasters · L3)	كان سامي يلعب بالكرة، فاصطدم بالباب وجرح رأسه.
+65.m4a	سامي كان عم يركض، خبط بالشجرة وجرح أنفه.	Sami was running, hit the tree and hurt his nose.	(Plasters · L3)	كان سامي يركض، فاصطدم بالشجرة وجرح أنفه.
+66.m4a	سامي كان راكب البسكليت، خبط بالحجر وجرح رجله.	Sami was riding his bike, hit the stone and hurt his foot.	(Plasters · L3)	كان سامي يركب الدراجة، فاصطدم بالحجر وجرح قدمه.
+67.m4a	شو كان عم يعمل؟	What was he doing?	(Plasters · L3)	ماذا كان يفعل؟
+68.m4a	بشو خبط؟	What did he hit?	(Plasters · L3)	بماذا اصطدم؟
+69.m4a	وين منحطّ اللزقة؟	Where does the plaster go?	(Plasters · L2–L3)	أين نضع اللاصقة؟
+70.m4a	طاب سامي! شكراً.	Sami is better! Thank you.	(Plasters · after each)	شُفي سامي! شكراً.
+71.m4a	راسي، راسي، هيو راسي!	My head, my head, here it is!	(Song · verse (sing it))	رأسي، رأسي، ها هو رأسي!
+72.m4a	كتافي، كتافي، هنّ كتافي!	My shoulders, my shoulders, here they are!	(Song · verse (sing it))	كتفاي، كتفاي، ها هما كتفاي!
+73.m4a	ركبي، ركبي، هنّ ركبي!	My knees, my knees, here they are!	(Song · verse (sing it))	ركبتاي، ركبتاي، ها هما ركبتاي!
+74.m4a	رجليّي، رجليّي، هنّ رجليّي!	My feet, my feet, here they are!	(Song · verse (sing it))	قدماي، قدماي، ها هما قدماي!
+75.m4a	عيوني، عيوني، هنّ عيوني!	My eyes, my eyes, here they are!	(Song · verse (sing it))	عيناي، عيناي، ها هما عيناي!
+76.m4a	ديناتي، ديناتي، هنّ ديناتي!	My ears, my ears, here they are!	(Song · verse (sing it))	أذناي، أذناي، ها هما أذناي!
+77.m4a	وين صورة… الراس؟	Which picture is… the head?	(Song · L1)	أين صورة… الرأس؟
+78.m4a	وين صورة… الكتاف؟	Which picture is… the shoulders?	(Song · L1)	أين صورة… الكتفين؟
+79.m4a	وين صورة… الركب؟	Which picture is… the knees?	(Song · L1)	أين صورة… الركبتين؟
+80.m4a	وين صورة… الرجلين؟	Which picture is… the feet?	(Song · L1)	أين صورة… القدمين؟
+81.m4a	وين صورة… العيون؟	Which picture is… the eyes?	(Song · L1)	أين صورة… العينين؟
+82.m4a	وين صورة… الدينات؟	Which picture is… the ears?	(Song · L1)	أين صورة… الأذنين؟
+83.m4a	راسي، وبعدين كتافي.	My head, then my shoulders.	(Song · L2)	رأسي ثم كتفاي.
+84.m4a	ركبي، وبعدين رجليّي.	My knees, then my feet.	(Song · L2)	ركبتاي ثم قدماي.
+85.m4a	عيوني، وبعدين ديناتي.	My eyes, then my ears.	(Song · L2)	عيناي ثم أذناي.
+86.m4a	كتافي، وبعدين ركبي.	My shoulders, then my knees.	(Song · L2)	كتفاي ثم ركبتاي.
+87.m4a	رجليّي، وبعدين راسي.	My feet, then my head.	(Song · L2)	قدماي ثم رأسي.
+88.m4a	شو غنّينا قبل الكتاف؟	What did we sing before the shoulders?	(Song · L3)	ماذا غنّينا قبل الكتفين؟
+89.m4a	شو غنّينا قبل الركب؟	What did we sing before the knees?	(Song · L3)	ماذا غنّينا قبل الركبتين؟
+90.m4a	شو غنّينا قبل الرجلين؟	What did we sing before the feet?	(Song · L3)	ماذا غنّينا قبل القدمين؟
+91.m4a	شو غنّينا قبل العيون؟	What did we sing before the eyes?	(Song · L3)	ماذا غنّينا قبل العينين؟
+92.m4a	شو غنّينا قبل الدينات؟	What did we sing before the ears?	(Song · L3)	ماذا غنّينا قبل الأذنين؟

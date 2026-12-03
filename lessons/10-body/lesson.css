@@ -1,0 +1,27 @@
+/* Lesson 10 · جسمي. Builds on lesson 4's styles (../04-my-house/lesson.css): only this lesson's stations are here. */
+.hero{aspect-ratio:300/250}
+/* stations 1 and 3 · Sami, a big face and a whole body */
+.sami{position:relative;display:flex;flex-direction:row;align-items:center;justify-content:center;gap:4cqw;width:100cqw;height:100cqh}
+.panel{position:relative;flex:none;border-radius:24px;background:#fff;border:3px solid #dceaf4}.panel>svg{display:block;width:100%;height:100%}
+.p-face{width:min(50cqw,90cqh);aspect-ratio:1}.p-body{width:min(40cqw,78cqh);aspect-ratio:160/200}
+@container stage (max-aspect-ratio:1/1){.sami{flex-direction:column;gap:1.5cqh}.p-face{width:min(80cqw,43cqh)}.p-body{width:min(84cqw,43cqh)}}
+.spot{position:absolute;padding:0;border:0;border-radius:16px;background:none}.spot.done{background:#42a96f33;box-shadow:0 0 0 3px var(--ok)}.spot.is-wrong{animation:shake .4s ease;box-shadow:0 0 0 3px var(--bad)}
+.stage.choose .panel{border-color:#8fd0a5}
+.still{position:absolute;inset-block-end:0;inset-inline-end:0;display:grid;width:clamp(76px,18cqmin,120px);aspect-ratio:1;padding:0;border:0;border-radius:50%;background:none;filter:drop-shadow(0 6px 10px #22445a33)}.still>svg{width:100%;height:100%}.still.is-correct{box-shadow:0 0 0 6px #c7edd7}.still.is-wrong{animation:shake .4s ease}
+.held.plaster{background:#fff}
+/* station 2 · dice */
+.mat{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:3cqw;align-items:center;width:min(100cqw,290cqh);height:100cqh}
+.mat.n1{width:min(86cqw,92cqh)}.mat.n2{width:min(100cqw,190cqh)}
+.place{position:relative;display:grid;place-items:center;width:100%;aspect-ratio:1;max-height:100cqh;border:3px dashed #c9dbe8;border-radius:26px;background:#fff}
+.place>b{position:absolute;top:-14px;inset-inline-start:-6px;z-index:1;display:grid;place-items:center;width:44px;height:44px;border-radius:50%;border:3px solid #fff;background:var(--ink);color:#fff;font-size:1.4rem}
+.slot10{display:grid;width:52%;aspect-ratio:1;animation:roll10 1s cubic-bezier(.2,.8,.3,1)}.slot10.full{width:92%;animation:land .35s ease-out}.slot10>svg{width:100%;height:100%}
+.mat.go .slot10{animation:go10 .5s ease-in-out 3}
+@keyframes roll10{from{transform:rotate(-540deg) scale(.4)}}@keyframes go10{50%{transform:translateY(-9%)}}
+@container stage (max-aspect-ratio:1/1){.mat.n2,.mat.n3{grid-auto-flow:row;grid-auto-columns:auto;grid-template-columns:minmax(0,1fr);justify-items:center;gap:2.5cqh;width:auto;height:auto}.mat.n2 .place{width:min(84cqw,44cqh)}.mat.n3 .place{width:min(70cqw,29cqh)}}
+/* station 4 · the song book */
+.page-pic{display:grid;place-items:center}.page-pic>svg{width:100%;height:100%;min-height:0}
+.note10{display:grid;place-items:center;width:100%;height:100%;min-height:120px;border-radius:12px;background:#e9f3fb;color:#4f9bd9}.note10 svg{width:46%;height:46%;animation:go10 1.2s ease-in-out infinite}
+.page-pic{min-width:0}.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:center;width:100%;min-width:0}.page-pic .duo>svg{width:100%;height:auto;aspect-ratio:1;min-width:0}
+.choice.k-verb,.choice.k-pose{padding:4px}
+@keyframes land{from{transform:rotate(-12deg) scale(1.2);opacity:.6}}
+@media (prefers-reduced-motion:reduce){.slot10,.mat.go .slot10,.note10 svg{animation:none}}

@@ -8,9 +8,10 @@ function list(dir){
  if(!PLAY[dir]&&dir==='play-sounds')return null;
  const w={};new Function('window',fs.readFileSync(path.join(root,'lessons',PLAY[dir]?'play-sounds':dir,'data.js'),'utf8'))(w);
  const data=PLAY[dir]?{sounds:w.PLAY_DATA.SOUNDS[PLAY[dir]]}:Object.values(w)[0];if(!data?.sounds)return null;
- const lines=[`Sounds for lesson ${dir}`,'Record each line as sounds/<number>.m4a (for example 1.m4a); the English line goes in sounds/en/<number>.m4a. Missing files use the device voice until you add them.','Online, new files are picked up automatically; once played they also work offline.',''];
- const gw={};new Function('window',fs.readFileSync(path.join(root,'assets/girl-lines.js'),'utf8'))(gw);
- for(const s of data.sounds){lines.push(`${s.n}.m4a\t${s.text}\t${s.textEn||''}\t(${s.use})`);if(gw.AURAL_GIRL[s.text])lines.push(`${s.n}f.m4a\t${gw.AURAL_GIRL[s.text]}\t\t(for a girl)`);}
+ const gw={};for(const f of ['dialects/sy','girl-lines'])new Function('window',fs.readFileSync(path.join(root,`assets/${f}.js`),'utf8'))(gw);
+ const D=gw.AURAL_DIALECTS.sy,L=D.lines[dir]||{},F=D.girl[dir]||{};
+ const lines=[`Sounds for lesson ${dir} · spoken: Syrian (written text in the app: standard Arabic)`,'Record each Syrian line as sounds/sy/<number>.m4a (a girl line: <number>f.m4a); the English line goes in sounds/en/<number>.m4a. Missing files use the device voice until you add them.','Columns: file, spoken line, English, use, written line.',''];
+ for(const s of data.sounds){lines.push(`${s.n}.m4a\t${L[s.n]||'MISSING'}\t${s.textEn||''}\t(${s.use})\t${s.text}`);if(F[s.n])lines.push(`${s.n}f.m4a\t${F[s.n]}\t\t(for a girl)\t${gw.AURAL_GIRL[s.text]||s.text}`);}
  return lines.join('\n')+'\n';
 }
 let stale=0;

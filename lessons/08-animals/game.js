@@ -28,22 +28,22 @@ const player=new Audio();player.preload='auto';
 const files=new Map();
 const SILENT='data:audio/wav;base64,UklGRiQAAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YQAAAAA=';
 function file(n){
- if(!files.has(n))files.set(n,(async()=>{try{const r=await fetch(`sounds/${EN?'en/':''}${n}.m4a`);const t=r.headers.get('content-type')||'';if(!r.ok||t.includes('text/html'))return null;const b=await r.blob();return b.size?URL.createObjectURL(b):null;}catch{return null;}})());
+ if(!files.has(n))files.set(n,(async()=>{try{const r=await fetch(`sounds/${n}.m4a`);const t=r.headers.get('content-type')||'';if(!r.ok||t.includes('text/html'))return null;const b=await r.blob();return b.size?URL.createObjectURL(b):null;}catch{return null;}})());
  return files.get(n);
 }
 let voice=null;const pickVoice=()=>{try{voice=speechSynthesis.getVoices().find(v=>(EN?/^en/i:/^ar/i).test(v.lang))||null;}catch{voice=null;}};
 if('speechSynthesis' in window){pickVoice();speechSynthesis.addEventListener?.('voiceschanged',pickVoice);}
 let capTimer=0;
 function caption(text){const c=$('caption');c.textContent=text;c.hidden=false;clearTimeout(capTimer);capTimer=setTimeout(()=>c.hidden=true,2600);}
-function speak(text){return new Promise(res=>{if(!voice)pickVoice();
- if(!voice){caption(text);setTimeout(res,1500);return;}
+function speak(text,shown=text){return new Promise(res=>{if(!voice)pickVoice();
+ if(!voice){caption(shown);setTimeout(res,1500);return;}
  const u=new SpeechSynthesisUtterance(text);u.voice=voice;u.lang=voice.lang;u.rate=.85;u.onend=u.onerror=()=>res();
  speechSynthesis.speak(u);setTimeout(res,Math.max(2500,text.length*160));});}
 async function sayOne(key){
  const s=SOUND[key];if(!s)return;
- const girl=window.AURAL_KIT.girlLine(s.text),url=await file(girl?s.n+'f':s.n);
+ const sp=window.AURAL_KIT.spoken(s),url=await file(sp.file);
  if(url){player.src=url;await new Promise(res=>{player.onended=player.onerror=player.onpause=res;player.play().catch(res);});}
- else await speak(girl||P(s,'text'));
+ else await speak(sp.text,EN?s.textEn:window.AURAL_KIT.forKid(s.text));
 }
 let chain=0;
 function hush(){chain++;player.pause();try{speechSynthesis.cancel();}catch{}document.body.classList.remove('speaking');}
@@ -133,7 +133,7 @@ const ST={
   init(){scene.book=KIT.book(stage);},
   page(r,shown){const b=r.b,s=D.sounds.find(x=>x.key===(shown?'says.':'ask.')+b.p),line=P(s,'text');
    return{pic:`<button class="page-pic" type="button" data-say="${shown?'says.':'ask.'}${b.p}" aria-label="${esc(line)}">${r.blind&&!shown?`<span class="mystery"><b>${EN?'?':'؟'}</b></span>`:A.hide(b.k,b.p,shown)}</button>`,
-    text:`<p class="page-text"><span>${r.blind&&!shown?(EN?'Who? Where?':'مين؟ ووين؟'):esc(line)}</span></p>`,num:ar(run.i+1)};},
+    text:`<p class="page-text"><span>${r.blind&&!shown?(EN?'Who? Where?':'من؟ وأين؟'):esc(line)}</span></p>`,num:ar(run.i+1)};},
   round(r){r.repeated=false;scene.book.show(this.page(r,false));},
   step(r,s){ // the thing moves and the animal comes out after the last answer
    if(r.steps.indexOf(s)<r.steps.length-1)return;
