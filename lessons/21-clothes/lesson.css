@@ -1,0 +1,20 @@
+/* Lesson 21 · الملابس. Builds on lesson 4's styles (../04-my-house/lesson.css): only this lesson's stations are here. */
+.hero{aspect-ratio:300/250}
+.choice.k-item,.choice.k-act{padding:5px}.choice.k-dance{padding:2px}
+/* station 1 · children with cards */
+.kids21{display:grid;grid-template-columns:repeat(2,min(48cqw,56cqh));grid-auto-rows:min(48cqh,62cqw);align-content:center;justify-content:center;gap:8px;width:100cqw;height:100cqh}
+@container stage (min-aspect-ratio:3/2){.kids21{grid-template-columns:repeat(4,min(23.5cqw,80cqh));grid-auto-rows:min(96cqh,36cqw)}}
+.kid21{display:grid;grid-template-rows:minmax(0,3fr) minmax(0,5fr);min-width:0;min-height:0;padding:4px 6px 6px;border:0;background:none}.face21,.hold21{display:grid;min-width:0;min-height:0}.kid21 svg{width:100%;height:100%;min-width:0;min-height:0}
+.hold21{padding:4px;border:4px solid #f0c48a;border-radius:20px;background:#fffdf7;box-shadow:0 6px 14px #22445a1f}.stage.choose .hold21{border-color:#b9dcc6}.kid21.is-wrong{animation:shake .4s ease}.kid21.is-wrong .hold21{border-color:var(--bad)}.kid21.mine21{animation:hop .45s ease}.kid21.mine21 .hold21{border-color:var(--ok);background:#f0fbf4;box-shadow:0 0 0 4px #c7edd7}
+/* station 2 · weather and seasons */
+.places21{display:grid;grid-template-columns:repeat(2,min(49cqw,64cqh));align-content:center;justify-content:center;gap:10px;width:100cqw;height:100cqh}.places21.n4{grid-template-columns:repeat(2,min(49cqw,62cqh))}
+@container stage (max-aspect-ratio:1/1){.places21.n2{grid-template-columns:min(96cqw,62cqh)}}
+@container stage (min-aspect-ratio:3/2){.places21.n2{grid-template-columns:repeat(2,min(49cqw,120cqh))}}
+.place21{position:relative;display:block;min-width:0;padding:5px;border:4px solid #dceaf4;border-radius:22px;background:#fff;align-self:start}.place21>svg{display:block;width:100%;height:auto;aspect-ratio:120/90}.stage.choose .place21{border-color:#42a96f}.place21.is-wrong{animation:shake .4s ease;border-color:var(--bad)}.place21.done21{border-color:var(--ok);box-shadow:0 0 0 4px #c7edd7}
+.put21{position:absolute;inset:auto 0 6% 0;display:flex;justify-content:center;gap:6px;pointer-events:none}.put21>svg{width:34%;height:auto;aspect-ratio:1;padding:3px;border-radius:16px;background:#fffffff0;animation:drop21 .5s cubic-bezier(.3,1.5,.6,1)}
+/* station 3 · the child we dress */
+.doll21{display:grid;place-items:center;width:100cqw;height:100cqh;border-radius:28px;background:linear-gradient(#fdeedd,#fff8ee)}.doll21>svg{height:min(98cqh,130cqw);width:auto;aspect-ratio:112/162}.doll21.on21>svg{animation:hop .5s ease}
+/* station 4 · song book */
+.page-pic.pic21{display:grid;place-items:center;min-width:0}.note21{display:grid;place-items:center;width:100%;height:100%;min-width:0;min-height:0;border-radius:12px;background:#fdeedd;color:#b5713a}.note21{min-height:120px}.note21 svg{width:44%;height:44%;animation:sway21 1.6s ease-in-out infinite}.pic21>svg{width:100%;height:100%;min-width:0;min-height:0;border-radius:12px;background:#fdeedd;animation:hop .6s ease}
+@keyframes drop21{from{transform:translateY(-80%) scale(.5);opacity:.2}}@keyframes sway21{50%{transform:rotate(7deg)}}
+@media (prefers-reduced-motion:reduce){.put21>svg,.doll21.on21>svg,.note21 svg,.pic21>svg,.kid21.mine21{animation:none}}

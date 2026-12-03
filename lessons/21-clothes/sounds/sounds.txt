@@ -1,0 +1,86 @@
+Sounds for lesson 21-clothes · spoken: Syrian (written text in the app: standard Arabic)
+Record each Syrian line as sounds/sy/<number>.m4a (a girl line: <number>f.m4a); the English line goes in sounds/en/<number>.m4a. Missing files use the device voice until you add them.
+Columns: file, spoken line, English, use, written line.
+
+1.m4a	أهلاً! اليوم رح نلعب بالتياب.	Hello! Today we’ll play with clothes.	(Start)	أهلاً! اليوم سنلعب بالملابس.
+2.m4a	اسمع منيح.	Listen carefully.	(Before each station)	اسمع جيداً.
+2f.m4a	اسمعي منيح.		(for a girl)	اسمعي جيداً.
+3.m4a	برافو!	Well done!	(Station done)	رائع!
+4.m4a	اسمع كمان مرة.	Listen again.	(After a wrong choice)	اسمع مرة أخرى.
+4f.m4a	اسمعي كمان مرة.		(for a girl)	اسمعي مرة أخرى.
+5.m4a	خلصنا! شاطر كتير.	All done! Great job.	(Lesson done)	انتهينا! عمل رائع.
+5f.m4a	خلصنا! شاطرة كتير.		(for a girl)	انتهينا! عمل رائع.
+6.m4a	كل ولد معو بطاقة. مين معو؟	Every child has a card. Who has it?	(Who has it? · intro)	كل طفل معه بطاقة. من معه؟
+7.m4a	شو منلبس بالشوب وبالبرد؟	What do we wear when it’s hot or cold?	(Hot and cold · intro)	ماذا نلبس في الحرّ والبرد؟
+8.m4a	احزر شو لابس.	Guess what I’m wearing.	(Guess what I wear · intro)	احزر ماذا ألبس.
+8f.m4a	احزري شو لابس.		(for a girl)	احزري ماذا ألبس.
+9.m4a	يلا نغنّي غنية التياب.	Let’s sing the clothes song.	(Clothes song · intro)	هيا نغنّي أغنية الملابس.
+10.m4a	مين معو… الفستان؟	Who has… the dress?	(Who has it? · L1)	من معه… الفستان؟
+11.m4a	مين معو… الصباط؟	Who has… the shoes?	(Who has it? · L1)	من معه… الحذاء؟
+12.m4a	مين معو… البنطلون؟	Who has… the trousers?	(Who has it? · L1)	من معه… البنطال؟
+13.m4a	مين معو… الجرابات؟	Who has… the socks?	(Who has it? · L1)	من معه… الجوارب؟
+14.m4a	مين معو… التنّورة؟	Who has… the skirt?	(Who has it? · L1)	من معه… التنّورة؟
+15.m4a	مين معو… الكنزة؟	Who has… the sweater?	(Who has it? · L1)	من معه… الكنزة؟
+16.m4a	مين معو القميص الأحمر؟	Who has the red T-shirt?	(Who has it? · L2)	من معه القميص الأحمر؟
+17.m4a	مين معو البرنيطة الزرقا؟	Who has the blue hat?	(Who has it? · L2)	من معه القبّعة الزرقاء؟
+18.m4a	مين معو الفستان الأخضر؟	Who has the green dress?	(Who has it? · L2)	من معه الفستان الأخضر؟
+19.m4a	مين معو الكنزة الصفرا؟	Who has the yellow sweater?	(Who has it? · L2)	من معه الكنزة الصفراء؟
+20.m4a	مين معو القميص الأزرق؟	Who has the blue T-shirt?	(Who has it? · L2)	من معه القميص الأزرق؟
+21.m4a	مين معو البرنيطة الحمرا؟	Who has the red hat?	(Who has it? · L2)	من معه القبّعة الحمراء؟
+22.m4a	مين معو قميصين حمر؟	Who has two red T-shirts?	(Who has it? · L3 (number + colour + clothes))	من معه قميصان أحمران؟
+23.m4a	مين معو تلات برانيط زرق؟	Who has three blue hats?	(Who has it? · L3 (number + colour + clothes))	من معه ثلاث قبّعات زرقاء؟
+24.m4a	مين معو كنزتين خضر؟	Who has two green sweaters?	(Who has it? · L3 (number + colour + clothes))	من معه كنزتان خضراوان؟
+25.m4a	مين معو تلات فساتين صفر؟	Who has three yellow dresses?	(Who has it? · L3 (number + colour + clothes))	من معه ثلاثة فساتين صفراء؟
+26.m4a	مين معو برنيطتين زرق؟	Who has two blue hats?	(Who has it? · L3 (number + colour + clothes))	من معه قبّعتان زرقاوان؟
+27.m4a	أنا! أنا معي.	Me! I have it.	(Who has it? · after each)	أنا! أنا معي.
+28.m4a	الطقس… برد!	The weather is… cold!	(Hot and cold · L1 (choose something to wear))	الجوّ… بارد!
+29.m4a	الطقس… شوب!	The weather is… hot!	(Hot and cold · L1 (choose something to wear))	الجوّ… حارّ!
+30.m4a	منلبس الكبّوت بالبرد.	We wear the coat in cold weather.	(Hot and cold · L2)	نلبس المعطف في البرد.
+31.m4a	منلبس الصندل بالشوب.	We wear the sandals in hot weather.	(Hot and cold · L2)	نلبس الصندل في الحرّ.
+32.m4a	منلبس الجزمة بالبرد.	We wear the boots in cold weather.	(Hot and cold · L2)	نلبس الجزمة في البرد.
+33.m4a	منلبس القميص بالشوب.	We wear the T-shirt in hot weather.	(Hot and cold · L2)	نلبس القميص في الحرّ.
+34.m4a	منلبس طاقية الصوف بالبرد.	We wear the woolly hat in cold weather.	(Hot and cold · L2)	نلبس قبّعة الصوف في البرد.
+35.m4a	منلبس الشورت بالشوب.	We wear the shorts in hot weather.	(Hot and cold · L2)	نلبس البنطال القصير في الحرّ.
+36.m4a	منلبس الصباط لحتى نركب البسكليت بالربيع.	We wear the shoes to ride a bike in spring.	(Hot and cold · L3 (clothes + what we do + season))	نلبس الحذاء لكي نركب الدرّاجة في الربيع.
+37.m4a	منلبس البرنيطة لحتى نلعب بالطابة بالصيف.	We wear the hat to play ball in summer.	(Hot and cold · L3 (clothes + what we do + season))	نلبس القبّعة لكي نلعب بالكرة في الصيف.
+38.m4a	منلبس الكنزة لحتى نطيّر طيّارة الورق بالخريف.	We wear the sweater to fly a kite in autumn.	(Hot and cold · L3 (clothes + what we do + season))	نلبس الكنزة لكي نطيّر الطائرة الورقية في الخريف.
+39.m4a	منلبس الكفوف لحتى نزرع ورد بالشتي.	We wear the gloves to plant flowers in winter.	(Hot and cold · L3 (clothes + what we do + season))	نلبس القفّازات لكي نزرع الورد في الشتاء.
+40.m4a	منلبس القميص لحتى نطيّر طيّارة الورق بالصيف.	We wear the T-shirt to fly a kite in summer.	(Hot and cold · L3 (clothes + what we do + season))	نلبس القميص لكي نطيّر الطائرة الورقية في الصيف.
+41.m4a	بررر! هلأ دفينا.	Brrr! Now we’re warm.	(Hot and cold · after cold)	بررر! الآن نحن دافئون.
+42.m4a	أووف! هلأ أحسن.	Phew! That’s better.	(Hot and cold · after hot)	أووف! الآن أحسن.
+43.m4a	صرنا جاهزين!	We’re ready!	(Hot and cold · L3 after each)	نحن جاهزون!
+44.m4a	لابس شي… عراسي.	I’m wearing something… on my head.	(Guess what I wear · L1)	ألبس شيئاً… على رأسي.
+45.m4a	لابس شي… برجليّي.	I’m wearing something… on my feet.	(Guess what I wear · L1)	ألبس شيئاً… في قدميّ.
+46.m4a	لابس شي… عصدري.	I’m wearing something… on my chest.	(Guess what I wear · L1)	ألبس شيئاً… على صدري.
+47.m4a	لابس شي… بإيديّي.	I’m wearing something… on my hands.	(Guess what I wear · L1)	ألبس شيئاً… في يديّ.
+48.m4a	لابس شي… حوالين رقبتي.	I’m wearing something… around my neck.	(Guess what I wear · L1)	ألبس شيئاً… حول رقبتي.
+49.m4a	بلبس شي عراسي، بالشوب.	I wear something on my head, in hot weather.	(Guess what I wear · L2)	ألبس شيئاً على رأسي، في الحرّ.
+50.m4a	بلبس شي برجليّي، بالبرد.	I wear something on my feet, in cold weather.	(Guess what I wear · L2)	ألبس شيئاً في قدميّ، في البرد.
+51.m4a	بلبس شي عصدري، بالشوب.	I wear something on my chest, in hot weather.	(Guess what I wear · L2)	ألبس شيئاً على صدري، في الحرّ.
+52.m4a	بلبس شي عراسي، بالبرد.	I wear something on my head, in cold weather.	(Guess what I wear · L2)	ألبس شيئاً على رأسي، في البرد.
+53.m4a	بلبس شي برجليّي، بالشوب.	I wear something on my feet, in hot weather.	(Guess what I wear · L2)	ألبس شيئاً في قدميّ، في الحرّ.
+54.m4a	بلبس شي عصدري، بالبرد.	I wear something on my chest, in cold weather.	(Guess what I wear · L2)	ألبس شيئاً على صدري، في البرد.
+55.m4a	بلبس شي أحمر عراسي، بالشوب.	I wear something red on my head, in hot weather.	(Guess what I wear · L3)	ألبس شيئاً أحمر على رأسي، في الحرّ.
+56.m4a	بلبس شي أزرق برجليّي، بالبرد.	I wear something blue on my feet, in cold weather.	(Guess what I wear · L3)	ألبس شيئاً أزرق في قدميّ، في البرد.
+57.m4a	بلبس شي أصفر عصدري، بالبرد.	I wear something yellow on my chest, in cold weather.	(Guess what I wear · L3)	ألبس شيئاً أصفر على صدري، في البرد.
+58.m4a	بلبس شي أخضر عراسي، بالبرد.	I wear something green on my head, in cold weather.	(Guess what I wear · L3)	ألبس شيئاً أخضر على رأسي، في البرد.
+59.m4a	بلبس شي أحمر عصدري، بالشوب.	I wear something red on my chest, in hot weather.	(Guess what I wear · L3)	ألبس شيئاً أحمر على صدري، في الحرّ.
+60.m4a	عرفت! هاد هو.	You guessed it! That’s it.	(Guess what I wear · after each)	عرفتَ! هذا هو.
+60f.m4a	عرفتي! هاد هو.		(for a girl)	عرفتِ! هذا هو.
+61.m4a	تيابي حلوة، وأنا… بزقّف!	My clothes are lovely, and… I clap!	(Clothes song · L1 (sing it))	ملابسي جميلة، وأنا… أصفّق!
+62.m4a	تيابي حلوة، وأنا… بنطّ!	My clothes are lovely, and… I jump!	(Clothes song · L1 (sing it))	ملابسي جميلة، وأنا… أقفز!
+63.m4a	تيابي حلوة، وأنا… بلوّح بإيدي!	My clothes are lovely, and… I wave!	(Clothes song · L1 (sing it))	ملابسي جميلة، وأنا… ألوّح بيدي!
+64.m4a	تيابي حلوة، وأنا… بحطّ إيديّي عراسي!	My clothes are lovely, and… I put my hands on my head!	(Clothes song · L1 (sing it))	ملابسي جميلة، وأنا… أضع يديّ على رأسي!
+65.m4a	تيابي حلوة، وأنا… برفع إيديّي!	My clothes are lovely, and… I put my hands up!	(Clothes song · L1 (sing it))	ملابسي جميلة، وأنا… أرفع يديّ!
+66.m4a	إذا قميصي أحمر، بزقّف.	If my T-shirt is red, I clap.	(Clothes song · L2 (if + colour + action))	إذا كان قميصي أحمر، أصفّق.
+67.m4a	إذا قميصي أزرق، بنطّ.	If my T-shirt is blue, I jump.	(Clothes song · L2 (if + colour + action))	إذا كان قميصي أزرق، أقفز.
+68.m4a	إذا قميصي أخضر، بلوّح بإيدي.	If my T-shirt is green, I wave.	(Clothes song · L2 (if + colour + action))	إذا كان قميصي أخضر، ألوّح بيدي.
+69.m4a	إذا قميصي أصفر، برفع إيديّي.	If my T-shirt is yellow, I put my hands up.	(Clothes song · L2 (if + colour + action))	إذا كان قميصي أصفر، أرفع يديّ.
+70.m4a	إذا قميصي أحمر، بحطّ إيديّي عراسي.	If my T-shirt is red, I put my hands on my head.	(Clothes song · L2 (if + colour + action))	إذا كان قميصي أحمر، أضع يديّ على رأسي.
+71.m4a	إذا قميصي أزرق، بزقّف.	If my T-shirt is blue, I clap.	(Clothes song · L2 (if + colour + action))	إذا كان قميصي أزرق، أصفّق.
+72.m4a	إذا قميصي أحمر وبنطلوني أزرق، بزقّف.	If my T-shirt is red and my trousers are blue, I clap.	(Clothes song · L3)	إذا كان قميصي أحمر وبنطالي أزرق، أصفّق.
+73.m4a	إذا قميصي أخضر وبنطلوني أحمر، بنطّ.	If my T-shirt is green and my trousers are red, I jump.	(Clothes song · L3)	إذا كان قميصي أخضر وبنطالي أحمر، أقفز.
+74.m4a	إذا قميصي أزرق وبنطلوني أصفر، بلوّح بإيدي.	If my T-shirt is blue and my trousers are yellow, I wave.	(Clothes song · L3)	إذا كان قميصي أزرق وبنطالي أصفر، ألوّح بيدي.
+75.m4a	إذا قميصي أصفر وبنطلوني أخضر، برفع إيديّي.	If my T-shirt is yellow and my trousers are green, I put my hands up.	(Clothes song · L3)	إذا كان قميصي أصفر وبنطالي أخضر، أرفع يديّ.
+76.m4a	إذا قميصي أحمر وبنطلوني أخضر، بحطّ إيديّي عراسي.	If my T-shirt is red and my trousers are green, I put my hands on my head.	(Clothes song · L3)	إذا كان قميصي أحمر وبنطالي أخضر، أضع يديّ على رأسي.
+77.m4a	لا لا لا! ما أحلى تيابي!	La la la! How lovely my clothes are!	(Clothes song · the end (sing it))	لا لا لا! ما أجمل ملابسي!

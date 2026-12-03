@@ -228,6 +228,18 @@ for(const[o,v]of Object.entries(D.objects))assert.ok(Object.values(D.objects).fi
  for(const[a,b]of [['animals','animals'],['things','things'],['verbs','tools'],['parts','parts']])for(const x of Object.keys(N[a]))assert.ok(A[b].includes(x),x);
  console.log(`PASS: lesson 20 has ${N.sounds.length} sounds, all rounds and pictures complete.`);
 }
+// Lesson 21 · الملابس
+{
+ const d=path.join(root,'lessons/21-clothes'),w={};for(const f of ['data.js','art.js'])new Function('window',fs.readFileSync(path.join(d,f),'utf8'))(w);
+ const N=w.MY_CLOTHES,A=w.CLOTHES_ART,k=new Set(N.sounds.map(s=>s.key)),n=x=>assert.ok(k.has(x),'lesson 21 missing sound '+x);
+ assert.equal(k.size,N.sounds.length);for(const s of N.sounds)assert.ok(s.text&&s.textEn&&!/undefined/.test(s.text+s.textEn),s.key);
+ ['welcome','listen','bravo','again','done','have','brr','phew','ready','know','lala','wx.hot','wx.cold',...N.stations.map(s=>'intro.'+s.id)].forEach(n);
+ N.w1.forEach(x=>n('who.'+x));N.w2.forEach(x=>n('who2.'+x.join('.')));N.w3.forEach(x=>n('who3.'+x.join('.')));N.s1.forEach(([t,x])=>assert.ok(N.wear[t].includes(x)));N.s2.forEach(x=>n('for.'+x.join('.')));N.s3.forEach(x=>n('for3.'+x.join('.')));
+ N.g1.forEach(x=>n('on.'+x));N.g2.forEach(x=>n('on2.'+x.join('.')));N.g3.forEach(x=>n('on3.'+x.join('.')));N.m1.forEach(x=>n('mv.'+x));N.m2.forEach(x=>n('mv2.'+x.join('.')));N.m3.forEach(x=>n('mv3.'+x.join('.')));
+ for(const[a,b]of [['items','items'],['colours','colours'],['weather','scenes'],['seasons','scenes'],['acts','acts'],['moves','poses']])for(const x of Object.keys(N[a]))assert.ok(A[b].includes(x),x);
+ for(const b of Object.values(N.body))for(const x of b.slice(2))if(x)assert.ok(A.fits.includes(x),x);
+ console.log(`PASS: lesson 21 has ${N.sounds.length} sounds, all rounds and pictures complete.`);
+}
 // A step with several answers must wait for all of them.
 for(const l of fs.readdirSync(path.join(root,'lessons'))){const f=path.join(root,'lessons',l,'game.js');if(!fs.existsSync(f))continue;const s=fs.readFileSync(f,'utf8');if(/\banswers:/.test(s))assert.ok(s.includes('run.got.length<'),l+': a two-answer step ends after one');}
 execFileSync(process.execPath,[path.join(root,'scripts/sounds-list.cjs'),'--check'],{stdio:'inherit'});

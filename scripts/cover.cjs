@@ -20,7 +20,8 @@ const LESSONS={
  '17-nature':w=>w.NATURE_ART.hero(),
  '18-bugs':w=>w.BUGS_ART.hero(),
  '19-ocean':w=>w.OCEAN_ART.hero(),
- '20-sharks':w=>w.SHARKS_ART.hero()
+ '20-sharks':w=>w.SHARKS_ART.hero(),
+ '21-clothes':w=>w.CLOTHES_ART.hero()
 };
 for(const[dir,draw]of Object.entries(LESSONS)){
 const d=path.join(root,'lessons',dir),w={};
