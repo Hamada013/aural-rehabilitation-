@@ -1,0 +1,24 @@
+/* Lesson 13 · فواكه وخضار. Builds on lesson 4's styles (../04-my-house/lesson.css): only this lesson's stations are here. */
+.hero{aspect-ratio:300/250}
+/* tap cards on the stage (all stations) */
+.crop13{display:grid;min-width:0;min-height:0;padding:6px;border:3px solid #dceaf4;border-radius:24px;background:#fff;transition:opacity .3s,transform .15s}.crop13>svg{width:100%;height:100%;min-width:0;min-height:0}.crop13:active{transform:scale(.97)}
+.stage.choose .crop13:not(:disabled){border-color:#8fd0a5}.crop13.is-wrong{animation:shake .4s ease;border-color:var(--bad)}.crop13.picked13{border-color:var(--ok);background:#f0fbf4;box-shadow:0 0 0 4px #c7edd7;animation:hop .45s ease}
+.field13{position:relative;display:grid;grid-template-columns:repeat(3,min(32cqw,48cqh));grid-auto-rows:min(32cqw,48cqh);align-content:center;justify-content:center;gap:10px;width:100cqw;height:100cqh;border-radius:28px;background:linear-gradient(#eaf7ee 55%,#d9c3a0)}
+.field13{grid-template-columns:repeat(3,min(31cqw,46cqh));grid-auto-rows:min(31cqw,46cqh)}
+@container stage (max-aspect-ratio:1/1){.field13{grid-template-columns:repeat(2,min(46cqw,31cqh));grid-auto-rows:min(46cqw,31cqh)}}
+/* station 2 · soup */
+.kitchen13{display:grid;grid-template-rows:minmax(0,1.5fr) minmax(0,1fr);justify-items:center;gap:2cqh;width:100cqw;height:100cqh}
+.pot13{position:relative;height:100%;aspect-ratio:200/130;max-width:100%}.pot13>svg{position:absolute;inset:0;width:100%;height:100%}
+.inside13{position:absolute;left:6%;right:6%;top:2%;height:52%;display:flex;justify-content:center;align-items:center;gap:3%}.inside13>*{width:29%;aspect-ratio:1;flex:none}.inside13 .crop13{padding:3px;border-radius:50%;background:#fff}.drop13{display:grid;animation:drop13 .5s cubic-bezier(.3,1.5,.6,1)}.drop13>svg{width:100%;height:100%}
+.stir13{position:absolute;right:20%;bottom:52%;height:47%;aspect-ratio:1/3;opacity:0;transform-origin:50% 100%;pointer-events:none}.stir13>svg{width:100%;height:100%}.pot13.go .stir13{opacity:1;animation:stir13 .7s ease-in-out 3}.pot13.go .inside13>*{animation:bob13 .5s ease-in-out 4}
+.inside13 .crop13.picked13{transform:translateY(-30%);opacity:.35}
+.board13{display:flex;justify-content:center;align-items:center;gap:10px;width:100%;height:100%;min-height:0;padding:6px;border-radius:24px;background:#e9d3b4}.board13 .crop13{width:min(17.5cqw,36cqh);aspect-ratio:1;flex:none}.board13 .crop13.done{opacity:.25}
+@container stage (max-aspect-ratio:1/1){.kitchen13{grid-template-rows:minmax(0,1fr) auto}.pot13{height:auto;width:100%;align-self:center}.board13{flex-wrap:wrap;height:auto}.board13 .crop13{width:min(29cqw,19cqh)}}
+/* station 3 · shop */
+.shelf13{overflow:hidden;background:linear-gradient(#fff4e0,#f3dfc0)}.shutter13{position:absolute;inset:0;display:grid;place-items:center;background:repeating-linear-gradient(#e5646e 0 12%,#fffdf7 12% 24%);color:#22445a;transform:translateY(-101%);transition:transform .6s ease;pointer-events:none}.shutter13 svg{width:min(30cqw,40cqh);height:min(30cqw,40cqh);padding:16px;border-radius:50%;background:#fff}.shut .shutter13{transform:none;transition:none;pointer-events:auto}.shut .crop13{visibility:hidden}
+.cart13{position:relative;width:min(96cqw,150cqh);aspect-ratio:200/190;max-height:100cqh;max-width:calc(100cqh*200/190)}.cart13>svg{position:absolute;bottom:0;left:0;width:100%;height:auto;aspect-ratio:200/130}.full13{position:absolute;left:27%;top:3%;display:grid;place-items:center;width:46%;aspect-ratio:1;padding:8px;border:3px dashed #a9cfe2;border-radius:28px;background:#fff;z-index:1}.full13.on{border-style:solid;border-color:#8fd0a5;animation:drop13 .5s cubic-bezier(.3,1.5,.6,1)}.full13>svg{width:100%;height:100%;min-width:0;min-height:0}.full13 b{font-size:clamp(2rem,12cqmin,4.5rem);color:#a9cfe2}
+/* station 4 · colouring */
+.paper13{background:#fffdf7;border:3px solid #e9dcc3}.chosen13{border-color:#f6c94c!important;box-shadow:0 0 0 5px #f6c94c66}.painted13{animation:hop .45s ease}
+.choice.k-crayon{padding:10px}.choice.k-pack{padding:4px}
+@keyframes drop13{from{transform:translateY(-60%) scale(.5);opacity:.4}}@keyframes stir13{25%{transform:rotate(16deg)}75%{transform:rotate(-16deg)}}@keyframes bob13{50%{transform:translateY(-8%)}}
+@media (prefers-reduced-motion:reduce){.drop13,.full13.on,.pot13.go .stir13,.pot13.go .inside13>*{animation:none}.shutter13{transition:none}}

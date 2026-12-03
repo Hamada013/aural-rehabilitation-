@@ -1,0 +1,128 @@
+Sounds for lesson 13-fruits · spoken: Syrian (written text in the app: standard Arabic)
+Record each Syrian line as sounds/sy/<number>.m4a (a girl line: <number>f.m4a); the English line goes in sounds/en/<number>.m4a. Missing files use the device voice until you add them.
+Columns: file, spoken line, English, use, written line.
+
+1.m4a	أهلاً! اليوم رح نلعب مع الفواكه والخضرة.	Hello! Today we’ll play with fruit and vegetables.	(Start)	أهلاً! اليوم سنلعب مع الفواكه والخضار.
+2.m4a	اسمع منيح.	Listen carefully.	(Before each station)	اسمع جيداً.
+2f.m4a	اسمعي منيح.		(for a girl)	اسمعي جيداً.
+3.m4a	برافو!	Well done!	(Station done)	رائع!
+4.m4a	اسمع كمان مرة.	Listen again.	(After a wrong choice)	اسمع مرة أخرى.
+4f.m4a	اسمعي كمان مرة.		(for a girl)	اسمعي مرة أخرى.
+5.m4a	خلصنا! شاطر كتير.	All done! Great job.	(Lesson done)	انتهينا! عمل رائع.
+5f.m4a	خلصنا! شاطرة كتير.		(for a girl)	انتهينا! عمل رائع.
+6.m4a	يلا نساعد المزارع بالقطاف.	Let’s help the farmer with the harvest.	(Harvest · intro)	هيا نساعد المزارع في القطاف.
+7.m4a	يلا نطبخ شوربة خضرة.	Let’s cook vegetable soup.	(Soup · intro)	هيا نطبخ حساء الخضار.
+8.m4a	يلا نروح عالسوق.	Let’s go to the market.	(Shopping · intro)	هيا نذهب إلى السوق.
+9.m4a	يلا نلوّن الفواكه.	Let’s colour the fruit.	(Colouring · intro)	هيا نلوّن الفواكه.
+10.m4a	اقطف… التفاحة.	Pick… the apple.	(Harvest · L1)	اقطف… التفاحة.
+10f.m4a	اقطفي… التفاحة.		(for a girl)	اقطفي… التفاحة.
+11.m4a	اقطف… الجزرة.	Pick… the carrot.	(Harvest · L1)	اقطف… الجزرة.
+11f.m4a	اقطفي… الجزرة.		(for a girl)	اقطفي… الجزرة.
+12.m4a	اقطف… العنب.	Pick… the grapes.	(Harvest · L1)	اقطف… العنب.
+12f.m4a	اقطفي… العنب.		(for a girl)	اقطفي… العنب.
+13.m4a	اقطف… الخيارة.	Pick… the cucumber.	(Harvest · L1)	اقطف… الخيارة.
+13f.m4a	اقطفي… الخيارة.		(for a girl)	اقطفي… الخيارة.
+14.m4a	اقطف… الفريزة.	Pick… the strawberry.	(Harvest · L1)	اقطف… الفراولة.
+14f.m4a	اقطفي… الفريزة.		(for a girl)	اقطفي… الفراولة.
+15.m4a	اقطف… البطاطا.	Pick… the potato.	(Harvest · L1)	اقطف… البطاطا.
+15f.m4a	اقطفي… البطاطا.		(for a girl)	اقطفي… البطاطا.
+16.m4a	هي من… الفواكه.	This is one of the… fruits.	(Harvest · L1)	هذه من… الفواكه.
+17.m4a	هي من… الخضرة.	This is one of the… vegetables.	(Harvest · L1)	هذه من… الخضار.
+18.m4a	اقطف التفاحة والدرة.	Pick the apple and the corn.	(Harvest · L2)	اقطف التفاحة والذرة.
+18f.m4a	اقطفي التفاحة والدرة.		(for a girl)	اقطفي التفاحة والذرة.
+19.m4a	اقطف الجزرة والموزة.	Pick the carrot and the banana.	(Harvest · L2)	اقطف الجزرة والموزة.
+19f.m4a	اقطفي الجزرة والموزة.		(for a girl)	اقطفي الجزرة والموزة.
+20.m4a	اقطف البصلة والبازيلا.	Pick the onion and the peas.	(Harvest · L2)	اقطف البصلة والبازلاء.
+20f.m4a	اقطفي البصلة والبازيلا.		(for a girl)	اقطفي البصلة والبازلاء.
+21.m4a	اقطف العنب والنجاصة.	Pick the grapes and the pear.	(Harvest · L2)	اقطف العنب والإجاصة.
+21f.m4a	اقطفي العنب والنجاصة.		(for a girl)	اقطفي العنب والإجاصة.
+22.m4a	اقطف الخيارة والليمونة.	Pick the cucumber and the lemon.	(Harvest · L2)	اقطف الخيارة والليمونة.
+22f.m4a	اقطفي الخيارة والليمونة.		(for a girl)	اقطفي الخيارة والليمونة.
+23.m4a	اقطف البطاطا والبرتقانة.	Pick the potato and the orange.	(Harvest · L2)	اقطف البطاطا والبرتقالة.
+23f.m4a	اقطفي البطاطا والبرتقانة.		(for a girl)	اقطفي البطاطا والبرتقالة.
+24.m4a	اقطف التفاحة والدرة والبطاطا.	Pick the apple, the corn and the potato.	(Harvest · L3)	اقطف التفاحة والذرة والبطاطا.
+24f.m4a	اقطفي التفاحة والدرة والبطاطا.		(for a girl)	اقطفي التفاحة والذرة والبطاطا.
+25.m4a	اقطف الموزة والجزرة والبازيلا.	Pick the banana, the carrot and the peas.	(Harvest · L3)	اقطف الموزة والجزرة والبازلاء.
+25f.m4a	اقطفي الموزة والجزرة والبازيلا.		(for a girl)	اقطفي الموزة والجزرة والبازلاء.
+26.m4a	اقطف الفريزة والنجاصة والبصلة.	Pick the strawberry, the pear and the onion.	(Harvest · L3)	اقطف الفراولة والإجاصة والبصلة.
+26f.m4a	اقطفي الفريزة والنجاصة والبصلة.		(for a girl)	اقطفي الفراولة والإجاصة والبصلة.
+27.m4a	اقطف الخيارة والليمونة والعنب.	Pick the cucumber, the lemon and the grapes.	(Harvest · L3)	اقطف الخيارة والليمونة والعنب.
+27f.m4a	اقطفي الخيارة والليمونة والعنب.		(for a girl)	اقطفي الخيارة والليمونة والعنب.
+28.m4a	اقطف البرتقانة والبطيخة والجزرة.	Pick the orange, the watermelon and the carrot.	(Harvest · L3)	اقطف البرتقالة والبطيخة والجزرة.
+28f.m4a	اقطفي البرتقانة والبطيخة والجزرة.		(for a girl)	اقطفي البرتقالة والبطيخة والجزرة.
+29.m4a	حطّ بالطنجرة… الجزرة.	Put in the pot… the carrot.	(Soup · L1)	ضع في القدر… الجزرة.
+29f.m4a	حطّي بالطنجرة… الجزرة.		(for a girl)	ضعي في القدر… الجزرة.
+30.m4a	حطّ بالطنجرة… البصلة.	Put in the pot… the onion.	(Soup · L1)	ضع في القدر… البصلة.
+30f.m4a	حطّي بالطنجرة… البصلة.		(for a girl)	ضعي في القدر… البصلة.
+31.m4a	حطّ بالطنجرة… البازيلا.	Put in the pot… the peas.	(Soup · L1)	ضع في القدر… البازلاء.
+31f.m4a	حطّي بالطنجرة… البازيلا.		(for a girl)	ضعي في القدر… البازلاء.
+32.m4a	حطّ بالطنجرة… البندورة.	Put in the pot… the tomato.	(Soup · L1)	ضع في القدر… البندورة.
+32f.m4a	حطّي بالطنجرة… البندورة.		(for a girl)	ضعي في القدر… البندورة.
+33.m4a	حطّ بالطنجرة… البطاطا.	Put in the pot… the potato.	(Soup · L1)	ضع في القدر… البطاطا.
+33f.m4a	حطّي بالطنجرة… البطاطا.		(for a girl)	ضعي في القدر… البطاطا.
+34.m4a	حطّ الجزرة جوّا الطنجرة.	Put the carrot in the pot.	(Soup · L2)	أدخِل الجزرة إلى القدر.
+34f.m4a	حطّي الجزرة جوّا الطنجرة.		(for a girl)	أدخلي الجزرة إلى القدر.
+35.m4a	طالع البصلة من الطنجرة.	Take the onion out of the pot.	(Soup · L2)	أخرِج البصلة من القدر.
+35f.m4a	طالعي البصلة من الطنجرة.		(for a girl)	أخرجي البصلة من القدر.
+36.m4a	حطّ البطاطا جوّا الطنجرة.	Put the potato in the pot.	(Soup · L2)	أدخِل البطاطا إلى القدر.
+36f.m4a	حطّي البطاطا جوّا الطنجرة.		(for a girl)	أدخلي البطاطا إلى القدر.
+37.m4a	طالع الجزرة من الطنجرة.	Take the carrot out of the pot.	(Soup · L2)	أخرِج الجزرة من القدر.
+37f.m4a	طالعي الجزرة من الطنجرة.		(for a girl)	أخرجي الجزرة من القدر.
+38.m4a	طالع البازيلا من الطنجرة.	Take the peas out of the pot.	(Soup · L2)	أخرِج البازلاء من القدر.
+38f.m4a	طالعي البازيلا من الطنجرة.		(for a girl)	أخرجي البازلاء من القدر.
+39.m4a	حطّ البندورة جوّا الطنجرة.	Put the tomato in the pot.	(Soup · L2)	أدخِل البندورة إلى القدر.
+39f.m4a	حطّي البندورة جوّا الطنجرة.		(for a girl)	أدخلي البندورة إلى القدر.
+40.m4a	أول شي الجزرة، وبعدين البصلة، وبالآخر البازيلا.	First the carrot, then the onion, and last the peas.	(Soup · L3)	أولاً الجزرة، ثم البصلة، وفي النهاية البازلاء.
+41.m4a	أول شي البندورة، وبعدين البطاطا، وبالآخر الجزرة.	First the tomato, then the potato, and last the carrot.	(Soup · L3)	أولاً البندورة، ثم البطاطا، وفي النهاية الجزرة.
+42.m4a	أول شي البصلة، وبعدين البندورة، وبالآخر البطاطا.	First the onion, then the tomato, and last the potato.	(Soup · L3)	أولاً البصلة، ثم البندورة، وفي النهاية البطاطا.
+43.m4a	أول شي البازيلا، وبعدين الجزرة، وبالآخر البندورة.	First the peas, then the carrot, and last the tomato.	(Soup · L3)	أولاً البازلاء، ثم الجزرة، وفي النهاية البندورة.
+44.m4a	أول شي البطاطا، وبعدين البازيلا، وبالآخر البصلة.	First the potato, then the peas, and last the onion.	(Soup · L3)	أولاً البطاطا، ثم البازلاء، وفي النهاية البصلة.
+45.m4a	منحرّك ومنحرّك، ما أطيب الشوربة!	Stir it, stir it, what a tasty soup!	(Soup · after each (sing it))	نحرّك ونحرّك، ما أطيب الحساء!
+46.m4a	اشتريت عنقود… عنب.	I bought a bunch of… grapes.	(Shopping · L1)	اشتريت عنقود… عنب.
+47.m4a	اشتريت شقفة… بطيخ.	I bought a slice of… watermelon.	(Shopping · L1)	اشتريت شريحة… بطيخ.
+48.m4a	اشتريت عرنوس… درة.	I bought a cob of… corn.	(Shopping · L1)	اشتريت كوز… ذرة.
+49.m4a	اشتريت قرن… بازيلا.	I bought a pod of… peas.	(Shopping · L1)	اشتريت قرن… بازلاء.
+50.m4a	اشتريت راس… بصل.	I bought a whole… onion.	(Shopping · L1)	اشتريت رأس… بصل.
+51.m4a	اشتريت حبّة… جزر.	I bought one… carrot.	(Shopping · L1)	اشتريت حبّة… جزر.
+52.m4a	اشتريت كيس بطاطا.	I bought a bag of potatoes.	(Shopping · L2)	اشتريت كيس بطاطا.
+53.m4a	اشتريت صندوق تفاح.	I bought a box of apples.	(Shopping · L2)	اشتريت صندوق تفاح.
+54.m4a	اشتريت سلّة ليمون.	I bought a basket of lemons.	(Shopping · L2)	اشتريت سلّة ليمون.
+55.m4a	اشتريت كيس برتقان.	I bought a bag of oranges.	(Shopping · L2)	اشتريت كيس برتقال.
+56.m4a	اشتريت صندوق بصل.	I bought a box of onions.	(Shopping · L2)	اشتريت صندوق بصل.
+57.m4a	اشتريت سلّة تفاح.	I bought a basket of apples.	(Shopping · L2)	اشتريت سلّة تفاح.
+58.m4a	رحت عالسوق واشتريت التفاحة والجزرة والعنب.	I went shopping and I bought the apple, the carrot and the grapes.	(Shopping · L3 (the shop opens after the line))	ذهبت إلى السوق واشتريت التفاحة والجزرة والعنب.
+59.m4a	رحت عالسوق واشتريت الدرة والموزة والبصلة.	I went shopping and I bought the corn, the banana and the onion.	(Shopping · L3 (the shop opens after the line))	ذهبت إلى السوق واشتريت الذرة والموزة والبصلة.
+60.m4a	رحت عالسوق واشتريت الخيارة والنجاصة والبطيخة.	I went shopping and I bought the cucumber, the pear and the watermelon.	(Shopping · L3 (the shop opens after the line))	ذهبت إلى السوق واشتريت الخيارة والإجاصة والبطيخة.
+61.m4a	رحت عالسوق واشتريت البازيلا والبرتقانة والفريزة.	I went shopping and I bought the peas, the orange and the strawberry.	(Shopping · L3 (the shop opens after the line))	ذهبت إلى السوق واشتريت البازلاء والبرتقالة والفراولة.
+62.m4a	رحت عالسوق واشتريت البطاطا والليمونة والتفاحة.	I went shopping and I bought the potato, the lemon and the apple.	(Shopping · L3 (the shop opens after the line))	ذهبت إلى السوق واشتريت البطاطا والليمونة والتفاحة.
+63.m4a	عبّينا السلّة!	The basket is full!	(Shopping · after each)	ملأنا السلّة!
+64.m4a	رح نلوّن… التفاحة.	Let’s colour… the apple.	(Colouring · L1)	سنلوّن… التفاحة.
+65.m4a	رح نلوّن… الموزة.	Let’s colour… the banana.	(Colouring · L1)	سنلوّن… الموزة.
+66.m4a	رح نلوّن… البرتقانة.	Let’s colour… the orange.	(Colouring · L1)	سنلوّن… البرتقالة.
+67.m4a	رح نلوّن… العنب.	Let’s colour… the grapes.	(Colouring · L1)	سنلوّن… العنب.
+68.m4a	رح نلوّن… الفريزة.	Let’s colour… the strawberry.	(Colouring · L1)	سنلوّن… الفراولة.
+69.m4a	رح نلوّن… الليمونة.	Let’s colour… the lemon.	(Colouring · L1)	سنلوّن… الليمونة.
+70.m4a	باللون… الأحمر.	Colour it… red.	(Colouring · L1)	باللون… الأحمر.
+71.m4a	باللون… الأصفر.	Colour it… yellow.	(Colouring · L1)	باللون… الأصفر.
+72.m4a	باللون… الأخضر.	Colour it… green.	(Colouring · L1)	باللون… الأخضر.
+73.m4a	باللون… البرتقاني.	Colour it… orange.	(Colouring · L1)	باللون… البرتقالي.
+74.m4a	باللون… البنفسجي.	Colour it… purple.	(Colouring · L1)	باللون… البنفسجي.
+75.m4a	لوّن التفاحة باللون الأخضر.	Colour the apple green.	(Colouring · L2)	لوّن التفاحة باللون الأخضر.
+75f.m4a	لوّني التفاحة باللون الأخضر.		(for a girl)	لوّني التفاحة باللون الأخضر.
+76.m4a	لوّن الموزة باللون البنفسجي.	Colour the banana purple.	(Colouring · L2)	لوّن الموزة باللون البنفسجي.
+76f.m4a	لوّني الموزة باللون البنفسجي.		(for a girl)	لوّني الموزة باللون البنفسجي.
+77.m4a	لوّن العنب باللون الأحمر.	Colour the grapes red.	(Colouring · L2)	لوّن العنب باللون الأحمر.
+77f.m4a	لوّني العنب باللون الأحمر.		(for a girl)	لوّني العنب باللون الأحمر.
+78.m4a	لوّن الفريزة باللون البرتقاني.	Colour the strawberry orange.	(Colouring · L2)	لوّن الفراولة باللون البرتقالي.
+78f.m4a	لوّني الفريزة باللون البرتقاني.		(for a girl)	لوّني الفراولة باللون البرتقالي.
+79.m4a	لوّن الليمونة باللون الأخضر.	Colour the lemon green.	(Colouring · L2)	لوّن الليمونة باللون الأخضر.
+79f.m4a	لوّني الليمونة باللون الأخضر.		(for a girl)	لوّني الليمونة باللون الأخضر.
+80.m4a	لوّن البرتقانة باللون الأصفر.	Colour the orange yellow.	(Colouring · L2)	لوّن البرتقالة باللون الأصفر.
+80f.m4a	لوّني البرتقانة باللون الأصفر.		(for a girl)	لوّني البرتقالة باللون الأصفر.
+81.m4a	بتطلع عناقيد، وهي حبّات صغار، ولونها بنفسجي.	They grow in bunches, they are little balls, and they are purple.	(Colouring · L3)	تنمو في عناقيد، وهي حبّات صغيرة، ولونها بنفسجي.
+82.m4a	طويلة، ومنقشّرها بإيدينا، ولونها أصفر.	It is long, we peel it with our hands, and it is yellow.	(Colouring · L3)	طويلة، ونقشّرها بأيدينا، ولونها أصفر.
+83.m4a	صغيرة، وعليها بزور كتير، ولونها أحمر.	It is small, it has many seeds on it, and it is red.	(Colouring · L3)	صغيرة، وعليها بذور كثيرة، ولونها أحمر.
+84.m4a	طعمتها حامضة، ومنعصرها عالسلطة، ولونها أصفر.	It tastes sour, we squeeze it on salad, and it is yellow.	(Colouring · L3)	طعمها حامض، ونعصرها على السلطة، ولونها أصفر.
+85.m4a	مدوّرة، وبتطلع عالشجرة، ولونها أحمر.	It is round, it grows on a tree, and it is red.	(Colouring · L3)	مدوّرة، وتنمو على الشجرة، ولونها أحمر.
+86.m4a	شو لونها؟	What colour is it?	(Colouring · L3)	ما لونها؟
+87.m4a	ما أحلى الألوان!	What lovely colours!	(Colouring · the end)	ما أجمل الألوان!

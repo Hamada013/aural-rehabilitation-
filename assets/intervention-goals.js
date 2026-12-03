@@ -21,7 +21,7 @@
     };
     // Ready plans; the plan also fills itself with the level the child is playing (assets/store.js, syncPlan).
     const pick = (ids, level) => GOALS.filter(g => ids.includes(g.id)).flatMap(g => g.short.filter(s => s.level === level).map(s => s.id));
-    const FIRST = ['b-routines', 'b-mess', 'b-move'], NEXT = ['my-house', 'my-kitchen', 'transport', 'buses', 'animals', 'pets', 'body', 'faces', 'food'];
+    const FIRST = ['b-routines', 'b-mess', 'b-move'], NEXT = ['my-house', 'my-kitchen', 'transport', 'buses', 'animals', 'pets', 'body', 'faces', 'food', 'fruits'];
     const PLANS = [
         { id: 'start', title: 'بداية', text: 'أصوات اللعب: الدروس ١–٣، المستوى الأول', goals: pick(FIRST, 1) },
         { id: 'middle', title: 'متوسط', text: 'معلومة واحدة: الدروس من ٤، المستوى الأول', goals: pick(NEXT, 1) },
