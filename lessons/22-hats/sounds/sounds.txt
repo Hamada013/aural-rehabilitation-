@@ -1,0 +1,85 @@
+Sounds for lesson 22-hats · spoken: Syrian (written text in the app: standard Arabic)
+Record each Syrian line as sounds/sy/<number>.m4a (a girl line: <number>f.m4a); the English line goes in sounds/en/<number>.m4a. Missing files use the device voice until you add them.
+Columns: file, spoken line, English, use, written line.
+
+1.m4a	أهلاً! اليوم رح نلعب بالبرانيط والصبابيط.	Hello! Today we’ll play with hats and shoes.	(Start)	أهلاً! اليوم سنلعب بالقبّعات والأحذية.
+2.m4a	اسمع منيح.	Listen carefully.	(Before each station)	اسمع جيداً.
+2f.m4a	اسمعي منيح.		(for a girl)	اسمعي جيداً.
+3.m4a	برافو!	Well done!	(Station done)	رائع!
+4.m4a	اسمع كمان مرة.	Listen again.	(After a wrong choice)	اسمع مرة أخرى.
+4f.m4a	اسمعي كمان مرة.		(for a girl)	اسمعي مرة أخرى.
+5.m4a	خلصنا! شاطر كتير.	All done! Great job.	(Lesson done)	انتهينا! عمل رائع.
+5f.m4a	خلصنا! شاطرة كتير.		(for a girl)	انتهينا! عمل رائع.
+6.m4a	وين البرانيط؟ يلا ندوّر عليهن.	Where are the hats? Let’s look for them.	(Find the hat · intro)	أين القبّعات؟ هيا نبحث عنها.
+7.m4a	أنا بعرف كلمات بتشبه بعضها.	I know words that sound alike.	(I know a word · intro)	أنا أعرف كلمات متشابهة.
+8.m4a	كل صباط إلو أخ. يلا نلاقيه.	Every shoe has a partner. Let’s find it.	(Pairs of shoes · intro)	كل حذاء له أخ. هيا نجده.
+9.m4a	خبّينا الصباط. وينو؟	We hid the shoe. Where is it?	(The hidden shoe · intro)	خبّأنا الحذاء. أين هو؟
+10.m4a	هي برنيطة… الطبّاخ.	This hat is for… the cook.	(Find the hat · L1)	هذه قبّعة… الطبّاخ.
+11.m4a	هي برنيطة… الإطفائي.	This hat is for… the firefighter.	(Find the hat · L1)	هذه قبّعة… الإطفائي.
+12.m4a	هي برنيطة… القرصان.	This hat is for… the pirate.	(Find the hat · L1)	هذه قبّعة… القرصان.
+13.m4a	هي برنيطة… راكب البسكليت.	This hat is for… the cyclist.	(Find the hat · L1)	هذه قبّعة… راكب الدرّاجة.
+14.m4a	هي برنيطة… الساحر.	This hat is for… the magician.	(Find the hat · L1)	هذه قبّعة… الساحر.
+15.m4a	هي برنيطة… المزارع.	This hat is for… the farmer.	(Find the hat · L1)	هذه قبّعة… المزارع.
+16.m4a	برنيطة الطبّاخ فوق الشجرة.	The hat of the cook is on the tree.	(Find the hat · L2 (whose + where))	قبّعة الطبّاخ فوق الشجرة.
+17.m4a	برنيطة القرصان بالصندوق.	The hat of the pirate is in the box.	(Find the hat · L2 (whose + where))	قبّعة القرصان في الصندوق.
+18.m4a	برنيطة الإطفائي تحت المقعد.	The hat of the firefighter is under the bench.	(Find the hat · L2 (whose + where))	قبّعة الإطفائي تحت المقعد.
+19.m4a	برنيطة الساحر ورا الصخرة.	The hat of the magician is behind the rock.	(Find the hat · L2 (whose + where))	قبّعة الساحر خلف الصخرة.
+20.m4a	برنيطة المزارع بالصندوق.	The hat of the farmer is in the box.	(Find the hat · L2 (whose + where))	قبّعة المزارع في الصندوق.
+21.m4a	برنيطة راكب البسكليت فوق الشجرة.	The hat of the cyclist is on the tree.	(Find the hat · L2 (whose + where))	قبّعة راكب الدرّاجة فوق الشجرة.
+22.m4a	برنيطة الشخص اللي بيطفّي النار، فوق الشجرة.	The hat of the person who puts out fires is on the tree.	(Find the hat · L3 (who does what + where))	قبّعة الشخص الذي يطفئ النار، فوق الشجرة.
+23.m4a	برنيطة الشخص اللي بيطبخ الأكل، بالصندوق.	The hat of the person who cooks food is in the box.	(Find the hat · L3 (who does what + where))	قبّعة الشخص الذي يطبخ الطعام، في الصندوق.
+24.m4a	برنيطة الشخص اللي بيدوّر عالكنز، تحت المقعد.	The hat of the person who looks for treasure is under the bench.	(Find the hat · L3 (who does what + where))	قبّعة الشخص الذي يبحث عن الكنز، تحت المقعد.
+25.m4a	برنيطة الشخص اللي بيعمل سحر، فوق الشجرة.	The hat of the person who does magic is on the tree.	(Find the hat · L3 (who does what + where))	قبّعة الشخص الذي يعمل السحر، فوق الشجرة.
+26.m4a	برنيطة الشخص اللي بيزرع الأرض، ورا الصخرة.	The hat of the person who grows plants is behind the rock.	(Find the hat · L3 (who does what + where))	قبّعة الشخص الذي يزرع الأرض، خلف الصخرة.
+27.m4a	لقينا البرنيطة!	We found the hat!	(Find the hat · after each)	وجدنا القبّعة!
+28.m4a	باب، كتاب… غراب!	Snow, go… crow!	(I know a word · L1 (the last word))	باب، كتاب… غراب!
+29.m4a	نار، حمار… قطار!	Rain, cane… train!	(I know a word · L1 (the last word))	نار، حمار… قطار!
+30.m4a	ليمون، زيتون… صابون!	Rope, hope… soap!	(I know a word · L1 (the last word))	ليمون، زيتون… صابون!
+31.m4a	شجرة… بقرة!	Now, how… cow!	(I know a word · L1 (the last word))	شجرة… بقرة!
+32.m4a	قلم… علم!	Bag, tag… flag!	(I know a word · L1 (the last word))	قلم… علم!
+33.m4a	بدّي كلمة بتشبه «باب».	I want a word that rhymes with “cook”.	(I know a word · L2 (a word with the same ending))	أريد كلمة تشبه «باب».
+34.m4a	بدّي كلمة بتشبه «نار».	I want a word that rhymes with “monkey”.	(I know a word · L2 (a word with the same ending))	أريد كلمة تشبه «نار».
+35.m4a	بدّي كلمة بتشبه «شجرة».	I want a word that rhymes with “now”.	(I know a word · L2 (a word with the same ending))	أريد كلمة تشبه «شجرة».
+36.m4a	بدّي كلمة بتشبه «ليمون».	I want a word that rhymes with “rope”.	(I know a word · L2 (a word with the same ending))	أريد كلمة تشبه «ليمون».
+37.m4a	بدّي كلمة بتشبه «قلم».	I want a word that rhymes with “bag”.	(I know a word · L2 (a word with the same ending))	أريد كلمة تشبه «قلم».
+38.m4a	بدّي كلمة بتشبه «كتاب».	I want a word that rhymes with “snow”.	(I know a word · L2 (a word with the same ending))	أريد كلمة تشبه «كتاب».
+39.m4a	كلمة بتشبه «باب»، وأولها صوت «كـ».	A word that rhymes with “cook” and starts like “ball”.	(I know a word · L3 (same ending + first sound))	كلمة تشبه «باب»، وأوّلها صوت «كـ».
+40.m4a	كلمة بتشبه «باب»، وأولها صوت «غـ».	A word that rhymes with “snow” and starts like “cat”.	(I know a word · L3 (same ending + first sound))	كلمة تشبه «باب»، وأوّلها صوت «غـ».
+41.m4a	كلمة بتشبه «نار»، وأولها صوت «حـ».	A word that rhymes with “monkey” and starts like “door”.	(I know a word · L3 (same ending + first sound))	كلمة تشبه «نار»، وأوّلها صوت «حـ».
+42.m4a	كلمة بتشبه «ليمون»، وأولها صوت «صـ».	A word that rhymes with “rope” and starts like “sun”.	(I know a word · L3 (same ending + first sound))	كلمة تشبه «ليمون»، وأوّلها صوت «صـ».
+43.m4a	كلمة بتشبه «شجرة»، وأولها صوت «بـ».	A word that rhymes with “now” and starts like “cap”.	(I know a word · L3 (same ending + first sound))	كلمة تشبه «شجرة»، وأوّلها صوت «بـ».
+44.m4a	إي! الكلمتين بيشبهو بعض.	Yes! The words sound alike.	(I know a word · after each)	نعم! الكلمتان متشابهتان.
+45.m4a	هالصباط لـ… المطر.	This shoe is for… the rain.	(Pairs of shoes · L1)	هذا الحذاء لـ… المطر.
+46.m4a	هالصباط لـ… البيت.	This shoe is for… the house.	(Pairs of shoes · L1)	هذا الحذاء لـ… البيت.
+47.m4a	هالصباط لـ… البحر.	This shoe is for… the sea.	(Pairs of shoes · L1)	هذا الحذاء لـ… البحر.
+48.m4a	هالصباط لـ… التلج.	This shoe is for… the snow.	(Pairs of shoes · L1)	هذا الحذاء لـ… الثلج.
+49.m4a	هالصباط لـ… الحفلة.	This shoe is for… the party.	(Pairs of shoes · L1)	هذا الحذاء لـ… الحفلة.
+50.m4a	هالصباط لـ… الحديقة.	This shoe is for… the park.	(Pairs of shoes · L1)	هذا الحذاء لـ… الحديقة.
+51.m4a	منلبس هالصباط لحتى ننطّ بالمطر.	We wear this shoe to jump in the rain.	(Pairs of shoes · L2 (what we do + where))	نلبس هذا الحذاء لكي نقفز في المطر.
+52.m4a	منلبس هالصباط لحتى نمشي بالبيت.	We wear this shoe to walk in the house.	(Pairs of shoes · L2 (what we do + where))	نلبس هذا الحذاء لكي نمشي في البيت.
+53.m4a	منلبس هالصباط لحتى نسبح بالبحر.	We wear this shoe to swim in the sea.	(Pairs of shoes · L2 (what we do + where))	نلبس هذا الحذاء لكي نسبح في البحر.
+54.m4a	منلبس هالصباط لحتى نلعب بالتلج.	We wear this shoe to play in the snow.	(Pairs of shoes · L2 (what we do + where))	نلبس هذا الحذاء لكي نلعب في الثلج.
+55.m4a	منلبس هالصباط لحتى نرقص بالحفلة.	We wear this shoe to dance at the party.	(Pairs of shoes · L2 (what we do + where))	نلبس هذا الحذاء لكي نرقص في الحفلة.
+56.m4a	منلبس هالصباط لحتى نركض بالحديقة.	We wear this shoe to run in the park.	(Pairs of shoes · L2 (what we do + where))	نلبس هذا الحذاء لكي نركض في الحديقة.
+57.m4a	هالصباط لونه أحمر، ومنلبسه لحتى نركض بالحديقة.	This shoe is red, and we wear it to run in the park.	(Pairs of shoes · L3 (colour + what we do + where))	هذا الحذاء لونه أحمر، ونلبسه لكي نركض في الحديقة.
+58.m4a	هالصباط لونه أزرق، ومنلبسه لحتى ننطّ بالمطر.	This shoe is blue, and we wear it to jump in the rain.	(Pairs of shoes · L3 (colour + what we do + where))	هذا الحذاء لونه أزرق، ونلبسه لكي نقفز في المطر.
+59.m4a	هالصباط لونه أصفر، ومنلبسه لحتى نمشي بالبيت.	This shoe is yellow, and we wear it to walk in the house.	(Pairs of shoes · L3 (colour + what we do + where))	هذا الحذاء لونه أصفر، ونلبسه لكي نمشي في البيت.
+60.m4a	هالصباط لونه أخضر، ومنلبسه لحتى نسبح بالبحر.	This shoe is green, and we wear it to swim in the sea.	(Pairs of shoes · L3 (colour + what we do + where))	هذا الحذاء لونه أخضر، ونلبسه لكي نسبح في البحر.
+61.m4a	هالصباط لونه أحمر، ومنلبسه لحتى نلعب بالتلج.	This shoe is red, and we wear it to play in the snow.	(Pairs of shoes · L3 (colour + what we do + where))	هذا الحذاء لونه أحمر، ونلبسه لكي نلعب في الثلج.
+62.m4a	هاد جوز! الصباطين متل بعض.	It’s a pair! The shoes match.	(Pairs of shoes · after each)	هذا زوج! الحذاءان متشابهان.
+63.m4a	الصباط تحت… الدائرة.	The shoe is under… the circle.	(The hidden shoe · L1)	الحذاء تحت… الدائرة.
+64.m4a	الصباط تحت… النجمة.	The shoe is under… the star.	(The hidden shoe · L1)	الحذاء تحت… النجمة.
+65.m4a	الصباط تحت… المربّع.	The shoe is under… the square.	(The hidden shoe · L1)	الحذاء تحت… المربّع.
+66.m4a	الصباط تحت… المتلّت.	The shoe is under… the triangle.	(The hidden shoe · L1)	الحذاء تحت… المثلّث.
+67.m4a	الصباط تحت الدائرة رقم تنين.	The shoe is under circle number two.	(The hidden shoe · L2 (shape + number))	الحذاء تحت الدائرة رقم اثنين.
+68.m4a	الصباط تحت النجمة رقم واحد.	The shoe is under star number one.	(The hidden shoe · L2 (shape + number))	الحذاء تحت النجمة رقم واحد.
+69.m4a	الصباط تحت المربّع رقم تلاتة.	The shoe is under square number three.	(The hidden shoe · L2 (shape + number))	الحذاء تحت المربّع رقم ثلاثة.
+70.m4a	الصباط تحت المتلّت رقم تنين.	The shoe is under triangle number two.	(The hidden shoe · L2 (shape + number))	الحذاء تحت المثلّث رقم اثنين.
+71.m4a	الصباط تحت النجمة رقم تلاتة.	The shoe is under star number three.	(The hidden shoe · L2 (shape + number))	الحذاء تحت النجمة رقم ثلاثة.
+72.m4a	الصباط تحت الدائرة رقم واحد.	The shoe is under circle number one.	(The hidden shoe · L2 (shape + number))	الحذاء تحت الدائرة رقم واحد.
+73.m4a	الصباط تحت النجمة الحمرا رقم تلاتة.	The shoe is under the red star number three.	(The hidden shoe · L3 (shape + colour + number))	الحذاء تحت النجمة الحمراء رقم ثلاثة.
+74.m4a	الصباط تحت الدائرة الزرقا رقم واحد.	The shoe is under the blue circle number one.	(The hidden shoe · L3 (shape + colour + number))	الحذاء تحت الدائرة الزرقاء رقم واحد.
+75.m4a	الصباط تحت المربّع الأخضر رقم تنين.	The shoe is under the green square number two.	(The hidden shoe · L3 (shape + colour + number))	الحذاء تحت المربّع الأخضر رقم اثنين.
+76.m4a	الصباط تحت المتلّت الأصفر رقم تلاتة.	The shoe is under the yellow triangle number three.	(The hidden shoe · L3 (shape + colour + number))	الحذاء تحت المثلّث الأصفر رقم ثلاثة.
+77.m4a	الصباط تحت النجمة الزرقا رقم تنين.	The shoe is under the blue star number two.	(The hidden shoe · L3 (shape + colour + number))	الحذاء تحت النجمة الزرقاء رقم اثنين.
+78.m4a	هاي هو الصباط!	Here is the shoe!	(The hidden shoe · after each)	ها هو الحذاء!

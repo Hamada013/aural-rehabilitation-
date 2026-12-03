@@ -1,0 +1,21 @@
+/* Lesson 22 · القبّعات والأحذية. Builds on lesson 4's styles (../04-my-house/lesson.css): only this lesson's stations are here. */
+.hero{aspect-ratio:300/250}
+.choice.k-hat,.choice.k-word,.choice.k-shoe{padding:5px}
+/* station 1 · hats */
+.owner22,.pair22{display:grid;place-items:center;width:100cqw;height:100cqh}.owner22>svg{height:min(98cqh,130cqw);width:auto;aspect-ratio:100/138}.on22>svg{animation:hop .5s ease}
+.parks22{display:grid;grid-template-columns:repeat(2,min(49cqw,62cqh));align-content:center;justify-content:center;gap:10px;width:100cqw;height:100cqh}
+.park22{display:block;min-width:0;padding:5px;border:4px solid #dceaf4;border-radius:22px;background:#fff;align-self:start}.park22>svg{display:block;width:100%;height:auto;aspect-ratio:120/90}.stage.choose .park22{border-color:#b9dcc6}.park22.is-wrong{animation:shake .4s ease;border-color:var(--bad)}.park22.got22{border-color:var(--ok);box-shadow:0 0 0 4px #c7edd7;animation:hop .45s ease}
+/* station 2 · book of words */
+.page-pic.pic22{display:grid;place-items:center;min-width:0}.pic22>svg{width:100%;height:100%;min-width:0;min-height:0;border-radius:12px;background:#f4f8fc}
+.note22{display:grid;place-items:center;width:100%;height:100%;min-height:120px;border-radius:12px;background:#e9f1fb;color:#4f74a8}.note22 svg{width:44%;height:44%}
+.two22{display:grid;grid-template-columns:minmax(0,1fr);gap:6px;align-content:center;justify-items:center;width:100%;height:100%;min-height:0}.page-pic .two22>svg{width:100%;height:auto;aspect-ratio:1;max-height:40cqh;min-width:0}.two22>svg:last-child{animation:hop .5s ease}
+@container stage (max-aspect-ratio:1/1){.two22{grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* station 3 · pairs */
+.pair22>svg{width:min(98cqw,178cqh);height:auto;aspect-ratio:170/90}
+/* station 4 · lids */
+.lids22{display:grid;grid-template-columns:repeat(2,min(46cqw,48cqh));grid-auto-rows:min(46cqw,48cqh);align-content:center;justify-content:center;gap:2cqh 2cqw;width:100cqw;height:100cqh}
+@container stage (min-aspect-ratio:2/1){.lids22{grid-template-columns:repeat(4,min(22cqw,80cqh));grid-auto-rows:min(22cqw,80cqh)}}
+.lid22{position:relative;display:grid;min-width:0;min-height:0;padding:6px;border:4px solid #dceaf4;border-radius:26px;background:#fffdf7;box-shadow:0 6px 14px #22445a1a}.stage.choose .lid22{border-color:#b9dcc6}.lid22 svg{width:100%;height:100%;min-width:0;min-height:0}
+.top22{position:relative;display:grid;min-width:0;min-height:0;transition:transform .45s ease}.top22 b{position:absolute;inset:0;display:grid;place-items:center;color:#22445a;font-size:clamp(26px,13cqmin,74px);line-height:1}.top22 b.low22{padding-top:22%}
+.lid22.is-wrong{animation:shake .4s ease;border-color:var(--bad)}.lid22.open22{border-color:var(--ok);box-shadow:0 0 0 4px #c7edd7}.lid22.open22 .top22{transform:translate(26%,-26%) scale(.5) rotate(12deg)}.in22{position:absolute;inset:26% 18% 4% 8%;display:grid;min-width:0;min-height:0;animation:hop .5s ease}
+@media (prefers-reduced-motion:reduce){.on22>svg,.two22>svg:last-child,.in22,.park22.got22{animation:none}.top22{transition:none}}
