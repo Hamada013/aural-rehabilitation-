@@ -1,0 +1,118 @@
+Sounds for lesson 14-zoo · spoken: Syrian (written text in the app: standard Arabic)
+Record each Syrian line as sounds/sy/<number>.m4a (a girl line: <number>f.m4a); the English line goes in sounds/en/<number>.m4a. Missing files use the device voice until you add them.
+Columns: file, spoken line, English, use, written line.
+
+1.m4a	أهلاً! اليوم رح نروح عحديقة الحيوانات.	Hello! Today we’re going to the zoo.	(Start)	أهلاً! اليوم سنذهب إلى حديقة الحيوان.
+2.m4a	اسمع منيح.	Listen carefully.	(Before each station)	اسمع جيداً.
+2f.m4a	اسمعي منيح.		(for a girl)	اسمعي جيداً.
+3.m4a	برافو!	Well done!	(Station done)	رائع!
+4.m4a	اسمع كمان مرة.	Listen again.	(After a wrong choice)	اسمع مرة أخرى.
+4f.m4a	اسمعي كمان مرة.		(for a girl)	اسمعي مرة أخرى.
+5.m4a	خلصنا! شاطر كتير.	All done! Great job.	(Lesson done)	انتهينا! عمل رائع.
+5f.m4a	خلصنا! شاطرة كتير.		(for a girl)	انتهينا! عمل رائع.
+6.m4a	يلا نعمل خريطة الحديقة.	Let’s make the zoo map.	(Zoo map · intro)	هيا نصنع خريطة الحديقة.
+7.m4a	يلا نغنّي غنية الحديقة.	Let’s sing the zoo song.	(Zoo song · intro)	هيا نغنّي أغنية الحديقة.
+8.m4a	يلا ندوّر عالحيوانات.	Let’s look for the animals.	(Find it · intro)	هيا نبحث عن الحيوانات.
+9.m4a	يلا نلعب بالكروت.	Let’s play with the cards.	(Cards · intro)	هيا نلعب بالبطاقات.
+10.m4a	معي… الدبّ.	I have… the bear.	(Zoo map · L1)	عندي… الدبّ.
+11.m4a	معي… الجمل.	I have… the camel.	(Zoo map · L1)	عندي… الجمل.
+12.m4a	معي… الأسد.	I have… the lion.	(Zoo map · L1)	عندي… الأسد.
+13.m4a	معي… الفقمة.	I have… the seal.	(Zoo map · L1)	عندي… الفقمة.
+14.m4a	معي… القرد.	I have… the monkey.	(Zoo map · L1)	عندي… القرد.
+15.m4a	معي… الباندا.	I have… the panda.	(Zoo map · L1)	عندي… الباندا.
+16.m4a	البيت ب… الدايرة.	The home is… the circle.	(Zoo map · L1)	البيت في… الدائرة.
+17.m4a	البيت ب… المربّع.	The home is… the square.	(Zoo map · L1)	البيت في… المربّع.
+18.m4a	البيت ب… المتلّت.	The home is… the triangle.	(Zoo map · L1)	البيت في… المثلّث.
+19.m4a	البيت ب… النجمة.	The home is… the star.	(Zoo map · L1)	البيت في… النجمة.
+20.m4a	حطّ النمر بالدايرة.	Put the tiger in the circle.	(Zoo map · L2)	ضع النمر في الدائرة.
+20f.m4a	حطّي النمر بالدايرة.		(for a girl)	ضعي النمر في الدائرة.
+21.m4a	حطّ الفيل بالمربّع.	Put the elephant in the square.	(Zoo map · L2)	ضع الفيل في المربّع.
+21f.m4a	حطّي الفيل بالمربّع.		(for a girl)	ضعي الفيل في المربّع.
+22.m4a	حطّ حمار الوحش بالنجمة.	Put the zebra in the star.	(Zoo map · L2)	ضع الحمار الوحشي في النجمة.
+22f.m4a	حطّي حمار الوحش بالنجمة.		(for a girl)	ضعي الحمار الوحشي في النجمة.
+23.m4a	حطّ الزرافة بالمتلّت.	Put the giraffe in the triangle.	(Zoo map · L2)	ضع الزرافة في المثلّث.
+23f.m4a	حطّي الزرافة بالمتلّت.		(for a girl)	ضعي الزرافة في المثلّث.
+24.m4a	حطّ التمساح بالدايرة.	Put the crocodile in the circle.	(Zoo map · L2)	ضع التمساح في الدائرة.
+24f.m4a	حطّي التمساح بالدايرة.		(for a girl)	ضعي التمساح في الدائرة.
+25.m4a	حطّ الكنغر بالنجمة.	Put the kangaroo in the star.	(Zoo map · L2)	ضع الكنغر في النجمة.
+25f.m4a	حطّي الكنغر بالنجمة.		(for a girl)	ضعي الكنغر في النجمة.
+26.m4a	حطّ الأسد بالدايرة الحمرا.	Put the lion in the red circle.	(Zoo map · L3)	ضع الأسد في الدائرة الحمراء.
+26f.m4a	حطّي الأسد بالدايرة الحمرا.		(for a girl)	ضعي الأسد في الدائرة الحمراء.
+27.m4a	حطّ الدبّ بالمربّع الأزرق.	Put the bear in the blue square.	(Zoo map · L3)	ضع الدبّ في المربّع الأزرق.
+27f.m4a	حطّي الدبّ بالمربّع الأزرق.		(for a girl)	ضعي الدبّ في المربّع الأزرق.
+28.m4a	حطّ وحيد القرن بالنجمة الصفرا.	Put the rhino in the yellow star.	(Zoo map · L3)	ضع وحيد القرن في النجمة الصفراء.
+28f.m4a	حطّي وحيد القرن بالنجمة الصفرا.		(for a girl)	ضعي وحيد القرن في النجمة الصفراء.
+29.m4a	حطّ الفلامنغو بالمتلّت الأخضر.	Put the flamingo in the green triangle.	(Zoo map · L3)	ضع الفلامنغو في المثلّث الأخضر.
+29f.m4a	حطّي الفلامنغو بالمتلّت الأخضر.		(for a girl)	ضعي الفلامنغو في المثلّث الأخضر.
+30.m4a	حطّ الجمل بالدايرة الزرقا.	Put the camel in the blue circle.	(Zoo map · L3)	ضع الجمل في الدائرة الزرقاء.
+30f.m4a	حطّي الجمل بالدايرة الزرقا.		(for a girl)	ضعي الجمل في الدائرة الزرقاء.
+31.m4a	حطّ القرد بالمربّع الأحمر.	Put the monkey in the red square.	(Zoo map · L3)	ضع القرد في المربّع الأحمر.
+31f.m4a	حطّي القرد بالمربّع الأحمر.		(for a girl)	ضعي القرد في المربّع الأحمر.
+32.m4a	القرد عم يتعلّق بالغصن ويضحك!	The monkey hangs from the branch and laughs!	(Zoo song · verse (sing it))	القرد يتدلّى من الغصن ويضحك!
+33.m4a	الفيل عم يرشّ المي بخرطومه!	The elephant sprays water with its trunk!	(Zoo song · verse (sing it))	الفيل يرشّ الماء بخرطومه!
+34.m4a	الزرافة عم تمدّ رقبتها وتاكل الورق!	The giraffe stretches its neck and eats leaves!	(Zoo song · verse (sing it))	الزرافة تمدّ رقبتها وتأكل الورق!
+35.m4a	الفقمة عم تلعب بالطابة بالمي!	The seal plays ball in the water!	(Zoo song · verse (sing it))	الفقمة تلعب بالكرة في الماء!
+36.m4a	وحيد القرن معصّب وعم ينفخ!	The rhino is angry and huffs!	(Zoo song · verse (sing it))	وحيد القرن غاضب وينفخ!
+37.m4a	الكنغر عم ينطّ وحامل صغيره!	The kangaroo jumps and carries its baby!	(Zoo song · verse (sing it))	الكنغر يقفز ويحمل صغيره!
+38.m4a	يلا يلا عالحديقة، نشوف الحيوانات يا رفقاتي!	Off we go to the zoo, friends, to see the animals!	(Zoo song · refrain (sing it))	هيا هيا إلى الحديقة، نرى الحيوانات يا رفاق!
+39.m4a	مين شفنا؟	Who did we see?	(Zoo song · L1)	من رأينا؟
+40.m4a	مين عم يتعلّق بالغصن؟	Who hangs from the branch?	(Zoo song · L2)	من يتدلّى من الغصن؟
+41.m4a	مين عم يرشّ المي بخرطومه؟	Who sprays water with its trunk?	(Zoo song · L2)	من يرشّ الماء بخرطومه؟
+42.m4a	مين رقبته طويلة وعم ياكل ورق الشجر؟	Who has a long neck and eats leaves?	(Zoo song · L2)	من رقبته طويلة ويأكل ورق الشجر؟
+43.m4a	مين عم يلعب بالطابة بالمي؟	Who plays ball in the water?	(Zoo song · L2)	من يلعب بالكرة في الماء؟
+44.m4a	مين المعصّب اللي عم ينفخ؟	Who is angry and huffing?	(Zoo song · L2)	من هو الغاضب الذي ينفخ؟
+45.m4a	مين عم ينطّ وحامل صغيره؟	Who jumps and carries its baby?	(Zoo song · L2)	من يقفز ويحمل صغيره؟
+46.m4a	مين كان عم يتعلّق؟	Who was hanging?	(Zoo song · L3)	من كان يتدلّى؟
+47.m4a	مين كان عم يرشّ المي؟	Who was spraying water?	(Zoo song · L3)	من كان يرشّ الماء؟
+48.m4a	مين كان عم ياكل الورق؟	Who was eating leaves?	(Zoo song · L3)	من كان يأكل الورق؟
+49.m4a	مين كان عم يلعب بالطابة؟	Who was playing ball?	(Zoo song · L3)	من كان يلعب بالكرة؟
+50.m4a	مين كان معصّب؟	Who was angry?	(Zoo song · L3)	من كان غاضباً؟
+51.m4a	مين كان عم ينطّ؟	Who was jumping?	(Zoo song · L3)	من كان يقفز؟
+52.m4a	دوّر على… النمر.	Find… the tiger.	(Find it · L1)	ابحث عن… النمر.
+52f.m4a	دوّري على… النمر.		(for a girl)	ابحثي عن… النمر.
+53.m4a	دوّر على… الفيل.	Find… the elephant.	(Find it · L1)	ابحث عن… الفيل.
+53f.m4a	دوّري على… الفيل.		(for a girl)	ابحثي عن… الفيل.
+54.m4a	دوّر على… الجمل.	Find… the camel.	(Find it · L1)	ابحث عن… الجمل.
+54f.m4a	دوّري على… الجمل.		(for a girl)	ابحثي عن… الجمل.
+55.m4a	دوّر على… الفقمة.	Find… the seal.	(Find it · L1)	ابحث عن… الفقمة.
+55f.m4a	دوّري على… الفقمة.		(for a girl)	ابحثي عن… الفقمة.
+56.m4a	دوّر على… الكنغر.	Find… the kangaroo.	(Find it · L1)	ابحث عن… الكنغر.
+56f.m4a	دوّري على… الكنغر.		(for a girl)	ابحثي عن… الكنغر.
+57.m4a	دوّر على… الأسد.	Find… the lion.	(Find it · L1)	ابحث عن… الأسد.
+57f.m4a	دوّري على… الأسد.		(for a girl)	ابحثي عن… الأسد.
+58.m4a	وين الدبّ اللي فوق؟	Where is the bear at the top?	(Find it · L2)	أين الدبّ الذي في الأعلى؟
+59.m4a	وين حمار الوحش اللي تحت؟	Where is the zebra at the bottom?	(Find it · L2)	أين الحمار الوحشي الذي في الأسفل؟
+60.m4a	وين التمساح اللي فوق؟	Where is the crocodile at the top?	(Find it · L2)	أين التمساح الذي في الأعلى؟
+61.m4a	وين الباندا اللي تحت؟	Where is the panda at the bottom?	(Find it · L2)	أين الباندا الذي في الأسفل؟
+62.m4a	وين الفلامنغو اللي فوق؟	Where is the flamingo at the top?	(Find it · L2)	أين الفلامنغو الذي في الأعلى؟
+63.m4a	وين الزرافة اللي تحت؟	Where is the giraffe at the bottom?	(Find it · L2)	أين الزرافة التي في الأسفل؟
+64.m4a	زور الأسد، وبعدين الفيل، وبعدين وقّف عند الزرافة.	Visit the lion, then the elephant, then stop at the giraffe.	(Find it · L3)	زُر الأسد، ثم الفيل، ثم قِف عند الزرافة.
+64f.m4a	زوري الأسد، وبعدين الفيل، وبعدين وقفي عند الزرافة.		(for a girl)	زوري الأسد، ثم الفيل، ثم قفي عند الزرافة.
+65.m4a	زور القرد، وبعدين الدبّ، وبعدين وقّف عند الفقمة.	Visit the monkey, then the bear, then stop at the seal.	(Find it · L3)	زُر القرد، ثم الدبّ، ثم قِف عند الفقمة.
+65f.m4a	زوري القرد، وبعدين الدبّ، وبعدين وقفي عند الفقمة.		(for a girl)	زوري القرد، ثم الدبّ، ثم قفي عند الفقمة.
+66.m4a	زور الجمل، وبعدين النمر، وبعدين وقّف عند الباندا.	Visit the camel, then the tiger, then stop at the panda.	(Find it · L3)	زُر الجمل، ثم النمر، ثم قِف عند الباندا.
+66f.m4a	زوري الجمل، وبعدين النمر، وبعدين وقفي عند الباندا.		(for a girl)	زوري الجمل، ثم النمر، ثم قفي عند الباندا.
+67.m4a	زور حمار الوحش، وبعدين التمساح، وبعدين وقّف عند القرد.	Visit the zebra, then the crocodile, then stop at the monkey.	(Find it · L3)	زُر الحمار الوحشي، ثم التمساح، ثم قِف عند القرد.
+67f.m4a	زوري حمار الوحش، وبعدين التمساح، وبعدين وقفي عند القرد.		(for a girl)	زوري الحمار الوحشي، ثم التمساح، ثم قفي عند القرد.
+68.m4a	زور وحيد القرن، وبعدين الفلامنغو، وبعدين وقّف عند الأسد.	Visit the rhino, then the flamingo, then stop at the lion.	(Find it · L3)	زُر وحيد القرن، ثم الفلامنغو، ثم قِف عند الأسد.
+68f.m4a	زوري وحيد القرن، وبعدين الفلامنغو، وبعدين وقفي عند الأسد.		(for a girl)	زوري وحيد القرن، ثم الفلامنغو، ثم قفي عند الأسد.
+69.m4a	وين كرت… الزرافة؟	Where is the card with… the giraffe?	(Cards · L1)	أين بطاقة… الزرافة؟
+70.m4a	وين كرت… القرد؟	Where is the card with… the monkey?	(Cards · L1)	أين بطاقة… القرد؟
+71.m4a	وين كرت… النمر؟	Where is the card with… the tiger?	(Cards · L1)	أين بطاقة… النمر؟
+72.m4a	وين كرت… الجمل؟	Where is the card with… the camel?	(Cards · L1)	أين بطاقة… الجمل؟
+73.m4a	وين كرت… الدبّ؟	Where is the card with… the bear?	(Cards · L1)	أين بطاقة… الدبّ؟
+74.m4a	وين كرت… الفقمة؟	Where is the card with… the seal?	(Cards · L1)	أين بطاقة… الفقمة؟
+75.m4a	حيوان بينطّ وعندو جيبة.	It jumps and it has a pouch.	(Cards · L2)	حيوان يقفز وله جيب.
+76.m4a	حيوان رقبته طويلة وبياكل ورق الشجر.	It has a long neck and it eats leaves.	(Cards · L2)	حيوان رقبته طويلة ويأكل ورق الشجر.
+77.m4a	حيوان بيتسلّق وبيحبّ الموز.	It climbs and it loves bananas.	(Cards · L2)	حيوان يتسلّق ويحبّ الموز.
+78.m4a	حيوان بيسبح وبيلعب بالطابة.	It swims and it plays ball.	(Cards · L2)	حيوان يسبح ويلعب بالكرة.
+79.m4a	حيوان بيسبح وسنانه حادّة.	It swims and it has sharp teeth.	(Cards · L2)	حيوان يسبح وأسنانه حادّة.
+80.m4a	حيوان كبير وعلى أنفه قرن.	It is big and it has a horn on its nose.	(Cards · L2)	حيوان كبير وعلى أنفه قرن.
+81.m4a	كبير، ولونه رمادي، وإلو خرطوم.	It is big, it is grey, and it has a trunk.	(Cards · L3)	كبير، ولونه رمادي، وله خرطوم.
+82.m4a	كبير، ولونه رمادي، وما إلو خرطوم.	It is big, it is grey, and it doesn’t have a trunk.	(Cards · L3)	كبير، ولونه رمادي، وليس له خرطوم.
+83.m4a	إلو جناحين، ورجليه طوال، ولونه زهري.	It has wings, it has long legs, and it is pink.	(Cards · L3)	له جناحان، ورجلاه طويلتان، ولونه وردي.
+84.m4a	بيزأر، وبياكل لحمة، وحوالين راسه شعر كتير.	It roars, it eats meat, and it has lots of hair round its head.	(Cards · L3)	يزأر، ويأكل اللحم، وحول رأسه شعر كثير.
+85.m4a	بيسبح، وتمّه كبير، ولونه أخضر.	It swims, it has a big mouth, and it is green.	(Cards · L3)	يسبح، وفمه كبير، ولونه أخضر.
+86.m4a	بتسبح، وإلها شوارب، وما إلها سنان كبيرة.	It swims, it has whiskers, and it doesn’t have big teeth.	(Cards · L3)	تسبح، ولها شارب، وليس لها أسنان كبيرة.
+87.m4a	خود تذكرة!	Take a ticket!	(Cards · after each clue)	خذ تذكرة!
+87f.m4a	خدي تذكرة!		(for a girl)	خذي تذكرة!

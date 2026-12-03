@@ -1,0 +1,34 @@
+/* Lesson 14 · حديقة الحيوان. Builds on lesson 4's styles (../04-my-house/lesson.css): only this lesson's stations are here. */
+.hero{aspect-ratio:300/250}
+.choice.k-animal{padding:5px}
+/* animal tiles (stations 3 and 4) */
+.tile14{position:relative;display:grid;min-width:0;min-height:0;padding:6px;border:3px solid #dceaf4;border-radius:24px;background:#fff;transition:transform .15s}.tile14>svg{width:100%;height:100%;min-width:0;min-height:0}.tile14:active{transform:scale(.97)}
+.tile14.is-wrong,.cage14.is-wrong{animation:shake .4s ease;border-color:var(--bad)}.tile14.seen14{border-color:var(--ok);background:#f0fbf4;box-shadow:0 0 0 4px #c7edd7;animation:hop .45s ease}
+/* station 1 · cages */
+.map14{display:grid;grid-template-columns:repeat(2,min(48cqw,48cqh));grid-auto-rows:min(48cqw,48cqh);align-content:center;justify-content:center;gap:8px;width:100cqw;height:100cqh;border-radius:28px;background:#eaf6e6}
+@container stage (min-aspect-ratio:2/1){.map14{grid-template-columns:repeat(4,min(23.5cqw,96cqh));grid-auto-rows:min(23.5cqw,96cqh)}}
+.cage14{display:grid;min-width:0;min-height:0;padding:4%;border:3px solid transparent;border-radius:24px;background:none}.cage14>svg{width:100%;height:100%;min-width:0;min-height:0}.stage.choose .cage14{background:#ffffffa6}.cage14.home14{background:#fff;border-color:var(--ok);animation:hop .45s ease}
+/* station 2 · the song book */
+.page-pic{display:grid;place-items:center;min-width:0}.page-pic>svg{width:100%;height:100%;min-width:0;min-height:0}
+.note14{display:grid;place-items:center;width:100%;height:100%;min-height:120px;border-radius:12px;background:#e6f5e9;color:#2f7a52}.note14 svg{width:46%;height:46%;animation:sway14 1.4s ease-in-out infinite}
+/* station 3 · yard and shelves */
+.yard14{display:grid;grid-template-columns:repeat(3,min(31cqw,46cqh));grid-auto-rows:min(31cqw,46cqh);align-content:center;justify-content:center;gap:10px;width:100cqw;height:100cqh;border-radius:28px;background:#e6f5e9}
+.trail14 .tile14{border-radius:50%;border-color:#e0c9a0;padding:10%}
+.mark14{position:absolute;top:-4px;inset-inline-start:-4px;display:grid;place-items:center;width:42px;height:42px;border-radius:50%;border:3px solid #fff;background:var(--ink);color:#fff;font-size:1.3rem}
+.shelves14{display:grid;grid-template-rows:1fr 1fr;gap:3cqh;width:100cqw;height:100cqh}.shelf14{display:flex;align-items:center;justify-content:center;gap:10px;min-height:0;border-radius:24px}.shelf14.top{background:#cdeefa}.shelf14.bottom{background:#cfe9b9}.shelf14 .tile14{width:min(30cqw,44cqh);aspect-ratio:1}
+@container stage (max-aspect-ratio:1/1){.yard14{grid-template-columns:repeat(2,min(46cqw,31cqh));grid-auto-rows:min(46cqw,31cqh)}}
+/* station 4 · memory cards and bingo */
+.mboard{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(8px,2.4cqmin,18px);width:min(100cqw,100cqh);height:min(100cqw,100cqh)}
+.mcard{position:relative;min-width:0;min-height:0;padding:0;border:0;background:none}
+.mcard .face-a,.mcard .face-b{position:absolute;inset:0;display:grid;place-items:center;padding:8%;border:3px solid #fff;border-radius:24px;box-shadow:0 8px 20px #22445a22;transition:opacity .25s,transform .35s}
+.mcard .face-a{background:#fff;border-color:#dceaf4;opacity:0;transform:scaleX(.1)}.mcard .face-a>svg{width:100%;height:100%;min-height:0}
+.mcard .face-b{background:repeating-linear-gradient(45deg,#6cc08b 0 12px,#79cb97 12px 24px)}
+.mcard .face-b b{display:grid;place-items:center;width:34%;aspect-ratio:1;border-radius:50%;background:#fff;color:#2f7a52;font-size:clamp(1.4rem,8cqmin,2.6rem)}
+.mcard.up .face-a{opacity:1;transform:none}.mcard.up .face-b{opacity:0;transform:scaleX(.1)}
+.mcard.is-correct .face-a{border-color:var(--ok);box-shadow:0 0 0 5px #c7edd7}.mcard.is-wrong{animation:shake .4s ease}
+@container stage (min-aspect-ratio:2/1){.mboard{grid-template-columns:repeat(4,minmax(0,1fr));width:min(100cqw,400cqh);height:min(100cqh,25cqw)}}
+.bingo14{display:grid;grid-template-columns:repeat(3,min(31cqw,31cqh));grid-auto-rows:min(31cqw,31cqh);align-content:center;justify-content:center;gap:min(8px,1.6cqh);width:100cqw;height:100cqh;border-radius:28px;background:#fdeef0}
+@container stage (min-aspect-ratio:2/1){.bingo14{grid-template-columns:repeat(5,min(19cqw,47cqh));grid-auto-rows:min(19cqw,47cqh)}}
+.tick14{position:absolute;left:40%;bottom:-3%;width:60%;transform:rotate(-8deg);animation:stick14 .4s cubic-bezier(.3,1.5,.6,1)}.tick14>svg{display:block;width:100%;height:auto;aspect-ratio:100/60}
+@keyframes sway14{50%{transform:translateY(-8%)}}@keyframes stick14{from{transform:rotate(20deg) scale(1.8);opacity:0}}
+@media (prefers-reduced-motion:reduce){.note14 svg,.tick14{animation:none}}
