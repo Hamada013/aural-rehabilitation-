@@ -1,0 +1,110 @@
+Sounds for lesson 17-nature · spoken: Syrian (written text in the app: standard Arabic)
+Record each Syrian line as sounds/sy/<number>.m4a (a girl line: <number>f.m4a); the English line goes in sounds/en/<number>.m4a. Missing files use the device voice until you add them.
+Columns: file, spoken line, English, use, written line.
+
+1.m4a	أهلاً! اليوم رح نطلع عالطبيعة.	Hello! Today we’re going out into nature.	(Start)	أهلاً! اليوم سنخرج إلى الطبيعة.
+2.m4a	اسمع منيح.	Listen carefully.	(Before each station)	اسمع جيداً.
+2f.m4a	اسمعي منيح.		(for a girl)	اسمعي جيداً.
+3.m4a	برافو!	Well done!	(Station done)	رائع!
+4.m4a	اسمع كمان مرة.	Listen again.	(After a wrong choice)	اسمع مرة أخرى.
+4f.m4a	اسمعي كمان مرة.		(for a girl)	اسمعي مرة أخرى.
+5.m4a	خلصنا! شاطر كتير.	All done! Great job.	(Lesson done)	انتهينا! عمل رائع.
+5f.m4a	خلصنا! شاطرة كتير.		(for a girl)	انتهينا! عمل رائع.
+6.m4a	يلا نلعب: معي… مين معه؟	Let’s play: I have… who has?	(Who has · intro)	هيا نلعب: عندي… من عنده؟
+7.m4a	يلا نروح مشوار.	Let’s go for a walk.	(The walk · intro)	هيا نذهب في نزهة.
+8.m4a	يلا نستعمل حواسنا بالطبيعة.	Let’s use our senses in nature.	(Senses · intro)	هيا نستعمل حواسّنا في الطبيعة.
+9.m4a	يلا نقرا كتاب مجموعتي.	Let’s read my collection book.	(My collection · intro)	هيا نقرأ كتاب مجموعتي.
+10.m4a	مين معه… الشجرة؟	Who has… the tree?	(Who has · L1)	من عنده… الشجرة؟
+11.m4a	مين معه… الورقة؟	Who has… the leaf?	(Who has · L1)	من عنده… الورقة؟
+12.m4a	مين معه… العصاية؟	Who has… the stick?	(Who has · L1)	من عنده… العصا؟
+13.m4a	مين معه… النهر؟	Who has… the river?	(Who has · L1)	من عنده… النهر؟
+14.m4a	مين معه… الزهرة؟	Who has… the flower?	(Who has · L1)	من عنده… الزهرة؟
+15.m4a	مين معه… البزرة؟	Who has… the seed?	(Who has · L1)	من عنده… البذرة؟
+16.m4a	مين معه… القمر؟	Who has… the moon?	(Who has · L1)	من عنده… القمر؟
+17.m4a	مين معه… الحجرة؟	Who has… the stone?	(Who has · L1)	من عنده… الحجر؟
+18.m4a	مين معه شجرتين؟	Who has two trees?	(Who has · L2)	من عنده شجرتان؟
+19.m4a	مين معه تلات ورقات؟	Who has three leaves?	(Who has · L2)	من عنده ثلاث أوراق؟
+20.m4a	مين معه زهرتين؟	Who has two flowers?	(Who has · L2)	من عنده زهرتان؟
+21.m4a	مين معه تلات حجار؟	Who has three stones?	(Who has · L2)	من عنده ثلاثة أحجار؟
+22.m4a	مين معه عصايتين؟	Who has two sticks?	(Who has · L2)	من عنده عصوان؟
+23.m4a	مين معه تلات بزرات؟	Who has three seeds?	(Who has · L2)	من عنده ثلاث بذور؟
+24.m4a	معي الحجرة. مين معه الشجر؟	I have the stone. Who has the trees?	(Who has · L3 (answer the question, not the first part))	عندي الحجر. من عنده الأشجار؟
+25.m4a	معي الورق. مين معه الزهرة؟	I have the leaves. Who has the flower?	(Who has · L3 (answer the question, not the first part))	عندي الأوراق. من عنده الزهرة؟
+26.m4a	معي الشجرة. مين معه العصايات؟	I have the tree. Who has the sticks?	(Who has · L3 (answer the question, not the first part))	عندي الشجرة. من عنده العصيّ؟
+27.m4a	معي البزور. مين معه الورقة؟	I have the seeds. Who has the leaf?	(Who has · L3 (answer the question, not the first part))	عندي البذور. من عنده الورقة؟
+28.m4a	معي الزهور. مين معه الحجرة؟	I have the flowers. Who has the stone?	(Who has · L3 (answer the question, not the first part))	عندي الأزهار. من عنده الحجر؟
+29.m4a	معي العصاية. مين معه البزور؟	I have the stick. Who has the seeds?	(Who has · L3 (answer the question, not the first part))	عندي العصا. من عنده البذور؟
+30.m4a	أنا! معي!	Me! I have it!	(Who has · after each)	أنا! عندي!
+31.m4a	روح على… الشجرة.	Go to… the tree.	(The walk · L1)	اذهب إلى… الشجرة.
+31f.m4a	روحي على… الشجرة.		(for a girl)	اذهبي إلى… الشجرة.
+32.m4a	روح على… النهر.	Go to… the river.	(The walk · L1)	اذهب إلى… النهر.
+32f.m4a	روحي على… النهر.		(for a girl)	اذهبي إلى… النهر.
+33.m4a	روح على… المغارة.	Go to… the cave.	(The walk · L1)	اذهب إلى… الكهف.
+33f.m4a	روحي على… المغارة.		(for a girl)	اذهبي إلى… الكهف.
+34.m4a	روح على… الجبل.	Go to… the mountain.	(The walk · L1)	اذهب إلى… الجبل.
+34f.m4a	روحي على… الجبل.		(for a girl)	اذهبي إلى… الجبل.
+35.m4a	روح على… الصخرة.	Go to… the rock.	(The walk · L1)	اذهب إلى… الصخرة.
+35f.m4a	روحي على… الصخرة.		(for a girl)	اذهبي إلى… الصخرة.
+36.m4a	روح على… الزهور.	Go to… the flowers.	(The walk · L1)	اذهب إلى… الأزهار.
+36f.m4a	روحي على… الزهور.		(for a girl)	اذهبي إلى… الأزهار.
+37.m4a	اركض لعند الشجرة.	Run to the tree.	(The walk · L2)	اركض إلى الشجرة.
+37f.m4a	اركضي لعند الشجرة.		(for a girl)	اركضي إلى الشجرة.
+38.m4a	نطّ لعند الصخرة.	Jump to the rock.	(The walk · L2)	اقفز إلى الصخرة.
+38f.m4a	نطّي لعند الصخرة.		(for a girl)	اقفزي إلى الصخرة.
+39.m4a	امشي لعند النهر.	Walk to the river.	(The walk · L2)	امشِ إلى النهر.
+40.m4a	ازحف لعند المغارة.	Crawl to the cave.	(The walk · L2)	ازحف إلى الكهف.
+40f.m4a	ازحفي لعند المغارة.		(for a girl)	ازحفي إلى الكهف.
+41.m4a	اركض لعند الجبل.	Run to the mountain.	(The walk · L2)	اركض إلى الجبل.
+41f.m4a	اركضي لعند الجبل.		(for a girl)	اركضي إلى الجبل.
+42.m4a	نطّ لعند الزهور.	Jump to the flowers.	(The walk · L2)	اقفز إلى الأزهار.
+42f.m4a	نطّي لعند الزهور.		(for a girl)	اقفزي إلى الأزهار.
+43.m4a	اركض ورا الشجرة.	Run behind the tree.	(The walk · L3)	اركض خلف الشجرة.
+43f.m4a	اركضي ورا الشجرة.		(for a girl)	اركضي خلف الشجرة.
+44.m4a	ازحف قدّام المغارة.	Crawl in front of the cave.	(The walk · L3)	ازحف أمام الكهف.
+44f.m4a	ازحفي قدّام المغارة.		(for a girl)	ازحفي أمام الكهف.
+45.m4a	نطّ جنب الصخرة.	Jump beside the rock.	(The walk · L3)	اقفز بجانب الصخرة.
+45f.m4a	نطّي جنب الصخرة.		(for a girl)	اقفزي بجانب الصخرة.
+46.m4a	امشي ورا الجبل.	Walk behind the mountain.	(The walk · L3)	امشِ خلف الجبل.
+47.m4a	اركض قدّام الصخرة.	Run in front of the rock.	(The walk · L3)	اركض أمام الصخرة.
+47f.m4a	اركضي قدّام الصخرة.		(for a girl)	اركضي أمام الصخرة.
+48.m4a	نطّ جنب الشجرة.	Jump beside the tree.	(The walk · L3)	اقفز بجانب الشجرة.
+48f.m4a	نطّي جنب الشجرة.		(for a girl)	اقفزي بجانب الشجرة.
+49.m4a	وصلنا! ما أحلى المشوار!	Here we are! What a lovely walk!	(The walk · after each)	وصلنا! ما أجمل النزهة!
+50.m4a	منسمع… الهوا.	We hear… the wind.	(Senses · L1)	نسمع… الريح.
+51.m4a	منشمّ… الوردة.	We smell… the rose.	(Senses · L1)	نشمّ… الوردة.
+52.m4a	مندوق… التفاحة.	We taste… the apple.	(Senses · L1)	نتذوّق… التفاحة.
+53.m4a	منشوف… الغيمة.	We see… the cloud.	(Senses · L1)	نرى… الغيمة.
+54.m4a	منلمس… الحجرة.	We touch… the stone.	(Senses · L1)	نلمس… الحجر.
+55.m4a	منسمع… الشلّال.	We hear… the waterfall.	(Senses · L1)	نسمع… الشلّال.
+56.m4a	منقدر نشوف الشلّال.	We can see the waterfall.	(Senses · L2)	نستطيع أن نرى الشلّال.
+57.m4a	منقدر نشمّ النار.	We can smell the fire.	(Senses · L2)	نستطيع أن نشمّ النار.
+58.m4a	منقدر نلمس الوردة.	We can touch the rose.	(Senses · L2)	نستطيع أن نلمس الوردة.
+59.m4a	منقدر ندوق العسل.	We can taste the honey.	(Senses · L2)	نستطيع أن نتذوّق العسل.
+60.m4a	منقدر نسمع النار.	We can hear the fire.	(Senses · L2)	نستطيع أن نسمع النار.
+61.m4a	منقدر نشوف التفاحة.	We can see the apple.	(Senses · L2)	نستطيع أن نرى التفاحة.
+62.m4a	منقدر نشوف القمر، بس ما منقدر نلمسو.	We can see the moon, but we cannot touch it.	(Senses · L3)	نستطيع أن نرى القمر، لكن لا نستطيع أن نلمسه.
+63.m4a	منقدر نسمع الهوا، بس ما منقدر نشوفو.	We can hear the wind, but we cannot see it.	(Senses · L3)	نستطيع أن نسمع الريح، لكن لا نستطيع أن نراها.
+64.m4a	منقدر نشمّ النار، بس ما منقدر نلمسها.	We can smell the fire, but we cannot touch it.	(Senses · L3)	نستطيع أن نشمّ النار، لكن لا نستطيع أن نلمسها.
+65.m4a	منقدر نشوف الغيمة، بس ما منقدر ندوقها.	We can see the cloud, but we cannot taste it.	(Senses · L3)	نستطيع أن نرى الغيمة، لكن لا نستطيع أن نتذوّقها.
+66.m4a	منقدر نشوف الشمس، بس ما منقدر نشمّها.	We can see the sun, but we cannot smell it.	(Senses · L3)	نستطيع أن نرى الشمس، لكن لا نستطيع أن نشمّها.
+67.m4a	منقدر نشمّ الوردة، بس ما منقدر نسمعها.	We can smell the rose, but we cannot hear it.	(Senses · L3)	نستطيع أن نشمّ الوردة، لكن لا نستطيع أن نسمعها.
+68.m4a	شو منقدر؟	What can we do?	(Senses · L3)	ماذا نستطيع؟
+69.m4a	شو ما منقدر؟	What can’t we do?	(Senses · L3)	ماذا لا نستطيع؟
+70.m4a	بسلّتي… الورقة.	In my basket is… the leaf.	(My collection · L1)	في سلّتي… الورقة.
+71.m4a	بسلّتي… الحجرة.	In my basket is… the stone.	(My collection · L1)	في سلّتي… الحجر.
+72.m4a	بسلّتي… الزهرة.	In my basket is… the flower.	(My collection · L1)	في سلّتي… الزهرة.
+73.m4a	بسلّتي… العصاية.	In my basket is… the stick.	(My collection · L1)	في سلّتي… العصا.
+74.m4a	بسلّتي… البزرة.	In my basket is… the seed.	(My collection · L1)	في سلّتي… البذرة.
+75.m4a	جمعت ورق صفر.	I found yellow leaves.	(My collection · L2)	جمعت أوراقاً صفراء.
+76.m4a	جمعت حجار كبار.	I found big stones.	(My collection · L2)	جمعت أحجاراً كبيرة.
+77.m4a	جمعت زهور زرق.	I found blue flowers.	(My collection · L2)	جمعت أزهاراً زرقاء.
+78.m4a	جمعت عصايات قصار.	I found short sticks.	(My collection · L2)	جمعت عصيّاً قصيرة.
+79.m4a	جمعت ورق حمر.	I found red leaves.	(My collection · L2)	جمعت أوراقاً حمراء.
+80.m4a	جمعت زهور زهر.	I found pink flowers.	(My collection · L2)	جمعت أزهاراً وردية.
+81.m4a	جمعت تلات ورقات صفر.	I found three yellow leaves.	(My collection · L3)	جمعت ثلاث أوراق صفراء.
+82.m4a	جمعت أربع زهرات زرق.	I found four blue flowers.	(My collection · L3)	جمعت أربع أزهار زرقاء.
+83.m4a	جمعت خمس حجرات صغار.	I found five small stones.	(My collection · L3)	جمعت خمسة أحجار صغيرة.
+84.m4a	جمعت تلات عصايات طوال.	I found three long sticks.	(My collection · L3)	جمعت ثلاث عصيّ طويلة.
+85.m4a	جمعت خمس ورقات حمر.	I found five red leaves.	(My collection · L3)	جمعت خمس أوراق حمراء.
+86.m4a	جمعت أربع حجرات كبار.	I found four big stones.	(My collection · L3)	جمعت أربعة أحجار كبيرة.
+87.m4a	ما أحلى مجموعتي!	What a lovely collection!	(My collection · the end)	ما أجمل مجموعتي!

@@ -1,0 +1,19 @@
+/* Lesson 17 · الطبيعة. Builds on lesson 4's styles (../04-my-house/lesson.css): only this lesson's stations are here. */
+.hero{aspect-ratio:300/250}
+.choice.k-thing,.choice.k-verb{padding:5px}
+.tile17.is-wrong,.holder17.is-wrong{animation:shake .4s ease;border-color:var(--bad)}.tile17.right17,.holder17.right17{border-color:var(--ok);background:#f0fbf4;box-shadow:0 0 0 4px #c7edd7;animation:hop .45s ease}
+/* station 1 · four children with cards */
+.ring17{display:grid;grid-template-columns:repeat(2,min(46cqw,60cqh));grid-auto-rows:min(44cqw,48cqh);align-content:center;justify-content:center;gap:10px;width:100cqw;height:100cqh}
+.holder17{display:flex;align-items:center;justify-content:center;gap:4%;min-width:0;min-height:0;padding:6px;border:3px solid #dceaf4;border-radius:26px;background:#fff}.face17{flex:none;align-self:flex-start;display:grid;width:30%}.face17>svg{width:100%;height:auto;aspect-ratio:64/60}.held17{display:grid;min-width:0;height:100%;width:62%}.held17>svg{width:100%;height:100%;min-width:0;min-height:0}
+.stage.choose .holder17,.stage.choose .tile17{border-color:#b9dcc6}
+@container stage (min-aspect-ratio:2/1){.ring17{grid-template-columns:repeat(4,23.5cqw);grid-auto-rows:min(26cqw,90cqh)}}
+/* station 2 · places */
+.quad17{display:grid;grid-template-columns:repeat(2,min(48cqw,68cqh));grid-auto-rows:min(35cqw,48cqh);align-content:center;justify-content:center;gap:10px;width:100cqw;height:100cqh}
+.tile17{display:grid;min-width:0;min-height:0;padding:4px;border:3px solid #dceaf4;border-radius:24px;background:#fff}.tile17>svg{width:100%;height:100%;min-width:0;min-height:0}
+/* station 3 · senses */
+.pods17{display:flex;align-items:center;justify-content:center;gap:3cqw;width:100cqw;height:100cqh}.pod17{position:relative;display:grid;place-items:center;width:min(60cqw,92cqh);aspect-ratio:1;padding:12px;border:4px dashed #c9dbe8;border-radius:30px;background:#fff}.n2 .pod17{width:min(46cqw,90cqh)}.n3 .pod17{width:min(31cqw,88cqh)}.pod17 b{font-size:clamp(2rem,12cqmin,5rem);color:#a9cfe2}.pod17>svg{width:100%;height:100%;min-width:0;min-height:0}.pod17.full{border-style:solid;animation:pop17 .4s ease-out}.pod17.can17{border-color:#8fd0a5;background:#f0fbf4}.pod17.not17{border-color:#f2b9a5;background:#fff4ef}.pod17>.cross17{position:absolute;inset:0}
+@container stage (max-aspect-ratio:1/1){.pods17.n2{flex-direction:column}.n2 .pod17{width:min(80cqw,46cqh)}.pods17.n3{flex-direction:column;gap:2cqh}.n3 .pod17{width:min(70cqw,31cqh)}.pod17{width:min(84cqw,80cqh)}}
+/* station 4 · book */
+.page-pic{display:grid;place-items:center;min-width:0}.page-pic>svg{width:100%;height:100%;min-width:0;min-height:0}.ask17{display:grid;place-items:center;width:100%;height:100%;min-height:120px;border-radius:12px;background:#e8f5e2;color:#2f7a52}.ask17 svg{width:46%;height:46%}
+@keyframes pop17{from{transform:scale(.4);opacity:.3}}
+@media (prefers-reduced-motion:reduce){.pod17.full{animation:none}}
