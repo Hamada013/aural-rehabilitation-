@@ -29,7 +29,7 @@ const D={
  therapist:['وضع المعالج','Therapist mode'],therapistSub:['بالرمز: يفتح كل الدروس، ويقيّم الأهداف بعد كل محطة','With the code: opens every lesson and rates goals after each station'],
  therapistOn:['وضع المعالج مفعّل: كل الدروس مفتوحة','Therapist mode on every lesson is open'],therapistOff:['وضع المعالج متوقف','Therapist mode off'],
  pinAsk:['اكتب رمز المعالج','Enter the therapist code'],pinWrong:['الرمز غير صحيح، حاول مرة أخرى.','Wrong code, try again.'],turnOn:['تشغيل','Turn on'],
- report:['تقرير التقدّم','Progress report'],kids:['الأطفال','Children'],infoContact:['معلومات وتواصل','Info & contact'],about:['عن التطبيق','About the app'],
+ report:['تقرير التقدّم','Progress report'],board:['لوحة الطفل','Child board'],kids:['الأطفال','Children'],infoContact:['معلومات وتواصل','Info & contact'],about:['عن التطبيق','About the app'],
  pdf:['PDF / طباعة','PDF / Print'],share:['مشاركة','Share'],copied:['نُسخ التقرير، الصقه حيث تريد','Report copied — paste it anywhere'],copyFail:['تعذّر النسخ','Couldn’t copy'],
  whatsapp:['واتساب','WhatsApp'],
  infoText:['دروس استماع للأطفال على شكل ألعاب. في كل درس أربع محطات ومستويات تتدرّج خطوة خطوة.','Listening lessons for children, played as games. Each lesson has four stations, and the levels grow step by step.'],
@@ -71,7 +71,7 @@ const D={
 /* Simple line-art icons (24px, stroke = currentColor) for every page. Never use emoji as icons in this app. */
 const ICON={talk:'<path d="M4 5h16v11H10l-5 4v-4H4z"/><path d="M8 9.5h8M8 12.5h5"/>',steth:'<path d="M6 3v6a4 4 0 0 0 8 0V3"/><path d="M10 13v3a4 4 0 0 0 8 0v-2"/><circle cx="18" cy="12" r="2"/>',
  lock:'<rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/>',unlock:'<rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 7.5-2"/>',
- star:'<path d="m12 4 2.4 5 5.4.6-4 3.7 1.1 5.3L12 16l-4.9 2.6 1.1-5.3-4-3.7 5.4-.6z"/>',report:'<path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5M10 13h6M10 17h4"/>',
+ star:'<path d="m12 4 2.4 5 5.4.6-4 3.7 1.1 5.3L12 16l-4.9 2.6 1.1-5.3-4-3.7 5.4-.6z"/>',board:'<path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/>',report:'<path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5M10 13h6M10 17h4"/>',
  family:'<circle cx="8" cy="7" r="2.6"/><circle cx="16" cy="7" r="2.6"/><circle cx="12" cy="13" r="2"/><path d="M3.5 20v-3a4.5 4.5 0 0 1 9 0M11.5 20v-3a4.5 4.5 0 0 1 9 0"/>',
  check:'<path d="m5 12.5 5 4.5 9-10"/>',goal:'<circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.5"/><circle cx="12" cy="12" r=".8"/>',
  home:'<path d="M4 11 12 4l8 7v9H4z"/><path d="M10 20v-6h4v6"/>',chat:'<path d="M5 5h14v10H11l-4 4v-4H5z"/>',bulb:'<path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"/>',
