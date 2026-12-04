@@ -10,7 +10,7 @@
 (()=>{
 // While the app is being built every lesson and level is open to everyone (2026-12-03, the user's request).
 // Before publishing set this to false: the unlocking rules above come back.
-const OPEN_ALL=true;
+const OPEN_ALL=false;
 // On this computer (Live Server) with no child yet, a preview child «تجربة» opens the app. It has its own key, so it never
 // joins the accounts or the clinic; it disappears when a real child is added.
 const PREVIEW='aural:preview',previewOn=()=>OPEN_ALL&&['localhost','127.0.0.1'].includes(location.hostname);
