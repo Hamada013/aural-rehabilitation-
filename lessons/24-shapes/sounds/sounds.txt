@@ -1,0 +1,83 @@
+Sounds for lesson 24-shapes · spoken: Syrian (written text in the app: standard Arabic)
+Record each Syrian line as sounds/sy/<number>.m4a (a girl line: <number>f.m4a); the English line goes in sounds/en/<number>.m4a. Missing files use the device voice until you add them.
+Columns: file, spoken line, English, use, written line.
+
+1.m4a	أهلاً! اليوم رح نلعب بالأشكال والأرقام.	Hello! Today we’ll play with shapes and numbers.	(Start)	أهلاً! اليوم سنلعب بالأشكال والأعداد.
+2.m4a	اسمع منيح.	Listen carefully.	(Before each station)	اسمع جيداً.
+2f.m4a	اسمعي منيح.		(for a girl)	اسمعي جيداً.
+3.m4a	برافو!	Well done!	(Station done)	رائع!
+4.m4a	اسمع كمان مرة.	Listen again.	(After a wrong choice)	اسمع مرة أخرى.
+4f.m4a	اسمعي كمان مرة.		(for a girl)	اسمعي مرة أخرى.
+5.m4a	خلصنا! شاطر كتير.	All done! Great job.	(Lesson done)	انتهينا! عمل رائع.
+5f.m4a	خلصنا! شاطرة كتير.		(for a girl)	انتهينا! عمل رائع.
+6.m4a	يلا نغنّي ونعدّ.	Let’s sing and count.	(Counting song · intro)	هيا نغنّي ونعدّ.
+7.m4a	كم واحد عندي؟ يلا نعدّ.	How many do I have? Let’s count.	(Number cards · intro)	كم عندي؟ هيا نعدّ.
+8.m4a	قديش الساعة هلأ؟	What time is it?	(The clock · intro)	كم الساعة الآن؟
+9.m4a	حوالينا أشكال كتير.	There are many shapes around us.	(Shapes around me · intro)	حولنا أشكال كثيرة.
+10.m4a	واحد، تنين… عين!	One, two… an eye looks at you!	(Counting song · L1 (sing it))	واحد، اثنين… عين!
+11.m4a	تلاتة، أربعة… قبّعة!	Three, four… a hat on the floor!	(Counting song · L1 (sing it))	ثلاثة، أربعة… قبّعة!
+12.m4a	خمسة، ستة… قطة!	Five, six… a cat that does tricks!	(Counting song · L1 (sing it))	خمسة، ستة… قطّة!
+13.m4a	سبعة، تمانة… رمّانة!	Seven, eight… a pomegranate on my plate!	(Counting song · L1 (sing it))	سبعة، ثمانية… رمّانة!
+14.m4a	تسعة، عشرة… شجرة!	Nine, ten… a tree, count again!	(Counting song · L1 (sing it))	تسعة، عشرة… شجرة!
+15.m4a	واحد، تنين… عين زرقا!	One, two… a blue eye!	(Counting song · L2 (thing + colour))	واحد، اثنين… عين زرقاء!
+16.m4a	تلاتة، أربعة… قبّعة حمرا!	Three, four… a red hat!	(Counting song · L2 (thing + colour))	ثلاثة، أربعة… قبّعة حمراء!
+17.m4a	خمسة، ستة… قطة برتقانية!	Five, six… an orange cat!	(Counting song · L2 (thing + colour))	خمسة، ستة… قطّة برتقالية!
+18.m4a	سبعة، تمانة… رمّانة صفرا!	Seven, eight… a yellow pomegranate!	(Counting song · L2 (thing + colour))	سبعة، ثمانية… رمّانة صفراء!
+19.m4a	تسعة، عشرة… شجرة خضرا!	Nine, ten… a green tree!	(Counting song · L2 (thing + colour))	تسعة، عشرة… شجرة خضراء!
+20.m4a	منعدّ لورا: عشرة، تسعة، تمانة.	Count back: ten, nine, eight.	(Counting song · L3 (three numbers))	نعدّ إلى الوراء: عشرة، تسعة، ثمانية.
+21.m4a	منعدّ لورا: سبعة، ستة، خمسة.	Count back: seven, six, five.	(Counting song · L3 (three numbers))	نعدّ إلى الوراء: سبعة، ستة، خمسة.
+22.m4a	منعدّ لورا: خمسة، أربعة، تلاتة.	Count back: five, four, three.	(Counting song · L3 (three numbers))	نعدّ إلى الوراء: خمسة، أربعة، ثلاثة.
+23.m4a	منعدّ لورا: تمانة، سبعة، ستة.	Count back: eight, seven, six.	(Counting song · L3 (three numbers))	نعدّ إلى الوراء: ثمانية، سبعة، ستة.
+24.m4a	منعدّ لورا: تلاتة، تنين، واحد.	Count back: three, two, one.	(Counting song · L3 (three numbers))	نعدّ إلى الوراء: ثلاثة، اثنين، واحد.
+25.m4a	طار الصاروخ! فووو!	Blast off! Whoosh!	(Counting song · the end of L3)	انطلق الصاروخ! فووو!
+26.m4a	ما أحلى عدّنا!	What lovely counting!	(Counting song · the end of L1 and L2)	عدّنا جميل!
+27.m4a	عندي… واحد.	I have… one.	(Number cards · L1)	عندي… واحد.
+28.m4a	عندي… تنين.	I have… two.	(Number cards · L1)	عندي… اثنين.
+29.m4a	عندي… تلاتة.	I have… three.	(Number cards · L1)	عندي… ثلاثة.
+30.m4a	عندي… أربعة.	I have… four.	(Number cards · L1)	عندي… أربعة.
+31.m4a	عندي… خمسة.	I have… five.	(Number cards · L1)	عندي… خمسة.
+32.m4a	عندي… ستة.	I have… six.	(Number cards · L1)	عندي… ستة.
+33.m4a	عندي تلات سمكات.	I have three fish.	(Number cards · L2 (number + thing))	عندي ثلاث سمكات.
+34.m4a	عندي سيارتين.	I have two cars.	(Number cards · L2 (number + thing))	عندي سيارتان.
+35.m4a	عندي خمس وردات.	I have five flowers.	(Number cards · L2 (number + thing))	عندي خمس زهرات.
+36.m4a	عندي أربع نجمات.	I have four stars.	(Number cards · L2 (number + thing))	عندي أربع نجمات.
+37.m4a	عندي ست طابات.	I have six balls.	(Number cards · L2 (number + thing))	عندي ست كرات.
+38.m4a	عندي تلات سيارات.	I have three cars.	(Number cards · L2 (number + thing))	عندي ثلاث سيارات.
+39.m4a	رقمي أكبر من خمسة وأصغر من سبعة.	My number is more than five and less than seven.	(Number cards · L3 (more than… less than…))	عددي أكبر من خمسة وأصغر من سبعة.
+40.m4a	رقمي أكبر من تنين وأصغر من أربعة.	My number is more than two and less than four.	(Number cards · L3 (more than… less than…))	عددي أكبر من اثنين وأصغر من أربعة.
+41.m4a	رقمي أكبر من سبعة وأصغر من تسعة.	My number is more than seven and less than nine.	(Number cards · L3 (more than… less than…))	عددي أكبر من سبعة وأصغر من تسعة.
+42.m4a	رقمي أكبر من تسعة وأصغر من دعش.	My number is more than nine and less than eleven.	(Number cards · L3 (more than… less than…))	عددي أكبر من تسعة وأصغر من أحد عشر.
+43.m4a	رقمي أكبر من تلاتة وأصغر من خمسة.	My number is more than three and less than five.	(Number cards · L3 (more than… less than…))	عددي أكبر من ثلاثة وأصغر من خمسة.
+44.m4a	القطعتين راكبين!	The two pieces fit!	(Number cards · after each)	القطعتان مناسبتان!
+45.m4a	الساعة… تلاتة.	It’s… three o’clock.	(The clock · L1)	الساعة… الثالثة.
+46.m4a	الساعة… ستة.	It’s… six o’clock.	(The clock · L1)	الساعة… السادسة.
+47.m4a	الساعة… تسعة.	It’s… nine o’clock.	(The clock · L1)	الساعة… التاسعة.
+48.m4a	الساعة… اطنعش.	It’s… twelve o’clock.	(The clock · L1)	الساعة… الثانية عشرة.
+49.m4a	الساعة… وحدة.	It’s… one o’clock.	(The clock · L1)	الساعة… الواحدة.
+50.m4a	الساعة… سبعة.	It’s… seven o’clock.	(The clock · L1)	الساعة… السابعة.
+51.m4a	منفيق الساعة سبعة.	We wake up at seven o’clock.	(The clock · L2 (what we do + hour))	نستيقظ الساعة السابعة.
+52.m4a	مناكل الساعة تنتين.	We eat at two o’clock.	(The clock · L2 (what we do + hour))	نأكل الساعة الثانية.
+53.m4a	منلعب الساعة خمسة.	We play at five o’clock.	(The clock · L2 (what we do + hour))	نلعب الساعة الخامسة.
+54.m4a	منقرا الساعة ستة.	We read at six o’clock.	(The clock · L2 (what we do + hour))	نقرأ الساعة السادسة.
+55.m4a	مننام الساعة تسعة.	We sleep at nine o’clock.	(The clock · L2 (what we do + hour))	ننام الساعة التاسعة.
+56.m4a	منفيق الساعة ستة ونص.	We wake up at half past six.	(The clock · L3 (what we do + hour + half))	نستيقظ الساعة السادسة والنصف.
+57.m4a	مناكل الساعة وحدة ونص.	We eat at half past one.	(The clock · L3 (what we do + hour + half))	نأكل الساعة الواحدة والنصف.
+58.m4a	منلعب الساعة أربعة ونص.	We play at half past four.	(The clock · L3 (what we do + hour + half))	نلعب الساعة الرابعة والنصف.
+59.m4a	منقرا الساعة سبعة ونص.	We read at half past seven.	(The clock · L3 (what we do + hour + half))	نقرأ الساعة السابعة والنصف.
+60.m4a	مننام الساعة تمانة ونص.	We sleep at half past eight.	(The clock · L3 (what we do + hour + half))	ننام الساعة الثامنة والنصف.
+61.m4a	تك تك تك! إي.	Tick tock! Yes.	(The clock · after each)	تك تك تك! نعم.
+62.m4a	بدّي شي متل… الدائرة.	I want something like… the circle.	(Shapes around me · L1)	أريد شيئاً مثل… الدائرة.
+63.m4a	بدّي شي متل… المتلّت.	I want something like… the triangle.	(Shapes around me · L1)	أريد شيئاً مثل… المثلّث.
+64.m4a	بدّي شي متل… المربّع.	I want something like… the square.	(Shapes around me · L1)	أريد شيئاً مثل… المربّع.
+65.m4a	بدّي شي متل… المستطيل.	I want something like… the rectangle.	(Shapes around me · L1)	أريد شيئاً مثل… المستطيل.
+66.m4a	بدّي شي متل الدائرة وشي متل المربّع.	I want something like the circle and something like the square.	(Shapes around me · L2 (two shapes))	أريد شيئاً مثل الدائرة وشيئاً مثل المربّع.
+67.m4a	بدّي شي متل المتلّت وشي متل المستطيل.	I want something like the triangle and something like the rectangle.	(Shapes around me · L2 (two shapes))	أريد شيئاً مثل المثلّث وشيئاً مثل المستطيل.
+68.m4a	بدّي شي متل المربّع وشي متل المتلّت.	I want something like the square and something like the triangle.	(Shapes around me · L2 (two shapes))	أريد شيئاً مثل المربّع وشيئاً مثل المثلّث.
+69.m4a	بدّي شي متل المستطيل وشي متل الدائرة.	I want something like the rectangle and something like the circle.	(Shapes around me · L2 (two shapes))	أريد شيئاً مثل المستطيل وشيئاً مثل الدائرة.
+70.m4a	بدّي شي متل الدائرة وشي متل المتلّت.	I want something like the circle and something like the triangle.	(Shapes around me · L2 (two shapes))	أريد شيئاً مثل الدائرة وشيئاً مثل المثلّث.
+71.m4a	بدّي شي متل المربّع وشي متل المستطيل.	I want something like the square and something like the rectangle.	(Shapes around me · L2 (two shapes))	أريد شيئاً مثل المربّع وشيئاً مثل المستطيل.
+72.m4a	شكله مو متلّت، ولا مربّع، ولا مستطيل. شو هو؟	It’s not a triangle, nor a square, nor a rectangle. What is it?	(Shapes around me · L3 (not… nor… nor…))	شكله ليس مثلّثاً، ولا مربّعاً، ولا مستطيلاً. ما هو؟
+73.m4a	شكله مو دائرة، ولا مربّع، ولا مستطيل. شو هو؟	It’s not a circle, nor a square, nor a rectangle. What is it?	(Shapes around me · L3 (not… nor… nor…))	شكله ليس دائرة، ولا مربّعاً، ولا مستطيلاً. ما هو؟
+74.m4a	شكله مو دائرة، ولا متلّت، ولا مستطيل. شو هو؟	It’s not a circle, nor a triangle, nor a rectangle. What is it?	(Shapes around me · L3 (not… nor… nor…))	شكله ليس دائرة، ولا مثلّثاً، ولا مستطيلاً. ما هو؟
+75.m4a	شكله مو دائرة، ولا متلّت، ولا مربّع. شو هو؟	It’s not a circle, nor a triangle, nor a square. What is it?	(Shapes around me · L3 (not… nor… nor…))	شكله ليس دائرة، ولا مثلّثاً، ولا مربّعاً. ما هو؟
+76.m4a	إي، نفس الشكل!	Yes, the same shape!	(Shapes around me · after each)	نعم، الشكل نفسه!

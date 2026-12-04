@@ -58,6 +58,7 @@ No emoji anywhere in the interface: icons are simple line drawings (`I.icon(name
 | 21 | الملابس (Clothes) | `lessons/21-clothes/` |
 | 22 | القبّعات والأحذية (Hats and shoes) | `lessons/22-hats/` |
 | 23 | الألوان (Colours) | `lessons/23-colours/` |
+| 24 | الأشكال والأعداد (Shapes and numbers) | `lessons/24-shapes/` |
 
 Each lesson folder holds `index.html`, `lesson.css`, `data.js` (all words, rounds and sound list), `art.js` (original SVG pictures), `game.js` and `cover.svg`. Pieces every lesson shares live in `assets/kit.js`: the therapist rating sheet, the book page flip, swipe, and the star burst.
 
@@ -198,6 +199,10 @@ Animals are drawn in layers, so parts come off and go back on. 1 the wheel: card
 ### Lesson 23 · الألوان
 
 1 colour cards (thing / + colour / + size), 2 make a rainbow (colour / first, second / after and before), 3 colourful sentences (doing word / who + doing / + where), 4 eat a rainbow book (food / + number / + colour).
+
+### Lesson 24 · الأشكال والأعداد
+
+1 our own counting song book (last word / + colour / count back), 2 number cards (number / + thing / more than, less than), 3 the clock (hour / what we do + hour / + half), 4 shapes around me (shape / two shapes / not, nor, nor).
 
 ## Recording list (PDF)
 

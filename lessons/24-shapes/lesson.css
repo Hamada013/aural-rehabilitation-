@@ -1,0 +1,24 @@
+/* Lesson 24 · الأشكال والأعداد. Builds on lesson 4's styles (../04-my-house/lesson.css): only this lesson's stations are here. */
+.hero{aspect-ratio:300/250}
+.choice.k-rhyme,.choice.k-count,.choice.k-thing{padding:5px}.choice.k-day{padding:3px}.choice.k-day>svg{border-radius:16px}
+.choice.k-digit{display:grid;place-items:center}.digit24{display:grid;place-items:center;padding-top:.14em;font-size:clamp(46px,13vmin,88px);line-height:1;color:#e5646e}.digit24.d1{color:#2f78b7}.digit24.d2{color:#2f8a55}.digit24.d3{color:#c05f12}.digit24.d4{color:#7a5cc0}.digit24.d5{color:#22445a}
+/* station 1 · counting book */
+.page-pic.pic24{display:grid;place-items:center;min-width:0}.pic24>svg{width:100%;height:100%;min-width:0;min-height:0}
+.note24{display:grid;place-items:center;width:100%;height:100%;min-height:120px;border-radius:12px;background:#efeaf9;color:#7a5cc0}.note24 svg{width:44%;height:44%}
+.pad24{display:grid;grid-template-rows:minmax(0,1fr) auto;gap:6px;justify-items:center;width:100%;height:auto;min-height:0}.pad24>svg{width:100%;height:100%;min-width:0;min-height:0}.row24{display:flex;justify-content:center;gap:8px;direction:ltr}[dir=rtl] .row24{direction:rtl}.row24 .digit24{width:clamp(30px,9cqmin,56px);height:clamp(30px,9cqmin,56px);border-radius:50%;background:#fff;box-shadow:0 2px 6px #22445a33;font-size:clamp(20px,6cqmin,38px)}.page-pic.pic24{position:relative}.page-pic.pic24:has(.pad24){min-height:min(46cqh,150px)}.pad24{position:absolute;inset:0}
+.pad24.fly24>svg{animation:fly24 1s ease-in-out}
+/* station 2 · puzzle */
+.puz24{display:flex;align-items:center;justify-content:center;gap:5cqw;width:100cqw;height:100cqh}.half24{display:grid;place-items:center;width:min(42cqw,88cqh);aspect-ratio:1;padding:8px;border:4px dashed #cbbfe8;border-radius:28px;background:#faf8ff;transition:transform .4s ease}.half24>svg{width:100%;height:100%;min-width:0;min-height:0}.half24 .digit24,.half24>b{font-size:min(26cqw,54cqh);line-height:1}.half24>b:not(.digit24){color:#cbbfe8}
+.puz24.join24{gap:0}.join24 .half24{border-style:solid;border-color:#42a96f;background:#fff;animation:hop .5s ease}.join24 .num24{border-start-end-radius:0;border-end-end-radius:0}.join24 .pix24{border-start-start-radius:0;border-end-start-radius:0;border-inline-start-width:0}
+/* station 3 · clocks */
+.clks24{display:grid;grid-template-columns:repeat(2,min(48cqw,48cqh));grid-auto-rows:min(48cqw,48cqh);align-content:center;justify-content:center;gap:2cqh 4cqw;width:100cqw;height:100cqh}
+@container stage (min-aspect-ratio:2/1){.clks24{grid-template-columns:repeat(4,min(23cqw,92cqh));grid-auto-rows:min(23cqw,92cqh);gap:2cqw}}
+.clk24{display:grid;min-width:0;min-height:0;padding:2px;border:4px solid transparent;border-radius:50%;background:none}.stage.choose .clk24{border-color:#b9dcc6}.clk24.is-wrong{animation:shake .4s ease;border-color:var(--bad)}.clk24.right24{border-color:var(--ok);box-shadow:0 0 0 5px #c7edd7;animation:hop .45s ease}
+.face24{position:relative;display:block;width:100%;height:100%;container:face24/size;direction:ltr}.face24 svg{display:block;width:100%;height:100%}.face24 i{position:absolute;transform:translate(-50%,-50%);font-style:normal;font-weight:800;font-size:13cqw;line-height:1;color:#22445a}
+.held.day24{width:auto;aspect-ratio:120/90;padding:2px}.held.day24 svg{border-radius:10px}
+/* station 4 · sorting mats */
+.mats24{display:grid;grid-template-columns:repeat(2,min(47cqw,47cqh));grid-auto-rows:min(47cqw,47cqh);align-content:center;justify-content:center;gap:10px;width:100cqw;height:100cqh}
+@container stage (min-aspect-ratio:2/1){.mats24{grid-template-columns:repeat(4,min(23cqw,90cqh));grid-auto-rows:min(23cqw,90cqh)}}
+.mat24{position:relative;display:grid;min-width:0;min-height:0;padding:8%;border:4px solid #e2dcf3;border-radius:26px;background:#fff}.mat24>svg{width:100%;height:100%;min-width:0;min-height:0}.on24{position:absolute;inset:26%;display:grid}.on24 svg{width:100%;height:100%;min-width:0;min-height:0;filter:drop-shadow(0 2px 4px #22445a55);animation:drop24 .5s cubic-bezier(.3,1.5,.6,1)}.mat24.hit24{border-color:var(--ok);box-shadow:0 0 0 4px #c7edd7}
+@keyframes drop24{from{transform:translateY(-120%) scale(.5);opacity:.2}}@keyframes fly24{40%{transform:translateY(4%)}100%{transform:translateY(-14%)}}
+@media (prefers-reduced-motion:reduce){.pad24.fly24>svg,.join24 .half24,.clk24.right24,.on24 svg{animation:none}.half24{transition:none}}

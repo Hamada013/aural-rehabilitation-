@@ -264,6 +264,18 @@ for(const[o,v]of Object.entries(D.objects))assert.ok(Object.values(D.objects).fi
  for(const[a,b]of [['things','things'],['colours','bow'],['animals','animals'],['places','places'],['foods','foodList']])for(const x of Object.keys(N[a]))assert.ok(A[b].includes(x),x);
  console.log(`PASS: lesson 23 has ${N.sounds.length} sounds, all rounds and pictures complete.`);
 }
+// Lesson 24 · الأشكال والأعداد
+{
+ const d=path.join(root,'lessons/24-shapes'),w={};for(const f of ['data.js','art.js'])new Function('window',fs.readFileSync(path.join(d,f),'utf8'))(w);
+ const N=w.MY_SHAPES,A=w.SHAPES_ART,k=new Set(N.sounds.map(s=>s.key)),n=x=>assert.ok(k.has(x),'lesson 24 missing sound '+x);
+ assert.equal(k.size,N.sounds.length);for(const s of N.sounds)assert.ok(s.text&&s.textEn&&!/undefined/.test(s.text+s.textEn),s.key);
+ ['welcome','listen','bravo','again','done','go','clap','fit','tick','same',...N.stations.map(s=>'intro.'+s.id)].forEach(n);
+ for(const[l,q]of [[N.a1,'sing'],[N.b1,'have'],[N.b3,'between'],[N.k1,'time'],[N.s1,'like'],[N.s1,'not']])l.forEach(x=>n(q+'.'+x));
+ for(const[l,q]of [[N.a2,'sing2'],[N.a3,'back'],[N.b2,'have2'],[N.k2,'time2'],[N.k3,'time3'],[N.s2,'like2']])l.forEach(x=>n(q+'.'+x.join('.')));
+ for(const[a,b]of [['rhymes','rhymes'],['counted','counts'],['day','days'],['shapes','shapes'],['things','things']])for(const x of Object.keys(N[a]))assert.ok(A[b].includes(x),x);
+ for(const s of N.s1)assert.ok(Object.values(N.things).some(t=>t[2]===s));
+ console.log(`PASS: lesson 24 has ${N.sounds.length} sounds, all rounds and pictures complete.`);
+}
 // A step with several answers must wait for all of them.
 for(const l of fs.readdirSync(path.join(root,'lessons'))){const f=path.join(root,'lessons',l,'game.js');if(!fs.existsSync(f))continue;const s=fs.readFileSync(f,'utf8');if(/\banswers:/.test(s))assert.ok(s.includes('run.got.length<'),l+': a two-answer step ends after one');}
 execFileSync(process.execPath,[path.join(root,'scripts/sounds-list.cjs'),'--check'],{stdio:'inherit'});
