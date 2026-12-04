@@ -276,6 +276,17 @@ for(const[o,v]of Object.entries(D.objects))assert.ok(Object.values(D.objects).fi
  for(const s of N.s1)assert.ok(Object.values(N.things).some(t=>t[2]===s));
  console.log(`PASS: lesson 24 has ${N.sounds.length} sounds, all rounds and pictures complete.`);
 }
+// Lesson 25 · المهن
+{
+ const d=path.join(root,'lessons/25-jobs'),w={};for(const f of ['data.js','art.js'])new Function('window',fs.readFileSync(path.join(d,f),'utf8'))(w);
+ const N=w.MY_JOBS,A=w.JOBS_ART,k=new Set(N.sounds.map(s=>s.key)),n=x=>assert.ok(k.has(x),'lesson 25 missing sound '+x);
+ assert.equal(k.size,N.sounds.length);for(const s of N.sounds)assert.ok(s.text&&s.textEn&&!/undefined/.test(s.text+s.textEn),s.key);
+ ['welcome','listen','bravo','again','done','here','tool','tired','arrived',...N.stations.map(s=>'intro.'+s.id)].forEach(n);
+ N.a1.forEach(x=>{n('who.'+x);n('clue.'+x);n('uses.'+x);});N.a2.forEach(x=>n('visit.'+x.join('.')));N.b1.forEach(x=>n('need.'+x));N.b2.forEach(x=>n('needs.'+x.join('.')));
+ N.h1.forEach(x=>n('ham.'+x[0]));N.h2.forEach(x=>n('ham2.'+x[0]));N.h3.forEach(x=>n('ham3.'+x[0]));N.t1.forEach(x=>n('go.'+x));N.t2.forEach(x=>n('go2.'+x.join('.')));N.t3.forEach(x=>n('need3.'+x.join('.')));
+ for(const[j,v]of Object.entries(N.jobs)){assert.ok(A.workers.includes(j));assert.ok(A.places.includes(v[2]));v[5].forEach(t=>assert.ok(A.tools.includes(t)&&N.tools[t],t));}
+ console.log(`PASS: lesson 25 has ${N.sounds.length} sounds, all rounds and pictures complete.`);
+}
 // A step with several answers must wait for all of them.
 for(const l of fs.readdirSync(path.join(root,'lessons'))){const f=path.join(root,'lessons',l,'game.js');if(!fs.existsSync(f))continue;const s=fs.readFileSync(f,'utf8');if(/\banswers:/.test(s))assert.ok(s.includes('run.got.length<'),l+': a two-answer step ends after one');}
 execFileSync(process.execPath,[path.join(root,'scripts/sounds-list.cjs'),'--check'],{stdio:'inherit'});

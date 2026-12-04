@@ -1,0 +1,88 @@
+Sounds for lesson 25-jobs · spoken: Syrian (written text in the app: standard Arabic)
+Record each Syrian line as sounds/sy/<number>.m4a (a girl line: <number>f.m4a); the English line goes in sounds/en/<number>.m4a. Missing files use the device voice until you add them.
+Columns: file, spoken line, English, use, written line.
+
+1.m4a	أهلاً! اليوم رح نتعرّف عالمهن.	Hello! Today we’ll meet people and their jobs.	(Start)	أهلاً! اليوم سنتعرّف على المهن.
+2.m4a	اسمع منيح.	Listen carefully.	(Before each station)	اسمع جيداً.
+2f.m4a	اسمعي منيح.		(for a girl)	اسمعي جيداً.
+3.m4a	برافو!	Well done!	(Station done)	رائع!
+4.m4a	اسمع كمان مرة.	Listen again.	(After a wrong choice)	اسمع مرة أخرى.
+4f.m4a	اسمعي كمان مرة.		(for a girl)	اسمعي مرة أخرى.
+5.m4a	خلصنا! شاطر كتير.	All done! Great job.	(Lesson done)	انتهينا! عمل رائع.
+5f.m4a	خلصنا! شاطرة كتير.		(for a girl)	انتهينا! عمل رائع.
+6.m4a	مين بيشتغل هون؟	Who works here?	(Where do I work? · intro)	من يعمل هنا؟
+7.m4a	شو بيستعمل كل واحد بشغله؟	What does each one use at work?	(What do I use? · intro)	ماذا يستعمل كل واحد في عمله؟
+8.m4a	يلا نغنّي غنية الشاكوش.	Let’s sing the hammer song.	(Hammer song · intro)	هيا نغنّي أغنية المطرقة.
+9.m4a	يلا نلفّ بمدينتنا.	Let’s go round our town.	(My town · intro)	هيا نتجوّل في مدينتنا.
+10.m4a	أنا… الدكتور!	I am… the doctor!	(Where do I work? · L1)	أنا… الطبيب!
+11.m4a	أنا… الآنسة!	I am… the teacher!	(Where do I work? · L1)	أنا… المعلّمة!
+12.m4a	أنا… الطبّاخ!	I am… the cook!	(Where do I work? · L1)	أنا… الطبّاخ!
+13.m4a	أنا… الإطفائي!	I am… the firefighter!	(Where do I work? · L1)	أنا… الإطفائي!
+14.m4a	أنا… الفلّاح!	I am… the farmer!	(Where do I work? · L1)	أنا… المزارع!
+15.m4a	أنا… الحلّاق!	I am… the barber!	(Where do I work? · L1)	أنا… الحلّاق!
+16.m4a	الدكتور عم يزور المدرسة.	The doctor visits the school.	(Where do I work? · L2 (who + where))	الطبيب يزور المدرسة.
+17.m4a	الطبّاخ عم يزور المزرعة.	The cook visits the farm.	(Where do I work? · L2 (who + where))	الطبّاخ يزور المزرعة.
+18.m4a	الآنسة عم تزور المستشفى.	The teacher visits the hospital.	(Where do I work? · L2 (who + where))	المعلّمة تزور المستشفى.
+19.m4a	الحلّاق عم يزور المطعم.	The barber visits the restaurant.	(Where do I work? · L2 (who + where))	الحلّاق يزور المطعم.
+20.m4a	الإطفائي عم يزور المدرسة.	The firefighter visits the school.	(Where do I work? · L2 (who + where))	الإطفائي يزور المدرسة.
+21.m4a	الفلّاح عم يزور محل الحلاقة.	The farmer visits the barber’s shop.	(Where do I work? · L2 (who + where))	المزارع يزور محلّ الحلاقة.
+22.m4a	بشتغل بالمستشفى، وبستعمل السمّاعة، وبساعد المرضى. مين أنا؟	I work at the hospital, I use the stethoscope, and I help sick people. Who am I?	(Where do I work? · L3 (place + tool + what I do))	أعمل في المستشفى، وأستعمل السمّاعة، وأساعد المرضى. من أنا؟
+23.m4a	بشتغل بالمدرسة، وبستعمل الكتاب، وبعلّم الولاد. مين أنا؟	I work at the school, I use the book, and I teach children. Who am I?	(Where do I work? · L3 (place + tool + what I do))	أعمل في المدرسة، وأستعمل الكتاب، وأعلّم الأطفال. من أنا؟
+24.m4a	بشتغل بالمطعم، وبستعمل المقلاية، وبطبخ الأكل. مين أنا؟	I work at the restaurant, I use the frying pan, and I cook food. Who am I?	(Where do I work? · L3 (place + tool + what I do))	أعمل في المطعم، وأستعمل المقلاة، وأطبخ الطعام. من أنا؟
+25.m4a	بشتغل بمركز الإطفاء، وبستعمل النبريش، وبطفّي النار. مين أنا؟	I work at the fire station, I use the hose, and I put out fires. Who am I?	(Where do I work? · L3 (place + tool + what I do))	أعمل في مركز الإطفاء، وأستعمل الخرطوم، وأطفئ النار. من أنا؟
+26.m4a	بشتغل بالمزرعة، وبستعمل الرشّاشة، وبزرع الأرض. مين أنا؟	I work at the farm, I use the watering can, and I grow food. Who am I?	(Where do I work? · L3 (place + tool + what I do))	أعمل في المزرعة، وأستعمل المرشّة، وأزرع الأرض. من أنا؟
+27.m4a	بشتغل بمحل الحلاقة، وبستعمل المقص، وبقصّ الشعر. مين أنا؟	I work at the barber’s shop, I use the scissors, and I cut hair. Who am I?	(Where do I work? · L3 (place + tool + what I do))	أعمل في محلّ الحلاقة، وأستعمل المقصّ، وأقصّ الشعر. من أنا؟
+28.m4a	إي، هون مكان شغله!	Yes, this is where they work!	(Where do I work? · after each)	نعم، هنا مكان عمله!
+29.m4a	بدّي… المقص.	I need… the scissors.	(What do I use? · L1)	أحتاج… المقصّ.
+30.m4a	بدّي… السمّاعة.	I need… the stethoscope.	(What do I use? · L1)	أحتاج… السمّاعة.
+31.m4a	بدّي… المقلاية.	I need… the frying pan.	(What do I use? · L1)	أحتاج… المقلاة.
+32.m4a	بدّي… النبريش.	I need… the hose.	(What do I use? · L1)	أحتاج… الخرطوم.
+33.m4a	بدّي… الكتاب.	I need… the book.	(What do I use? · L1)	أحتاج… الكتاب.
+34.m4a	بدّي… الرفش.	I need… the shovel.	(What do I use? · L1)	أحتاج… المجرفة.
+35.m4a	الحلّاق بدّه المشط.	The barber needs the comb.	(What do I use? · L2 (who + tool))	الحلّاق يحتاج المشط.
+36.m4a	الدكتور بدّه ميزان الحرارة.	The doctor needs the thermometer.	(What do I use? · L2 (who + tool))	الطبيب يحتاج ميزان الحرارة.
+37.m4a	الطبّاخ بدّه المعلقة.	The cook needs the spoon.	(What do I use? · L2 (who + tool))	الطبّاخ يحتاج الملعقة.
+38.m4a	الإطفائي بدّه السلّم.	The firefighter needs the ladder.	(What do I use? · L2 (who + tool))	الإطفائي يحتاج السلّم.
+39.m4a	الآنسة بدها القلم.	The teacher needs the pencil.	(What do I use? · L2 (who + tool))	المعلّمة تحتاج القلم.
+40.m4a	الفلّاح بدّه الرشّاشة.	The farmer needs the watering can.	(What do I use? · L2 (who + tool))	المزارع يحتاج المرشّة.
+41.m4a	مين بيستعمل السمّاعة وميزان الحرارة واللزقة؟	Who uses the stethoscope, the thermometer and the plaster?	(What do I use? · L3 (three tools))	من يستعمل السمّاعة وميزان الحرارة واللاصقة؟
+42.m4a	مين بيستعمل الكتاب والقلم واللوح؟	Who uses the book, the pencil and the board?	(What do I use? · L3 (three tools))	من يستعمل الكتاب والقلم واللوح؟
+43.m4a	مين بيستعمل المقلاية والمعلقة والطنجرة؟	Who uses the frying pan, the spoon and the pot?	(What do I use? · L3 (three tools))	من يستعمل المقلاة والملعقة والقِدر؟
+44.m4a	مين بيستعمل النبريش والسلّم والخوذة؟	Who uses the hose, the ladder and the helmet?	(What do I use? · L3 (three tools))	من يستعمل الخرطوم والسلّم والخوذة؟
+45.m4a	مين بيستعمل الرشّاشة والرفش والسلّة؟	Who uses the watering can, the shovel and the basket?	(What do I use? · L3 (three tools))	من يستعمل المرشّة والمجرفة والسلّة؟
+46.m4a	مين بيستعمل المقص والمشط والمراية؟	Who uses the scissors, the comb and the mirror?	(What do I use? · L3 (three tools))	من يستعمل المقصّ والمشط والمرآة؟
+47.m4a	إي، هي عدّته!	Yes, that’s the tool!	(What do I use? · after each)	نعم، هذه أداته!
+48.m4a	سامي عم يدقّ ويدقّ… بإيد وحدة!	Sami hammers and hammers… with one hand!	(Hammer song · L1 (sing it))	سامي يدقّ ويدقّ… بيد واحدة!
+49.m4a	سامي عم يدقّ ويدقّ… بإيدين!	Sami hammers and hammers… with two hands!	(Hammer song · L1 (sing it))	سامي يدقّ ويدقّ… بيدين!
+50.m4a	سامي عم يدقّ ويدقّ… بإيدين وإجر!	Sami hammers and hammers… with two hands and one foot!	(Hammer song · L1 (sing it))	سامي يدقّ ويدقّ… بيدين ورجل!
+51.m4a	سامي عم يدقّ ويدقّ… بإيدين وإجرين!	Sami hammers and hammers… with two hands and two feet!	(Hammer song · L1 (sing it))	سامي يدقّ ويدقّ… بيدين ورجلين!
+52.m4a	سامي عم يدقّ ويدقّ… بإيدين وإجرين وراسه!	Sami hammers and hammers… with two hands, two feet and his head!	(Hammer song · L1 (sing it))	سامي يدقّ ويدقّ… بيدين ورجلين ورأسه!
+53.m4a	هلأ عم يدقّ بإيد وإجر.	Now he hammers with one hand and one foot.	(Hammer song · L2 (hands + feet))	الآن يدقّ بيد ورجل.
+54.m4a	هلأ عم يدقّ بإيدين وإجر.	Now he hammers with two hands and one foot.	(Hammer song · L2 (hands + feet))	الآن يدقّ بيدين ورجل.
+55.m4a	هلأ عم يدقّ بإيد وإجرين.	Now he hammers with one hand and two feet.	(Hammer song · L2 (hands + feet))	الآن يدقّ بيد ورجلين.
+56.m4a	هلأ عم يدقّ بإيدين وإجرين.	Now he hammers with two hands and two feet.	(Hammer song · L2 (hands + feet))	الآن يدقّ بيدين ورجلين.
+57.m4a	هلأ عم يدقّ بإيد وحدة بس.	Now he hammers with one hand only.	(Hammer song · L2 (hands + feet))	الآن يدقّ بيد واحدة فقط.
+58.m4a	هلأ عم يدقّ بإيد وإجرين وراسه.	Now he hammers with one hand, two feet and his head.	(Hammer song · L3 (hands + feet + head))	الآن يدقّ بيد ورجلين ورأسه.
+59.m4a	هلأ عم يدقّ بإيدين وإجر وراسه.	Now he hammers with two hands, one foot and his head.	(Hammer song · L3 (hands + feet + head))	الآن يدقّ بيدين ورجل ورأسه.
+60.m4a	هلأ عم يدقّ بإيد وإجر وراسه.	Now he hammers with one hand, one foot and his head.	(Hammer song · L3 (hands + feet + head))	الآن يدقّ بيد ورجل ورأسه.
+61.m4a	هلأ عم يدقّ بإيدين وراسه، بلا إجرين.	Now he hammers with two hands and his head, no feet.	(Hammer song · L3 (hands + feet + head))	الآن يدقّ بيدين ورأسه، بلا رجلين.
+62.m4a	هلأ عم يدقّ بإيد وإجر، بلا راس.	Now he hammers with one hand and one foot, not his head.	(Hammer song · L3 (hands + feet + head))	الآن يدقّ بيد ورجل، بلا رأس.
+63.m4a	سامي تعبان… هلأ رح ينام. تصبح على خير!	Sami is tired… now he will sleep. Good night!	(Hammer song · the end)	سامي تعبان… سينام الآن. تصبح على خير!
+64.m4a	يلا نروح… عالمستشفى!	Let’s go to… the hospital!	(My town · L1)	هيا نذهب إلى… المستشفى!
+65.m4a	يلا نروح… عالمدرسة!	Let’s go to… the school!	(My town · L1)	هيا نذهب إلى… المدرسة!
+66.m4a	يلا نروح… عالمطعم!	Let’s go to… the restaurant!	(My town · L1)	هيا نذهب إلى… المطعم!
+67.m4a	يلا نروح… على مركز الإطفاء!	Let’s go to… the fire station!	(My town · L1)	هيا نذهب إلى… مركز الإطفاء!
+68.m4a	يلا نروح… عالمزرعة!	Let’s go to… the farm!	(My town · L1)	هيا نذهب إلى… المزرعة!
+69.m4a	يلا نروح… على محل الحلاقة!	Let’s go to… the barber’s shop!	(My town · L1)	هيا نذهب إلى… محلّ الحلاقة!
+70.m4a	منروح عالمدرسة، وبعدين عالمزرعة.	We go to the school, then to the farm.	(My town · L2 (two places in order))	نذهب إلى المدرسة، ثم إلى المزرعة.
+71.m4a	منروح عالمستشفى، وبعدين على محل الحلاقة.	We go to the hospital, then to the barber’s shop.	(My town · L2 (two places in order))	نذهب إلى المستشفى، ثم إلى محلّ الحلاقة.
+72.m4a	منروح عالمطعم، وبعدين على مركز الإطفاء.	We go to the restaurant, then to the fire station.	(My town · L2 (two places in order))	نذهب إلى المطعم، ثم إلى مركز الإطفاء.
+73.m4a	منروح عالمزرعة، وبعدين عالمستشفى.	We go to the farm, then to the hospital.	(My town · L2 (two places in order))	نذهب إلى المزرعة، ثم إلى المستشفى.
+74.m4a	منروح على محل الحلاقة، وبعدين عالمدرسة.	We go to the barber’s shop, then to the school.	(My town · L2 (two places in order))	نذهب إلى محلّ الحلاقة، ثم إلى المدرسة.
+75.m4a	منروح على مركز الإطفاء، وبعدين عالمطعم.	We go to the fire station, then to the restaurant.	(My town · L2 (two places in order))	نذهب إلى مركز الإطفاء، ثم إلى المطعم.
+76.m4a	الولد مريض، والبنت جوعانة، والشعر طويل. لوين منروح؟	The boy is sick, the girl is hungry, and the hair is long. Where do we go?	(My town · L3 (three needs, in order))	الولد مريض، والبنت جائعة، والشعر طويل. إلى أين نذهب؟
+77.m4a	في نار، وبدّي اتعلّم، وبدّي خضرة. لوين منروح؟	There is a fire, I want to learn, and I want vegetables. Where do we go?	(My town · L3 (three needs, in order))	هناك نار، وأريد أن أتعلّم، وأريد خضاراً. إلى أين نذهب؟
+78.m4a	البنت جوعانة، والولد مريض، وفي نار. لوين منروح؟	The girl is hungry, the boy is sick, and there is a fire. Where do we go?	(My town · L3 (three needs, in order))	البنت جائعة، والولد مريض، وهناك نار. إلى أين نذهب؟
+79.m4a	الشعر طويل، وبدّي خضرة، وبدّي اتعلّم. لوين منروح؟	The hair is long, I want vegetables, and I want to learn. Where do we go?	(My town · L3 (three needs, in order))	الشعر طويل، وأريد خضاراً، وأريد أن أتعلّم. إلى أين نذهب؟
+80.m4a	بدّي اتعلّم، وفي نار، والولد مريض. لوين منروح؟	I want to learn, there is a fire, and the boy is sick. Where do we go?	(My town · L3 (three needs, in order))	أريد أن أتعلّم، وهناك نار، والولد مريض. إلى أين نذهب؟
+81.m4a	وصلنا!	Here we are!	(My town · after each)	وصلنا!

@@ -59,6 +59,7 @@ No emoji anywhere in the interface: icons are simple line drawings (`I.icon(name
 | 22 | القبّعات والأحذية (Hats and shoes) | `lessons/22-hats/` |
 | 23 | الألوان (Colours) | `lessons/23-colours/` |
 | 24 | الأشكال والأعداد (Shapes and numbers) | `lessons/24-shapes/` |
+| 25 | المهن (Jobs) | `lessons/25-jobs/` |
 
 Each lesson folder holds `index.html`, `lesson.css`, `data.js` (all words, rounds and sound list), `art.js` (original SVG pictures), `game.js` and `cover.svg`. Pieces every lesson shares live in `assets/kit.js`: the therapist rating sheet, the book page flip, swipe, and the star burst.
 
@@ -203,6 +204,10 @@ Animals are drawn in layers, so parts come off and go back on. 1 the wheel: card
 ### Lesson 24 · الأشكال والأعداد
 
 1 our own counting song book (last word / + colour / count back), 2 number cards (number / + thing / more than, less than), 3 the clock (hour / what we do + hour / + half), 4 shapes around me (shape / two shapes / not, nor, nor).
+
+### Lesson 25 · المهن
+
+1 where do I work (job / job + place / riddle), 2 what do I use (tool / who + tool / three tools), 3 our own hammer song book (hands, feet, head), 4 my town (place / two places / three needs).
 
 ## Recording list (PDF)
 

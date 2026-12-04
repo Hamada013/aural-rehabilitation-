@@ -1,0 +1,18 @@
+/* Lesson 25 · المهن. Builds on lesson 4's styles (../04-my-house/lesson.css): only this lesson's stations are here. */
+.hero{aspect-ratio:300/250}
+.choice.k-worker,.choice.k-tool,.choice.k-ham{padding:3px}.choice.k-worker>svg,.choice.k-ham>svg{border-radius:14px}
+/* station 1 */
+.job25{position:relative;display:grid;place-items:center;width:100cqw;height:100cqh}.job25>svg{width:min(96cqw,128cqh);height:auto;aspect-ratio:120/90}
+.job25:not(.at25) .who25{position:static;width:min(60cqw,58cqh)}.who25{position:absolute;inset-inline-end:max(2cqw,calc(50cqw - 64cqh + 2cqh));bottom:2cqh;width:min(30cqw,30cqh);aspect-ratio:100/138;filter:drop-shadow(0 4px 8px #22445a44)}.who25 svg{width:100%;height:100%}.who25.in25{animation:hop .5s ease}
+.vis25s{display:grid;grid-template-columns:repeat(2,min(49cqw,62cqh));align-content:center;justify-content:center;gap:10px;width:100cqw;height:100cqh}
+.vis25{display:block;min-width:0;padding:4px;border:4px solid #dceaf4;border-radius:22px;background:#fff;align-self:start}.vis25>svg{display:block;width:100%;height:auto;aspect-ratio:120/90}.stage.choose .vis25{border-color:#b9dcc6}.vis25.is-wrong,.house25.is-wrong{animation:shake .4s ease;border-color:var(--bad)}.vis25.right25{border-color:var(--ok);box-shadow:0 0 0 4px #c7edd7;animation:hop .45s ease}
+/* station 2 */
+.bench25{display:flex;flex-wrap:wrap;align-content:center;justify-content:center;gap:3cqw;width:100cqw;height:100cqh;border-radius:28px;background:linear-gradient(#f4f8fc 70%,#e0b98a 70%)}.slot25{display:grid;place-items:center;width:min(30cqw,44cqh);aspect-ratio:1;padding:6px;border:4px solid #dceaf4;border-radius:24px;background:#fff;animation:hop .45s ease}.slot25>svg{width:100%;height:100%;min-width:0;min-height:0}.slot25.w25{aspect-ratio:100/138;width:min(24cqw,40cqh)}.q25{font-size:min(20cqw,30cqh);color:#b9c6d2}
+/* station 3 */
+.page-pic.pic25{display:grid;place-items:center;min-width:0}.pic25>svg{width:100%;height:100%;min-width:0;min-height:0}.note25{display:grid;place-items:center;width:100%;height:100%;min-height:120px;border-radius:12px;background:#fdeedd;color:#c05f12}.note25 svg{width:44%;height:44%}
+/* station 4 */
+.town25{display:grid;grid-template-columns:repeat(3,min(32cqw,62cqh));align-content:center;justify-content:center;gap:8px;width:100cqw;height:100cqh;border-radius:28px;background:repeating-linear-gradient(90deg,#dfe6ec 0 12px,#eef2f5 12px 24px)}
+@container stage (max-aspect-ratio:1/1){.town25{grid-template-columns:repeat(2,min(47cqw,40cqh))}}
+.house25{position:relative;display:block;min-width:0;padding:3px;border:4px solid #fff;border-radius:20px;background:#fff;align-self:start}.house25>svg{display:block;width:100%;height:auto;aspect-ratio:120/90}.stage.choose .house25{border-color:#b9dcc6}.house25.been25{border-color:var(--ok);box-shadow:0 0 0 4px #c7edd7;animation:hop .45s ease}
+.pin25:empty{display:none}.pin25{position:absolute;inset-block-start:-8px;inset-inline-start:-8px;display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:#e5646e;color:#fff;font-size:20px;box-shadow:0 2px 6px #22445a55}
+@media (prefers-reduced-motion:reduce){.who25.in25,.vis25.right25,.slot25,.house25.been25{animation:none}}
