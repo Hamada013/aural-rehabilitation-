@@ -215,6 +215,7 @@ button{font:inherit;color:inherit}button:not(:disabled){cursor:pointer}
 .g-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
 .g-share,.g-wa{flex:1 1 160px;display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:6px 18px;border:0;border-radius:999px;font-weight:800;font-size:1.05rem;text-decoration:none}
 .g-share{background:var(--ink);color:#fff}.g-wa{background:#25d366;color:#fff}
+.g-share svg,.g-wa svg{flex:none;width:22px;height:22px}.g-share,.g-wa{white-space:nowrap;max-height:56px}
 
 /* English: left to right — arrows point the other way */
 [dir=ltr] .tool.next .icon,[dir=ltr] .tool.prev .icon,[dir=ltr] #done-next .icon{transform:scaleX(-1)}

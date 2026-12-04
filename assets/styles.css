@@ -246,6 +246,7 @@ dialog.print-dialog::backdrop{background:#0f172a55;backdrop-filter:blur(4px)}
 .g-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
 .g-share,.g-wa{flex:1 1 160px;display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:6px 18px;border:0;border-radius:999px;font-weight:800;font-size:1.05rem;text-decoration:none}
 .g-share{background:var(--ink);color:#fff}.g-wa{background:#25d366;color:#fff}
+.g-share svg,.g-wa svg{flex:none;width:22px;height:22px}.g-share,.g-wa{white-space:nowrap;max-height:56px}
 .g-card h3,.rate h3{display:flex;align-items:center;flex-wrap:wrap;gap:2px}
 .ask-gender{display:grid;justify-items:center;gap:8px;width:min(440px,100%);margin:10px auto;padding:14px;border-radius:20px;background:#fff;border:1px solid var(--line)}
 .ask-gender span{display:flex;gap:16px}.ask-gender button{display:grid;justify-items:center;gap:4px;min-width:120px;padding:10px;border:2px solid var(--line);border-radius:18px;background:#f6fafc;font-weight:800;font-size:1.1rem}.ask-gender svg{width:72px;height:72px}
