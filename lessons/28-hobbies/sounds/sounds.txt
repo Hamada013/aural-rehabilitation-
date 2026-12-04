@@ -1,0 +1,101 @@
+Sounds for lesson 28-hobbies · spoken: Syrian (written text in the app: standard Arabic)
+Record each Syrian line as sounds/sy/<number>.m4a (a girl line: <number>f.m4a); the English line goes in sounds/en/<number>.m4a. Missing files use the device voice until you add them.
+Columns: file, spoken line, English, use, written line.
+
+1.m4a	أهلاً! اليوم رح نحكي عن الهوايات.	Hello! Today we’ll talk about hobbies.	(Start)	أهلاً! اليوم سنتكلّم عن الهوايات.
+2.m4a	اسمع منيح.	Listen carefully.	(Before each station)	اسمع جيداً.
+2f.m4a	اسمعي منيح.		(for a girl)	اسمعي جيداً.
+3.m4a	برافو!	Well done!	(Station done)	رائع!
+4.m4a	اسمع كمان مرة.	Listen again.	(After a wrong choice)	اسمع مرة أخرى.
+4f.m4a	اسمعي كمان مرة.		(for a girl)	اسمعي مرة أخرى.
+5.m4a	خلصنا! شاطر كتير.	All done! Great job.	(Lesson done)	انتهينا! عمل رائع.
+5f.m4a	خلصنا! شاطرة كتير.		(for a girl)	انتهينا! عمل رائع.
+6.m4a	هاد كتاب هواياتنا.	This is our hobbies book.	(Hobbies book · intro)	هذا كتاب هواياتنا.
+7.m4a	يلا نحطّ اللاعبين بالملعب.	Let’s put the players on the field.	(The field · intro)	هيا نضع اللاعبين في الملعب.
+8.m4a	شو منحتاج لكل هواية؟	What do we need for each hobby?	(What we need · intro)	ماذا نحتاج لكل هواية؟
+9.m4a	مين بيحبّ شو؟	Who likes what?	(Who likes it? · intro)	من يحبّ ماذا؟
+10.m4a	سارة بتحبّ… السباحة.	Sara likes… swimming.	(Hobbies book · L1)	سارة تحبّ… السباحة.
+11.m4a	رامي بيحبّ… الفوتبول.	Rami likes… football.	(Hobbies book · L1)	رامي يحبّ… كرة القدم.
+12.m4a	ليلى بتحبّ… القراية.	Laila likes… reading.	(Hobbies book · L1)	ليلى تحبّ… القراءة.
+13.m4a	عمر بيحبّ… صيد السمك.	Omar likes… fishing.	(Hobbies book · L1)	عمر يحبّ… الصيد.
+14.m4a	زينة بتحبّ… الرقص.	Zaina likes… dancing.	(Hobbies book · L1)	زينة تحبّ… الرقص.
+15.m4a	باسل بيحبّ… ركوب البسكليت.	Basel likes… bike riding.	(Hobbies book · L1)	باسل يحبّ… ركوب الدرّاجة.
+16.m4a	رامي بيحبّ الرسم والطبل.	Rami likes drawing and playing the drum.	(Hobbies book · L2 (two hobbies))	رامي يحبّ الرسم والعزف على الطبل.
+17.m4a	سارة بتحبّ ركوب البسكليت والقراية.	Sara likes bike riding and reading.	(Hobbies book · L2 (two hobbies))	سارة تحبّ ركوب الدرّاجة والقراءة.
+18.m4a	عمر بيحبّ السباحة والفوتبول.	Omar likes swimming and football.	(Hobbies book · L2 (two hobbies))	عمر يحبّ السباحة وكرة القدم.
+19.m4a	ليلى بتحبّ صيد السمك والرقص.	Laila likes fishing and dancing.	(Hobbies book · L2 (two hobbies))	ليلى تحبّ الصيد والرقص.
+20.m4a	باسل بيحبّ الطبل والرسم.	Basel likes playing the drum and drawing.	(Hobbies book · L2 (two hobbies))	باسل يحبّ العزف على الطبل والرسم.
+21.m4a	زينة بتحبّ الفوتبول والسباحة.	Zaina likes football and swimming.	(Hobbies book · L2 (two hobbies))	زينة تحبّ كرة القدم والسباحة.
+22.m4a	ليلى بتحبّ القراية، وبعدين الرقص، وبعدين الطبل.	Laila likes reading, then dancing, then playing the drum.	(Hobbies book · L3 (three in order))	ليلى تحبّ القراءة، ثم الرقص، ثم العزف على الطبل.
+23.m4a	عمر بيحبّ صيد السمك، وبعدين ركوب البسكليت، وبعدين الرسم.	Omar likes fishing, then bike riding, then drawing.	(Hobbies book · L3 (three in order))	عمر يحبّ الصيد، ثم ركوب الدرّاجة، ثم الرسم.
+24.m4a	سارة بتحبّ السباحة، وبعدين الفوتبول، وبعدين القراية.	Sara likes swimming, then football, then reading.	(Hobbies book · L3 (three in order))	سارة تحبّ السباحة، ثم كرة القدم، ثم القراءة.
+25.m4a	باسل بيحبّ الرسم، وبعدين صيد السمك، وبعدين الرقص.	Basel likes drawing, then fishing, then dancing.	(Hobbies book · L3 (three in order))	باسل يحبّ الرسم، ثم الصيد، ثم الرقص.
+26.m4a	زينة بتحبّ الطبل، وبعدين ركوب البسكليت، وبعدين السباحة.	Zaina likes playing the drum, then bike riding, then swimming.	(Hobbies book · L3 (three in order))	زينة تحبّ العزف على الطبل، ثم ركوب الدرّاجة، ثم السباحة.
+27.m4a	وكلنا منحبّ نلعب سوا!	And we all love playing together!	(Hobbies book · the end)	وكلّنا نحبّ اللعب معاً!
+28.m4a	حطّ اللاعب جنب… الشجرة.	Put the player beside… the tree.	(The field · L1)	ضع اللاعب بجانب… الشجرة.
+28f.m4a	حطّي اللاعب جنب… الشجرة.		(for a girl)	ضعي اللاعب بجانب… الشجرة.
+29.m4a	حطّ اللاعب جنب… الصخرة.	Put the player beside… the rock.	(The field · L1)	ضع اللاعب بجانب… الصخرة.
+29f.m4a	حطّي اللاعب جنب… الصخرة.		(for a girl)	ضعي اللاعب بجانب… الصخرة.
+30.m4a	حطّ اللاعب جنب… الغول.	Put the player beside… the goal.	(The field · L1)	ضع اللاعب بجانب… المرمى.
+30f.m4a	حطّي اللاعب جنب… الغول.		(for a girl)	ضعي اللاعب بجانب… المرمى.
+31.m4a	حطّ اللاعب قدّام الشجرة.	Put the player in front of the tree.	(The field · L2 (where + what))	ضع اللاعب أمام الشجرة.
+31f.m4a	حطّي اللاعب قدّام الشجرة.		(for a girl)	ضعي اللاعب أمام الشجرة.
+32.m4a	حطّ اللاعب جنب الصخرة.	Put the player beside the rock.	(The field · L2 (where + what))	ضع اللاعب بجانب الصخرة.
+32f.m4a	حطّي اللاعب جنب الصخرة.		(for a girl)	ضعي اللاعب بجانب الصخرة.
+33.m4a	حطّ اللاعب ورا الغول.	Put the player behind the goal.	(The field · L2 (where + what))	ضع اللاعب خلف المرمى.
+33f.m4a	حطّي اللاعب ورا الغول.		(for a girl)	ضعي اللاعب خلف المرمى.
+34.m4a	حطّ اللاعب ورا الشجرة.	Put the player behind the tree.	(The field · L2 (where + what))	ضع اللاعب خلف الشجرة.
+34f.m4a	حطّي اللاعب ورا الشجرة.		(for a girl)	ضعي اللاعب خلف الشجرة.
+35.m4a	حطّ اللاعب قدّام الغول.	Put the player in front of the goal.	(The field · L2 (where + what))	ضع اللاعب أمام المرمى.
+35f.m4a	حطّي اللاعب قدّام الغول.		(for a girl)	ضعي اللاعب أمام المرمى.
+36.m4a	حطّ اللاعب جنب الشجرة.	Put the player beside the tree.	(The field · L2 (where + what))	ضع اللاعب بجانب الشجرة.
+36f.m4a	حطّي اللاعب جنب الشجرة.		(for a girl)	ضعي اللاعب بجانب الشجرة.
+37.m4a	حطّ البنت اللي لابسة أحمر ورا الصخرة.	Put the girl in the red shirt behind the rock.	(The field · L3 (who + where + what))	ضع البنت صاحبة القميص الأحمر خلف الصخرة.
+37f.m4a	حطّي البنت اللي لابسة أحمر ورا الصخرة.		(for a girl)	ضعي البنت صاحبة القميص الأحمر خلف الصخرة.
+38.m4a	حطّ الصبي اللي لابس أزرق قدّام الغول.	Put the boy in the blue shirt in front of the goal.	(The field · L3 (who + where + what))	ضع الولد صاحب القميص الأزرق أمام المرمى.
+38f.m4a	حطّي الصبي اللي لابس أزرق قدّام الغول.		(for a girl)	ضعي الولد صاحب القميص الأزرق أمام المرمى.
+39.m4a	حطّ البنت اللي لابسة أزرق جنب الشجرة.	Put the girl in the blue shirt beside the tree.	(The field · L3 (who + where + what))	ضع البنت صاحبة القميص الأزرق بجانب الشجرة.
+39f.m4a	حطّي البنت اللي لابسة أزرق جنب الشجرة.		(for a girl)	ضعي البنت صاحبة القميص الأزرق بجانب الشجرة.
+40.m4a	حطّ الصبي اللي لابس أحمر ورا الشجرة.	Put the boy in the red shirt behind the tree.	(The field · L3 (who + where + what))	ضع الولد صاحب القميص الأحمر خلف الشجرة.
+40f.m4a	حطّي الصبي اللي لابس أحمر ورا الشجرة.		(for a girl)	ضعي الولد صاحب القميص الأحمر خلف الشجرة.
+41.m4a	حطّ البنت اللي لابسة أحمر قدّام الصخرة.	Put the girl in the red shirt in front of the rock.	(The field · L3 (who + where + what))	ضع البنت صاحبة القميص الأحمر أمام الصخرة.
+41f.m4a	حطّي البنت اللي لابسة أحمر قدّام الصخرة.		(for a girl)	ضعي البنت صاحبة القميص الأحمر أمام الصخرة.
+42.m4a	حطّ الصبي اللي لابس أزرق جنب الغول.	Put the boy in the blue shirt beside the goal.	(The field · L3 (who + where + what))	ضع الولد صاحب القميص الأزرق بجانب المرمى.
+42f.m4a	حطّي الصبي اللي لابس أزرق جنب الغول.		(for a girl)	ضعي الولد صاحب القميص الأزرق بجانب المرمى.
+43.m4a	غول! يلا نلعب.	Goal! Let’s play.	(The field · after each)	هدف! هيا نلعب.
+44.m4a	بدّي… الطابة.	I need… the ball.	(What we need · L1)	أحتاج… الكرة.
+45.m4a	بدّي… نظّارة السباحة.	I need… the goggles.	(What we need · L1)	أحتاج… النظّارة.
+46.m4a	بدّي… الفرشاية.	I need… the paintbrush.	(What we need · L1)	أحتاج… الفرشاة.
+47.m4a	بدّي… الكتاب.	I need… the book.	(What we need · L1)	أحتاج… الكتاب.
+48.m4a	بدّي… الصنّارة.	I need… the fishing rod.	(What we need · L1)	أحتاج… الصنّارة.
+49.m4a	بدّي… الطبل.	I need… the drum.	(What we need · L1)	أحتاج… الطبل.
+50.m4a	بدّي الطابة والخوذة.	I need the ball and the helmet.	(What we need · L2 (two things))	أحتاج الكرة والخوذة.
+51.m4a	بدّي الفرشاية والكتاب.	I need the paintbrush and the book.	(What we need · L2 (two things))	أحتاج الفرشاة والكتاب.
+52.m4a	بدّي نظّارة السباحة والطبل.	I need the goggles and the drum.	(What we need · L2 (two things))	أحتاج النظّارة والطبل.
+53.m4a	بدّي الصنّارة وصبابيط الرقص.	I need the fishing rod and the dance shoes.	(What we need · L2 (two things))	أحتاج الصنّارة وحذاء الرقص.
+54.m4a	بدّي الخوذة والفرشاية.	I need the helmet and the paintbrush.	(What we need · L2 (two things))	أحتاج الخوذة والفرشاة.
+55.m4a	بدّي الكتاب والطابة.	I need the book and the ball.	(What we need · L2 (two things))	أحتاج الكتاب والكرة.
+56.m4a	بدّي شي للسباحة، وبعدين للرسم، وبعدين لصيد السمك.	I need something for swimming, then for drawing, then for fishing.	(What we need · L3 (three hobbies → three things))	أحتاج شيئاً للسباحة، ثم للرسم، ثم للصيد.
+57.m4a	بدّي شي للفوتبول، وبعدين للطبل، وبعدين للقراية.	I need something for football, then for playing the drum, then for reading.	(What we need · L3 (three hobbies → three things))	أحتاج شيئاً لكرة القدم، ثم للعزف على الطبل، ثم للقراءة.
+58.m4a	بدّي شي لركوب البسكليت، وبعدين للرقص، وبعدين للسباحة.	I need something for bike riding, then for dancing, then for swimming.	(What we need · L3 (three hobbies → three things))	أحتاج شيئاً لركوب الدرّاجة، ثم للرقص، ثم للسباحة.
+59.m4a	بدّي شي لصيد السمك، وبعدين للفوتبول، وبعدين للرسم.	I need something for fishing, then for football, then for drawing.	(What we need · L3 (three hobbies → three things))	أحتاج شيئاً للصيد، ثم لكرة القدم، ثم للرسم.
+60.m4a	بدّي شي للقراية، وبعدين لركوب البسكليت، وبعدين للطبل.	I need something for reading, then for bike riding, then for playing the drum.	(What we need · L3 (three hobbies → three things))	أحتاج شيئاً للقراءة، ثم لركوب الدرّاجة، ثم للعزف على الطبل.
+61.m4a	جاهزين!	Ready!	(What we need · after each)	جاهزون!
+62.m4a	مين بيحبّ… صيد السمك؟	Who likes… fishing?	(Who likes it? · L1)	من يحبّ… الصيد؟
+63.m4a	مين بيحبّ… الرسم؟	Who likes… drawing?	(Who likes it? · L1)	من يحبّ… الرسم؟
+64.m4a	مين بيحبّ… السباحة؟	Who likes… swimming?	(Who likes it? · L1)	من يحبّ… السباحة؟
+65.m4a	مين بيحبّ… الطبل؟	Who likes… playing the drum?	(Who likes it? · L1)	من يحبّ… العزف على الطبل؟
+66.m4a	مين بيحبّ… ركوب البسكليت؟	Who likes… bike riding?	(Who likes it? · L1)	من يحبّ… ركوب الدرّاجة؟
+67.m4a	مين بيحبّ… الرقص؟	Who likes… dancing?	(Who likes it? · L1)	من يحبّ… الرقص؟
+68.m4a	مين بيحبّ صيد السمك والرسم؟	Who likes fishing and drawing?	(Who likes it? · L2 (two))	من يحبّ الصيد والرسم؟
+69.m4a	مين بيحبّ السباحة والقراية؟	Who likes swimming and reading?	(Who likes it? · L2 (two))	من يحبّ السباحة والقراءة؟
+70.m4a	مين بيحبّ الفوتبول وركوب البسكليت؟	Who likes football and bike riding?	(Who likes it? · L2 (two))	من يحبّ كرة القدم وركوب الدرّاجة؟
+71.m4a	مين بيحبّ الرقص والطبل؟	Who likes dancing and playing the drum?	(Who likes it? · L2 (two))	من يحبّ الرقص والعزف على الطبل؟
+72.m4a	مين بيحبّ القراية وصيد السمك؟	Who likes reading and fishing?	(Who likes it? · L2 (two))	من يحبّ القراءة والصيد؟
+73.m4a	مين بيحبّ ركوب البسكليت والسباحة؟	Who likes bike riding and swimming?	(Who likes it? · L2 (two))	من يحبّ ركوب الدرّاجة والسباحة؟
+74.m4a	مين بيحبّ صيد السمك، وما بيحبّ الرسم؟	Who likes fishing, but does not like drawing?	(Who likes it? · L3 (likes… does not like…))	من يحبّ الصيد، ولا يحبّ الرسم؟
+75.m4a	مين بيحبّ السباحة، وما بيحبّ الفوتبول؟	Who likes swimming, but does not like football?	(Who likes it? · L3 (likes… does not like…))	من يحبّ السباحة، ولا يحبّ كرة القدم؟
+76.m4a	مين بيحبّ الطبل، وما بيحبّ القراية؟	Who likes playing the drum, but does not like reading?	(Who likes it? · L3 (likes… does not like…))	من يحبّ العزف على الطبل، ولا يحبّ القراءة؟
+77.m4a	مين بيحبّ الرقص، وما بيحبّ ركوب البسكليت؟	Who likes dancing, but does not like bike riding?	(Who likes it? · L3 (likes… does not like…))	من يحبّ الرقص، ولا يحبّ ركوب الدرّاجة؟
+78.m4a	مين بيحبّ الرسم، وما بيحبّ السباحة؟	Who likes drawing, but does not like swimming?	(Who likes it? · L3 (likes… does not like…))	من يحبّ الرسم، ولا يحبّ السباحة؟
+79.m4a	كل واحد بيحبّ شي غير!	Everyone likes something different!	(Who likes it? · after each)	كلّ واحد يحبّ شيئاً مختلفاً!
