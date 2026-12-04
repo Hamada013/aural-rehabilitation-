@@ -65,6 +65,7 @@ No emoji anywhere in the interface: icons are simple line drawings (`I.icon(name
 | 28 | هواياتنا (Our hobbies) | `lessons/28-hobbies/` |
 | 29 | الحكايات الخيالية (Fairy tales) | `lessons/29-tales/` |
 | 30 | سامي يركب المهر (Sami rides a pony) | `lessons/30-pony/` |
+| 31 | سامي يتسوّق (Sami goes shopping) | `lessons/31-shop/` |
 
 Each lesson folder holds `index.html`, `lesson.css`, `data.js` (all words, rounds and sound list), `art.js` (original SVG pictures), `game.js` and `cover.svg`. Pieces every lesson shares live in `assets/kit.js`: the therapist rating sheet, the book page flip, swipe, and the star burst.
 
@@ -233,6 +234,10 @@ Animals are drawn in layers, so parts come off and go back on. 1 the wheel: card
 ### Lesson 30 · سامي يركب المهر
 
 A story lesson adapted (not translated) from a MED-EL reader: Sami, his toy rabbit Arnoob and the cat Bisbous at a riding club. 1 the story book (key word / who said it / a question), 2 what Sami needs (one / two / three in order), 3 what happened (one event / two events / what next), 4 story order (2 / 3 / 4 events).
+
+### Lesson 31 · سامي يتسوّق
+
+A story lesson adapted (not translated) from a MED-EL reader: Sami and Mum shop at the butcher’s, the bakery, the greengrocer’s and the supermarket; an egg breaks; an ice cream at the end. Stations as lesson 30: story book, the shopping list (one / two / three in order), what happened, story order. Food pictures come from lesson 12 (`../12-food/art.js`).
 
 ## Recording list (PDF)
 

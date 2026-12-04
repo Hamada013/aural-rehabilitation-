@@ -30,11 +30,13 @@ const LESSONS={
  '27-family':w=>w.FAMILY_ART.hero(),
  '28-hobbies':w=>w.HOBBIES_ART.hero(),
  '29-tales':w=>w.TALES_ART.hero(),
- '30-pony':w=>w.PONY_ART.hero()
+ '30-pony':w=>w.PONY_ART.hero(),
+ '31-shop':w=>w.SHOP_ART.hero()
 };
 for(const[dir,draw]of Object.entries(LESSONS)){
 const d=path.join(root,'lessons',dir),w={};
-for(const f of ['data.js','art.js'])new Function('window',fs.readFileSync(path.join(d,f),'utf8'))(w);
+const pre=[...fs.readFileSync(path.join(d,'index.html'),'utf8').matchAll(/<script src="(\.\.\/[^"]+art\.js)"/g)].map(m=>m[1]);
+for(const f of [...pre,'data.js','art.js'])new Function('window',fs.readFileSync(path.join(d,f),'utf8'))(w);
 let s=draw(w);
 s=s.replace(/ class="[^"]*"/g,'').replace(/ aria-hidden="true"| focusable="false"/g,'');
 // Flatten nested <svg x y width height viewBox overflow="visible"> into transformed groups (innermost first).

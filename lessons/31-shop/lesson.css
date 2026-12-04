@@ -1,0 +1,16 @@
+/* Lesson 31 · سامي يتسوّق. Builds on lesson 4's styles (../04-my-house/lesson.css): only this lesson's stations are here. */
+.hero{aspect-ratio:300/250}
+.choice.k-obj{padding:6px}.choice.k-who{padding:4px}
+.page-pic.pic30{display:grid;place-items:center;min-width:0}.pic30>svg{width:100%;height:100%;min-width:0;min-height:0;border-radius:12px;animation:hop .45s ease}
+.quote30{display:block;margin-top:.4em;color:#2f6f9f;font-weight:700}
+.ths30{display:grid;grid-template-columns:repeat(3,min(26cqw,40cqh));align-content:center;justify-content:center;gap:10px;width:100cqw;height:100cqh}
+@container stage (max-aspect-ratio:1/1){.ths30{grid-template-columns:repeat(2,min(40cqw,26cqh))}}
+.th30,.ev30{position:relative;display:block;min-width:0;padding:4px;border:4px solid #f0e2c4;border-radius:18px;background:#fff;align-self:start}.th30>svg{display:block;width:100%;height:auto;aspect-ratio:1}
+.ev30>svg{display:block;width:100%;height:auto;aspect-ratio:160/110;border-radius:10px}
+.stage.choose .th30,.stage.choose .ev30{border-color:#b9dcc6}
+.th30.is-wrong,.ev30.is-wrong{animation:shake .4s ease;border-color:var(--bad)}.th30.right30,.ev30.right30{border-color:var(--ok);box-shadow:0 0 0 4px #c7edd7;animation:hop .45s ease}
+.th30[data-n]::after,.ev30[data-n]::after{content:attr(data-n);position:absolute;top:-10px;inset-inline-start:-10px;display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--ok);color:#fff;font-size:24px;font-weight:800}
+.evs30{display:grid;grid-template-columns:repeat(2,min(46cqw,62cqh));align-content:center;justify-content:center;gap:10px;width:100cqw;height:100cqh}
+.evs30.n3{grid-template-columns:repeat(3,min(31cqw,80cqh))}.evs30.n2{grid-template-columns:repeat(2,min(46cqw,120cqh))}
+@container stage (max-aspect-ratio:1/1){.evs30.n3,.evs30.n2{grid-template-columns:min(80cqw,28cqh)}.evs30.n2{grid-template-columns:min(80cqw,42cqh)}}
+@media (prefers-reduced-motion:reduce){.pic30>svg,.th30.right30,.ev30.right30{animation:none}}

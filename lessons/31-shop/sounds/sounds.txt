@@ -1,0 +1,88 @@
+Sounds for lesson 31-shop · spoken: Syrian (written text in the app: standard Arabic)
+Record each Syrian line as sounds/sy/<number>.m4a (a girl line: <number>f.m4a); the English line goes in sounds/en/<number>.m4a. Missing files use the device voice until you add them.
+Columns: file, spoken line, English, use, written line.
+
+1.m4a	أهلين! اليوم رح نروح مع سامي عالسوق.	Hello! Today we go shopping with Sami.	(Start)	أهلاً! اليوم نذهب مع سامي إلى السوق.
+2.m4a	اسمع منيح.	Listen carefully.	(Before each station)	اسمع جيداً.
+2f.m4a	اسمعي منيح.		(for a girl)	اسمعي جيداً.
+3.m4a	برافو!	Well done!	(Station done)	رائع!
+4.m4a	اسمع كمان مرة.	Listen again.	(After a wrong choice)	اسمع مرة أخرى.
+4f.m4a	اسمعي كمان مرة.		(for a girl)	اسمعي مرة أخرى.
+5.m4a	خلصنا! شاطر كتير.	All done! Great job.	(Lesson done)	انتهينا! عمل رائع.
+5f.m4a	خلصنا! شاطرة كتير.		(for a girl)	انتهينا! عمل رائع.
+6.m4a	يلا نقرا القصة.	Let’s read the story.	(The story · intro)	هيا نقرأ القصة.
+7.m4a	شو في عالليستة؟	What is on the list?	(Things · intro)	ماذا في القائمة؟
+8.m4a	شو صار بالقصة؟	What happened in the story?	(What happened · intro)	ماذا حدث في القصة؟
+9.m4a	يلا نرتّب القصة.	Let’s put the story in order.	(Story order · intro)	هيا نرتّب القصة.
+10.m4a	وخلصت القصة!	And that is the end of the story!	(The story · the end)	وانتهت القصة!
+11.m4a	ماما عم تكتب ليستة الغراض، وسامي حامل السلّة.	Mum writes the shopping list, and Sami carries the basket.	(The story · page 1)	ماما تكتب قائمة الأغراض، وسامي يحمل السلّة.
+12.m4a	أنا بساعدك يا ماما!	I’ll help you, Mum!	(The story · page 1 (who said it, L2–3))	سأساعدك يا ماما!
+13.m4a	شو عم تكتب ماما؟	What is Mum writing?	(The story · page 1 question (L3))	ماذا تكتب ماما؟
+14.m4a	راحوا لعند اللحّام. اشترت ماما جاج.	They went to the butcher’s. Mum bought chicken.	(The story · page 2)	ذهبوا إلى اللحّام. اشترت ماما دجاجاً.
+15.m4a	تفضّلي، جاج طازة!	Here you are, fresh chicken!	(The story · page 2 (who said it, L2–3))	تفضّلي، دجاج طازج!
+16.m4a	شو اشترت ماما من عند اللحّام؟	What did Mum buy at the butcher’s?	(The story · page 2 question (L3))	ماذا اشترت ماما من اللحّام؟
+17.m4a	بالفرن، الخبز سخن. أخدوا رغيفين.	At the bakery the bread is hot. They took two loaves.	(The story · page 3)	في الفرن، الخبز ساخن. أخذوا رغيفين.
+18.m4a	انتبه، الخبز سخن!	Careful, the bread is hot!	(The story · page 3 (who said it, L2–3))	انتبه، الخبز ساخن!
+19.m4a	شو اشتروا من الفرن؟	What did they buy at the bakery?	(The story · page 3 question (L3))	ماذا اشتروا من الفرن؟
+20.m4a	عند بيّاعة الخضرة، نقّى سامي الموز.	At the greengrocer’s, Sami chose bananas.	(The story · page 4)	عند بائعة الخضار، اختار سامي الموز.
+21.m4a	أنا بحب الموز كتير!	I love bananas!	(The story · page 4 (who said it, L2–3))	أنا أحبّ الموز كثيراً!
+22.m4a	شو بيحب سامي؟	What does Sami love?	(The story · page 4 question (L3))	ماذا يحبّ سامي؟
+23.m4a	سامي عم يعدّ التفاح: واحد، تنين، تلاتة، أربعة، خمسة!	Sami counts the apples: one, two, three, four, five!	(The story · page 5)	سامي يعدّ التفاح: واحد، اثنان، ثلاثة، أربعة، خمسة!
+24.m4a	برافو! خمس تفاحات.	Well done! Five apples.	(The story · page 5 (who said it, L2–3))	أحسنت! خمس تفاحات.
+25.m4a	شو عدّ سامي؟	What did Sami count?	(The story · page 5 question (L3))	ماذا عدّ سامي؟
+26.m4a	بالسوبرماركت، حطّ سامي الحليب بالعرباية.	At the supermarket, Sami put the milk in the trolley.	(The story · page 6)	في السوبرماركت، وضع سامي الحليب في العربة.
+27.m4a	بس تلات علب حليب.	Just three cartons of milk.	(The story · page 6 (who said it, L2–3))	ثلاث علب حليب فقط.
+28.m4a	وين حطّ سامي الحليب؟	Where did Sami put the milk?	(The story · page 6 question (L3))	أين وضع سامي الحليب؟
+29.m4a	أخد سامي البيض… طاخ! انكسرت بيضة.	Sami took the eggs… splat! An egg broke.	(The story · page 7)	أخذ سامي البيض… طاخ! انكسرت بيضة.
+30.m4a	يا ويلي! البيضة انكسرت!	Oh no! The egg broke!	(The story · page 7 (who said it, L2–3))	أوه لا! البيضة انكسرت!
+31.m4a	شو انكسر؟	What broke?	(The story · page 7 question (L3))	ماذا انكسر؟
+32.m4a	دفعت ماما المصاري للبيّاعة.	Mum paid the shopkeeper.	(The story · page 8)	دفعت ماما المال للبائعة.
+33.m4a	تفضّلي، ويسلمو.	Here you are, thank you.	(The story · page 8 (who said it, L2–3))	تفضّلي، وشكراً.
+34.m4a	شو عطت ماما للبيّاعة؟	What did Mum give the shopkeeper?	(The story · page 8 question (L3))	ماذا أعطت ماما للبائعة؟
+35.m4a	أخد سامي بوظة لأنّه ساعد ماما.	Sami got an ice cream because he helped Mum.	(The story · page 9)	أخذ سامي بوظة لأنّه ساعد ماما.
+36.m4a	ممم! البوظة طيبة كتير!	Mmm! The ice cream is yummy!	(The story · page 9 (who said it, L2–3))	ممم! البوظة طيّبة!
+37.m4a	شو أخد سامي بالآخر؟	What did Sami get at the end?	(The story · page 9 question (L3))	ماذا أخذ سامي في النهاية؟
+38.m4a	رجعوا عالبيت، والسلّة مليانة.	They went home with a full basket.	(The story · page 10)	رجعوا إلى البيت، والسلّة مليئة.
+39.m4a	يسلمو إيديك يا سامي، ساعدتني كتير.	Thank you, Sami, you helped me a lot.	(The story · page 10 (who said it, L2–3))	شكراً يا سامي، ساعدتني كثيراً.
+40.m4a	بشو حملوا الغراض؟	What did they carry the shopping in?	(The story · page 10 question (L3))	بماذا حملوا الأغراض؟
+41.m4a	ماما عم تكتب الليستة.	Mum writes the list.	(What happened / story order)	ماما تكتب القائمة.
+42.m4a	ماما عند اللحّام.	Mum is at the butcher’s.	(What happened / story order)	ماما عند اللحّام.
+43.m4a	الفرّان عم يعطيهن الخبز.	The baker gives them bread.	(What happened / story order)	الخبّاز يعطيهم الخبز.
+44.m4a	سامي عم ينقّي موز.	Sami picks bananas.	(What happened / story order)	سامي يختار الموز.
+45.m4a	سامي عم يعدّ التفاح.	Sami counts the apples.	(What happened / story order)	سامي يعدّ التفاح.
+46.m4a	سامي عم يدفش العرباية.	Sami pushes the trolley.	(What happened / story order)	سامي يدفع العربة.
+47.m4a	انكسرت بيضة.	An egg broke.	(What happened / story order)	انكسرت بيضة.
+48.m4a	ماما عم تدفع المصاري.	Mum pays.	(What happened / story order)	ماما تدفع المال.
+49.m4a	سامي عم ياكل بوظة.	Sami eats an ice cream.	(What happened / story order)	سامي يأكل البوظة.
+50.m4a	رجعوا عالبيت.	They went home.	(What happened / story order)	رجعوا إلى البيت.
+51.m4a	بعد ما كتبت ماما الليستة… شو صار؟	After Mum wrote the list… what happened?	(What happened · L3 (what next))	بعدما كتبت ماما القائمة… ماذا حدث؟
+52.m4a	بعد ما اشترت ماما الجاج… شو صار؟	After Mum bought the chicken… what happened?	(What happened · L3 (what next))	بعدما اشترت ماما الدجاج… ماذا حدث؟
+53.m4a	بعد ما أخدوا الخبز… شو صار؟	After they took the bread… what happened?	(What happened · L3 (what next))	بعدما أخذوا الخبز… ماذا حدث؟
+54.m4a	بعد ما نقّى سامي الموز… شو صار؟	After Sami picked the bananas… what happened?	(What happened · L3 (what next))	بعدما اختار سامي الموز… ماذا حدث؟
+55.m4a	بعد ما عدّ سامي التفاح… شو صار؟	After Sami counted the apples… what happened?	(What happened · L3 (what next))	بعدما عدّ سامي التفاح… ماذا حدث؟
+56.m4a	بعد ما حطّ سامي الحليب… شو صار؟	After Sami put the milk in… what happened?	(What happened · L3 (what next))	بعدما وضع سامي الحليب… ماذا حدث؟
+57.m4a	بعد ما انكسرت البيضة… شو صار؟	After the egg broke… what happened?	(What happened · L3 (what next))	بعدما انكسرت البيضة… ماذا حدث؟
+58.m4a	بعد ما دفعت ماما… شو صار؟	After Mum paid… what happened?	(What happened · L3 (what next))	بعدما دفعت ماما… ماذا حدث؟
+59.m4a	بعد ما أكل سامي البوظة… شو صار؟	After Sami ate the ice cream… what happened?	(What happened · L3 (what next))	بعدما أكل سامي البوظة… ماذا حدث؟
+60.m4a	عالليستة… الجاج.	On the list… chicken.	(Things · L1)	في القائمة… الدجاج.
+61.m4a	عالليستة… الخبز.	On the list… bread.	(Things · L1)	في القائمة… الخبز.
+62.m4a	عالليستة… الحليب.	On the list… milk.	(Things · L1)	في القائمة… الحليب.
+63.m4a	عالليستة… الموز.	On the list… bananas.	(Things · L1)	في القائمة… الموز.
+64.m4a	عالليستة… التفاح.	On the list… apples.	(Things · L1)	في القائمة… التفاح.
+65.m4a	عالليستة… البيض.	On the list… eggs.	(Things · L1)	في القائمة… البيض.
+66.m4a	منشتري الخبز والحليب.	We buy bread and milk.	(Things · L2 (two))	نشتري الخبز والحليب.
+67.m4a	منشتري الموز والبيض.	We buy bananas and eggs.	(Things · L2 (two))	نشتري الموز والبيض.
+68.m4a	منشتري الجاج والتفاح.	We buy chicken and apples.	(Things · L2 (two))	نشتري الدجاج والتفاح.
+69.m4a	منشتري الحليب والموز.	We buy milk and bananas.	(Things · L2 (two))	نشتري الحليب والموز.
+70.m4a	منشتري البيض والخبز.	We buy eggs and bread.	(Things · L2 (two))	نشتري البيض والخبز.
+71.m4a	منشتري التفاح والجاج.	We buy apples and chicken.	(Things · L2 (two))	نشتري التفاح والدجاج.
+72.m4a	حطّ الموز، وبعدين الخبز، وبعدين البيض بالسلّة.	Put the bananas, then the bread, then the eggs in the basket.	(Things · L3 (three in order))	ضع الموز، ثم الخبز، ثم البيض في السلّة.
+72f.m4a	حطّي الموز، وبعدين الخبز، وبعدين البيض بالسلّة.		(for a girl)	ضعي الموز، ثم الخبز، ثم البيض في السلّة.
+73.m4a	حطّ الحليب، وبعدين التفاح، وبعدين الجاج بالسلّة.	Put the milk, then the apples, then the chicken in the basket.	(Things · L3 (three in order))	ضع الحليب، ثم التفاح، ثم الدجاج في السلّة.
+73f.m4a	حطّي الحليب، وبعدين التفاح، وبعدين الجاج بالسلّة.		(for a girl)	ضعي الحليب، ثم التفاح، ثم الدجاج في السلّة.
+74.m4a	حطّ البيض، وبعدين الموز، وبعدين الحليب بالسلّة.	Put the eggs, then the bananas, then the milk in the basket.	(Things · L3 (three in order))	ضع البيض، ثم الموز، ثم الحليب في السلّة.
+74f.m4a	حطّي البيض، وبعدين الموز، وبعدين الحليب بالسلّة.		(for a girl)	ضعي البيض، ثم الموز، ثم الحليب في السلّة.
+75.m4a	حطّ الخبز، وبعدين الجاج، وبعدين التفاح بالسلّة.	Put the bread, then the chicken, then the apples in the basket.	(Things · L3 (three in order))	ضع الخبز، ثم الدجاج، ثم التفاح في السلّة.
+75f.m4a	حطّي الخبز، وبعدين الجاج، وبعدين التفاح بالسلّة.		(for a girl)	ضعي الخبز، ثم الدجاج، ثم التفاح في السلّة.
+76.m4a	حطّ التفاح، وبعدين البيض، وبعدين الخبز بالسلّة.	Put the apples, then the eggs, then the bread in the basket.	(Things · L3 (three in order))	ضع التفاح، ثم البيض، ثم الخبز في السلّة.
+76f.m4a	حطّي التفاح، وبعدين البيض، وبعدين الخبز بالسلّة.		(for a girl)	ضعي التفاح، ثم البيض، ثم الخبز في السلّة.
