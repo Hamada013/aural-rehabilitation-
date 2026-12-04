@@ -22,7 +22,7 @@
  <button class="icon-button" type="button" id="open-menu" data-t-aria="allLessons" data-icon="menu"></button>
  <button class="kid-chip" type="button" id="open-kids" data-t-aria="whoPlays"></button>
  <button class="icon-button lock-switch" type="button" id="therapist-lock"></button>
- <div class="bar-end"><button class="icon-button" type="button" id="open-board" hidden data-t-aria="board" data-icon="board"></button><button class="icon-button" type="button" id="open-report" hidden data-t-aria="report" data-icon="report"></button><button class="icon-button" type="button" id="open-plan" data-open-plan hidden aria-label="خطة التدخل" data-icon="goals"></button><button class="icon-button" type="button" id="open-today" aria-label="تدريب اليوم" data-icon="star"></button><span id="lang-slot"></span><button class="icon-button" type="button" id="open-info" data-t-aria="info" data-icon="info"></button></div>
+ <div class="bar-end"><button class="icon-button" type="button" id="open-board" data-t-aria="board" data-icon="board"></button><button class="icon-button" type="button" id="open-report" hidden data-t-aria="report" data-icon="report"></button><button class="icon-button" type="button" id="open-plan" data-open-plan hidden aria-label="خطة التدخل" data-icon="goals"></button><button class="icon-button" type="button" id="open-today" aria-label="تدريب اليوم" data-icon="star"></button><span id="lang-slot"></span><button class="icon-button" type="button" id="open-info" data-t-aria="info" data-icon="info"></button></div>
 </header>
 
 <main class="map">
@@ -103,6 +103,6 @@
 <script defer src="assets/intervention.js"></script>
 <script defer src="assets/speech-sync.js" data-app="aural"></script>
 <script defer src="assets/speech-entry.js" data-app="aural"></script>
-<script defer src="assets/suite-footer.js" data-therapist="#therapist-lock" data-tools="#open-board,[data-open-plan],#open-report,[data-speech-sync]" data-card="#home-card" data-card-inside data-tabs='[{"label":"اليوم","icon":"star","go":"#open-today"},{"label":"الدروس","icon":"map","go":"#open-menu"},{"label":"الطفل","icon":"child","go":"#open-kids","keep":true,"parent":false}]'></script>
+<script defer src="assets/suite-footer.js" data-therapist="#therapist-lock" data-tools="[data-open-plan],#open-report,[data-speech-sync]" data-card="#home-card" data-card-inside data-tabs='[{"label":"اليوم","icon":"star","go":"#open-today"},{"label":"الدروس","icon":"map","go":"#open-menu"},{"label":"التقدّم","icon":"report","go":"#open-board"},{"label":"الطفل","icon":"child","go":"#open-kids","keep":true,"parent":false}]'></script>
 </body>
 </html>
