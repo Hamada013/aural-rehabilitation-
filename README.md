@@ -66,6 +66,7 @@ No emoji anywhere in the interface: icons are simple line drawings (`I.icon(name
 | 29 | الحكايات الخيالية (Fairy tales) | `lessons/29-tales/` |
 | 30 | سامي يركب المهر (Sami rides a pony) | `lessons/30-pony/` |
 | 31 | سامي يتسوّق (Sami goes shopping) | `lessons/31-shop/` |
+| 32 | سيران عند النهر (A picnic by the river) | `lessons/32-picnic/` |
 
 Each lesson folder holds `index.html`, `lesson.css`, `data.js` (all words, rounds and sound list), `art.js` (original SVG pictures), `game.js` and `cover.svg`. Pieces every lesson shares live in `assets/kit.js`: the therapist rating sheet, the book page flip, swipe, and the star burst.
 
@@ -238,6 +239,10 @@ A story lesson adapted (not translated) from a MED-EL reader: Sami, his toy rabb
 ### Lesson 31 · سامي يتسوّق
 
 A story lesson adapted (not translated) from a MED-EL reader: Sami and Mum shop at the butcher’s, the bakery, the greengrocer’s and the supermarket; an egg breaks; an ice cream at the end. Stations as lesson 30: story book, the shopping list (one / two / three in order), what happened, story order. Food pictures come from lesson 12 (`../12-food/art.js`).
+
+### Lesson 32 · سيران عند النهر
+
+A story lesson adapted (not translated) from a MED-EL reader: a Syrian «سيران» by the river with Sami, his sister Salma, Mum, Dad and Arnoob — stepping stones, the mat, the grill, tea, fishing, a water pistol, a ball and watermelon. Stations as lesson 30. Food pictures come from lesson 12.
 
 ## Recording list (PDF)
 

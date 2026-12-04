@@ -1,0 +1,88 @@
+Sounds for lesson 32-picnic · spoken: Syrian (written text in the app: standard Arabic)
+Record each Syrian line as sounds/sy/<number>.m4a (a girl line: <number>f.m4a); the English line goes in sounds/en/<number>.m4a. Missing files use the device voice until you add them.
+Columns: file, spoken line, English, use, written line.
+
+1.m4a	أهلين! اليوم رايحين سيران عالنهر.	Hello! Today we go on a picnic by the river.	(Start)	أهلاً! اليوم نذهب في سيران إلى النهر.
+2.m4a	اسمع منيح.	Listen carefully.	(Before each station)	اسمع جيداً.
+2f.m4a	اسمعي منيح.		(for a girl)	اسمعي جيداً.
+3.m4a	برافو!	Well done!	(Station done)	رائع!
+4.m4a	اسمع كمان مرة.	Listen again.	(After a wrong choice)	اسمع مرة أخرى.
+4f.m4a	اسمعي كمان مرة.		(for a girl)	اسمعي مرة أخرى.
+5.m4a	خلصنا! شاطر كتير.	All done! Great job.	(Lesson done)	انتهينا! عمل رائع.
+5f.m4a	خلصنا! شاطرة كتير.		(for a girl)	انتهينا! عمل رائع.
+6.m4a	يلا نقرا القصة.	Let’s read the story.	(The story · intro)	هيا نقرأ القصة.
+7.m4a	شو مناخد معنا؟	What do we take with us?	(Things · intro)	ماذا نأخذ معنا؟
+8.m4a	شو صار بالقصة؟	What happened in the story?	(What happened · intro)	ماذا حدث في القصة؟
+9.m4a	يلا نرتّب القصة.	Let’s put the story in order.	(Story order · intro)	هيا نرتّب القصة.
+10.m4a	وخلص السيران!	And the picnic is over!	(The story · the end)	وانتهى السيران!
+11.m4a	وصلت العيلة بالسيارة عالنهر. شو هالنهار المشمس!	The family drove to the river. What a sunny day!	(The story · page 1)	وصلت العائلة بالسيارة إلى النهر. يا له من يوم مشمس!
+12.m4a	كل واحد يحمل شي.	Everyone carries something.	(The story · page 1 (who said it, L2–3))	كلّ واحد يحمل شيئاً.
+13.m4a	بشو وصلوا عالنهر؟	How did they get to the river?	(The story · page 1 question (L3))	بماذا وصلوا إلى النهر؟
+14.m4a	بابا حامل السلّة، وسلمى عم تمشي عالحجار فوق المي.	Dad carries the basket, and Salma walks on the stones over the water.	(The story · page 2)	بابا يحمل السلّة، وسلمى تمشي على الحجارة فوق الماء.
+15.m4a	انتبهي يا سلمى!	Careful, Salma!	(The story · page 2 (who said it, L2–3))	انتبهي يا سلمى!
+16.m4a	شو حامل بابا؟	What is Dad carrying?	(The story · page 2 question (L3))	ماذا يحمل بابا؟
+17.m4a	فرشت ماما الحصيرة تحت الشجرة.	Mum spread the mat under the tree.	(The story · page 3)	فرشت ماما الحصيرة تحت الشجرة.
+18.m4a	هون في فيّ!	There’s shade here!	(The story · page 3 (who said it, L2–3))	هنا يوجد ظلّ!
+19.m4a	شو فرشت ماما تحت الشجرة؟	What did Mum spread under the tree?	(The story · page 3 question (L3))	ماذا فرشت ماما تحت الشجرة؟
+20.m4a	ولّع بابا المنقل وشوى اللحمة.	Dad lit the grill and grilled the meat.	(The story · page 4)	أشعل بابا المنقل وشوى اللحم.
+21.m4a	الأكل جاهز بعد شوي!	The food is nearly ready!	(The story · page 4 (who said it, L2–3))	الأكل جاهز بعد قليل!
+22.m4a	على شو شوى بابا اللحمة؟	What did Dad grill the meat on?	(The story · page 4 question (L3))	على ماذا شوى بابا اللحم؟
+23.m4a	ماما عم تصبّ الشاي من الإبريق.	Mum pours tea from the teapot.	(The story · page 5)	ماما تصبّ الشاي من الإبريق.
+24.m4a	مين بدّو شاي؟	Who wants tea?	(The story · page 5 (who said it, L2–3))	من يريد شاياً؟
+25.m4a	من وين صبّت ماما الشاي؟	What did Mum pour the tea from?	(The story · page 5 question (L3))	من أين صبّت ماما الشاي؟
+26.m4a	سامي عم يصيد بالشبكة بالنهر.	Sami fishes with the net in the river.	(The story · page 6)	سامي يصطاد بالشبكة في النهر.
+27.m4a	سمكة زغيرة!	A little fish!	(The story · page 6 (who said it, L2–3))	سمكة صغيرة!
+28.m4a	بشو عم يصيد سامي؟	What is Sami fishing with?	(The story · page 6 question (L3))	بماذا يصطاد سامي؟
+29.m4a	رشّ سامي بابا بفرد المي. طشّ!	Sami squirted Dad with the water pistol. Splash!	(The story · page 7)	رشّ سامي بابا بمسدّس الماء. طشّ!
+30.m4a	آخ! المي باردة!	Ah! The water is cold!	(The story · page 7 (who said it, L2–3))	آه! الماء بارد!
+31.m4a	بشو رشّ سامي بابا؟	What did Sami squirt Dad with?	(The story · page 7 question (L3))	بماذا رشّ سامي بابا؟
+32.m4a	لعب سامي وسلمى بالطابة.	Sami and Salma played with the ball.	(The story · page 8)	لعب سامي وسلمى بالكرة.
+33.m4a	زتّ الطابة لإلي!	Throw the ball to me!	(The story · page 8 (who said it, L2–3))	ارمِ الكرة إليّ!
+34.m4a	بشو لعب سامي وسلمى؟	What did Sami and Salma play with?	(The story · page 8 question (L3))	بماذا لعب سامي وسلمى؟
+35.m4a	قطّع بابا البطيخة. شو طيبة!	Dad cut the watermelon. How sweet!	(The story · page 9)	قطع بابا البطيخة. ما أحلاها!
+36.m4a	وأنا بدّي شقفة!	I want a piece too!	(The story · page 9 (who said it, L2–3))	أريد قطعة أنا أيضاً!
+37.m4a	شو قطّع بابا؟	What did Dad cut?	(The story · page 9 question (L3))	ماذا قطع بابا؟
+38.m4a	طوت ماما الحصيرة، ورجعوا عالبيت.	Mum folded the mat, and they went home.	(The story · page 10)	طوت ماما الحصيرة، ورجعوا إلى البيت.
+39.m4a	بدّي سيران كل يوم!	I want a picnic every day!	(The story · page 10 (who said it, L2–3))	أريد سيراناً كلّ يوم!
+40.m4a	شو طوت ماما؟	What did Mum fold?	(The story · page 10 question (L3))	ماذا طوت ماما؟
+41.m4a	العيلة عم توصل عالنهر.	The family gets to the river.	(What happened / story order)	العائلة تصل إلى النهر.
+42.m4a	سلمى عم تقطع النهر.	Salma crosses the river.	(What happened / story order)	سلمى تقطع النهر.
+43.m4a	ماما عم تفرش الحصيرة.	Mum spreads the mat.	(What happened / story order)	ماما تفرش الحصيرة.
+44.m4a	بابا عم يشوي عالمنقل.	Dad grills on the grill.	(What happened / story order)	بابا يشوي على المنقل.
+45.m4a	ماما عم تصبّ الشاي.	Mum pours the tea.	(What happened / story order)	ماما تصبّ الشاي.
+46.m4a	سامي عم يصيد سمكة.	Sami catches a fish.	(What happened / story order)	سامي يصطاد سمكة.
+47.m4a	سامي عم يرشّ بابا بالمي.	Sami squirts Dad with water.	(What happened / story order)	سامي يرشّ بابا بالماء.
+48.m4a	سامي وسلمى عم يلعبوا بالطابة.	Sami and Salma play ball.	(What happened / story order)	سامي وسلمى يلعبان بالكرة.
+49.m4a	كلّن عم ياكلوا بطيخ.	Everyone eats watermelon.	(What happened / story order)	الجميع يأكلون البطيخ.
+50.m4a	رجعوا عالبيت.	They went home.	(What happened / story order)	رجعوا إلى البيت.
+51.m4a	بعد ما وصلوا عالنهر… شو صار؟	After they reached the river… what happened?	(What happened · L3 (what next))	بعدما وصلوا إلى النهر… ماذا حدث؟
+52.m4a	بعد ما قطعت سلمى النهر… شو صار؟	After Salma crossed the river… what happened?	(What happened · L3 (what next))	بعدما قطعت سلمى النهر… ماذا حدث؟
+53.m4a	بعد ما فرشت ماما الحصيرة… شو صار؟	After Mum spread the mat… what happened?	(What happened · L3 (what next))	بعدما فرشت ماما الحصيرة… ماذا حدث؟
+54.m4a	بعد ما شوى بابا اللحمة… شو صار؟	After Dad grilled the meat… what happened?	(What happened · L3 (what next))	بعدما شوى بابا اللحم… ماذا حدث؟
+55.m4a	بعد ما صبّت ماما الشاي… شو صار؟	After Mum poured the tea… what happened?	(What happened · L3 (what next))	بعدما صبّت ماما الشاي… ماذا حدث؟
+56.m4a	بعد ما صاد سامي السمكة… شو صار؟	After Sami caught the fish… what happened?	(What happened · L3 (what next))	بعدما اصطاد سامي السمكة… ماذا حدث؟
+57.m4a	بعد ما رشّ سامي بابا… شو صار؟	After Sami squirted Dad… what happened?	(What happened · L3 (what next))	بعدما رشّ سامي بابا… ماذا حدث؟
+58.m4a	بعد ما لعبوا بالطابة… شو صار؟	After they played ball… what happened?	(What happened · L3 (what next))	بعدما لعبا بالكرة… ماذا حدث؟
+59.m4a	بعد ما أكلوا البطيخ… شو صار؟	After they ate the watermelon… what happened?	(What happened · L3 (what next))	بعدما أكلوا البطيخ… ماذا حدث؟
+60.m4a	مناخد معنا… البطيخة.	We take… the watermelon.	(Things · L1)	نأخذ معنا… البطيخة.
+61.m4a	مناخد معنا… الحصيرة.	We take… the mat.	(Things · L1)	نأخذ معنا… الحصيرة.
+62.m4a	مناخد معنا… المنقل.	We take… the grill.	(Things · L1)	نأخذ معنا… المنقل.
+63.m4a	مناخد معنا… الطابة.	We take… the ball.	(Things · L1)	نأخذ معنا… الكرة.
+64.m4a	مناخد معنا… الشبكة.	We take… the net.	(Things · L1)	نأخذ معنا… الشبكة.
+65.m4a	مناخد معنا… الإبريق.	We take… the teapot.	(Things · L1)	نأخذ معنا… الإبريق.
+66.m4a	مناخد الطابة والشبكة.	We take the ball and the net.	(Things · L2 (two))	نأخذ الكرة والشبكة.
+67.m4a	مناخد الحصيرة والإبريق.	We take the mat and the teapot.	(Things · L2 (two))	نأخذ الحصيرة والإبريق.
+68.m4a	مناخد المنقل والبطيخة.	We take the grill and the watermelon.	(Things · L2 (two))	نأخذ المنقل والبطيخة.
+69.m4a	مناخد الشبكة والحصيرة.	We take the net and the mat.	(Things · L2 (two))	نأخذ الشبكة والحصيرة.
+70.m4a	مناخد الإبريق والطابة.	We take the teapot and the ball.	(Things · L2 (two))	نأخذ الإبريق والكرة.
+71.m4a	مناخد البطيخة والمنقل.	We take the watermelon and the grill.	(Things · L2 (two))	نأخذ البطيخة والمنقل.
+72.m4a	حطّ الحصيرة، وبعدين الإبريق، وبعدين البطيخة بالسيارة.	Put the mat, then the teapot, then the watermelon in the car.	(Things · L3 (three in order))	ضع الحصيرة، ثم الإبريق، ثم البطيخة في السيارة.
+72f.m4a	حطّي الحصيرة، وبعدين الإبريق، وبعدين البطيخة بالسيارة.		(for a girl)	ضعي الحصيرة، ثم الإبريق، ثم البطيخة في السيارة.
+73.m4a	حطّ الطابة، وبعدين المنقل، وبعدين الشبكة بالسيارة.	Put the ball, then the grill, then the net in the car.	(Things · L3 (three in order))	ضع الكرة، ثم المنقل، ثم الشبكة في السيارة.
+73f.m4a	حطّي الطابة، وبعدين المنقل، وبعدين الشبكة بالسيارة.		(for a girl)	ضعي الكرة، ثم المنقل، ثم الشبكة في السيارة.
+74.m4a	حطّ البطيخة، وبعدين الشبكة، وبعدين الحصيرة بالسيارة.	Put the watermelon, then the net, then the mat in the car.	(Things · L3 (three in order))	ضع البطيخة، ثم الشبكة، ثم الحصيرة في السيارة.
+74f.m4a	حطّي البطيخة، وبعدين الشبكة، وبعدين الحصيرة بالسيارة.		(for a girl)	ضعي البطيخة، ثم الشبكة، ثم الحصيرة في السيارة.
+75.m4a	حطّ الإبريق، وبعدين الطابة، وبعدين المنقل بالسيارة.	Put the teapot, then the ball, then the grill in the car.	(Things · L3 (three in order))	ضع الإبريق، ثم الكرة، ثم المنقل في السيارة.
+75f.m4a	حطّي الإبريق، وبعدين الطابة، وبعدين المنقل بالسيارة.		(for a girl)	ضعي الإبريق، ثم الكرة، ثم المنقل في السيارة.
+76.m4a	حطّ الشبكة، وبعدين الحصيرة، وبعدين الطابة بالسيارة.	Put the net, then the mat, then the ball in the car.	(Things · L3 (three in order))	ضع الشبكة، ثم الحصيرة، ثم الكرة في السيارة.
+76f.m4a	حطّي الشبكة، وبعدين الحصيرة، وبعدين الطابة بالسيارة.		(for a girl)	ضعي الشبكة، ثم الحصيرة، ثم الكرة في السيارة.
