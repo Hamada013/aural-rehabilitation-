@@ -1,6 +1,6 @@
 /* Offline shell: the home page and every lesson's files. Bump VERSION when any of them change.
    Recorded sounds are cached the first time they play (they are added later, so they are not listed here). */
-const VERSION='lessons-52',PREFIX='aural:'+new URL(self.registration.scope).pathname+':',CACHE=PREFIX+VERSION;
+const VERSION='lessons-53',PREFIX='aural:'+new URL(self.registration.scope).pathname+':',CACHE=PREFIX+VERSION;
 const SHELL=['./','index.html','manifest.webmanifest','assets/styles.css','assets/app.js','assets/i18n.js','assets/lessons.js','assets/store.js','assets/accounts.js','assets/flow-ui.css','assets/suite-footer.js','assets/intervention.js','assets/intervention.css','assets/suite-footer.css','assets/speech-entry.js','assets/speech-sync.js','assets/intervention-goals.js','assets/parent-gate.js','assets/parent-gate.css','assets/jspdf.umd.min.js','assets/kit.js','assets/girl-lines.js','assets/dialects/sy.js','assets/fonts.css','assets/fonts/baloo-bhaijaan-2-arabic.woff2','assets/fonts/baloo-bhaijaan-2-latin.woff2','icons/logo.svg','icons/icon-192.png','icons/icon-512.png','icons/maskable-512.png','icons/apple-180.png',
  'lessons/04-my-house/index.html','lessons/04-my-house/lesson.css','lessons/04-my-house/data.js','lessons/04-my-house/art.js','lessons/04-my-house/game.js','lessons/04-my-house/cover.svg','lessons/04-my-house/guides.js',
  'lessons/05-my-kitchen/index.html','lessons/05-my-kitchen/lesson.css','lessons/05-my-kitchen/data.js','lessons/05-my-kitchen/art.js','lessons/05-my-kitchen/game.js','lessons/05-my-kitchen/cover.svg','lessons/05-my-kitchen/guides.js',
@@ -28,7 +28,8 @@ const SHELL=['./','index.html','manifest.webmanifest','assets/styles.css','asset
  'lessons/26-fire/index.html','lessons/26-fire/lesson.css','lessons/26-fire/data.js','lessons/26-fire/art.js','lessons/26-fire/game.js','lessons/26-fire/guides.js','lessons/26-fire/cover.svg',
  'lessons/27-family/index.html','lessons/27-family/lesson.css','lessons/27-family/data.js','lessons/27-family/art.js','lessons/27-family/game.js','lessons/27-family/guides.js','lessons/27-family/cover.svg',
  'lessons/28-hobbies/index.html','lessons/28-hobbies/lesson.css','lessons/28-hobbies/data.js','lessons/28-hobbies/art.js','lessons/28-hobbies/game.js','lessons/28-hobbies/guides.js','lessons/28-hobbies/cover.svg',
- 'lessons/29-tales/index.html','lessons/29-tales/lesson.css','lessons/29-tales/data.js','lessons/29-tales/art.js','lessons/29-tales/game.js','lessons/29-tales/guides.js','lessons/29-tales/cover.svg'];
+ 'lessons/29-tales/index.html','lessons/29-tales/lesson.css','lessons/29-tales/data.js','lessons/29-tales/art.js','lessons/29-tales/game.js','lessons/29-tales/guides.js','lessons/29-tales/cover.svg',
+ 'lessons/30-pony/index.html','lessons/30-pony/lesson.css','lessons/30-pony/data.js','lessons/30-pony/art.js','lessons/30-pony/game.js','lessons/30-pony/guides.js','lessons/30-pony/cover.svg'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(SHELL.map(f=>new Request(f,{cache:'reload'})))).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil((async()=>{for(const k of await caches.keys())if(k.startsWith(PREFIX)&&k!==CACHE)await caches.delete(k);await self.clients.claim();})()));
 // Network first, so a new lesson appears as soon as it is published; the cache covers offline use.

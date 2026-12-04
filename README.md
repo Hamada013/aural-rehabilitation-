@@ -64,6 +64,7 @@ No emoji anywhere in the interface: icons are simple line drawings (`I.icon(name
 | 27 | عائلتي (My family) | `lessons/27-family/` |
 | 28 | هواياتنا (Our hobbies) | `lessons/28-hobbies/` |
 | 29 | الحكايات الخيالية (Fairy tales) | `lessons/29-tales/` |
+| 30 | سامي يركب المهر (Sami rides a pony) | `lessons/30-pony/` |
 
 Each lesson folder holds `index.html`, `lesson.css`, `data.js` (all words, rounds and sound list), `art.js` (original SVG pictures), `game.js` and `cover.svg`. Pieces every lesson shares live in `assets/kit.js`: the therapist rating sheet, the book page flip, swipe, and the star burst.
 
@@ -228,6 +229,10 @@ Animals are drawn in layers, so parts come off and go back on. 1 the wheel: card
 ### Lesson 29 · الحكايات الخيالية
 
 1 build a castle (shape / + colour / + left or right), 2 the magic cube (one / who + animal / + place), 3 what are they doing (verb / who + verb / + animal), 4 our tale book (where / who + where / who + feeling + where). Uses the horse, fox and mouse from lesson 8 (`../08-animals/art.js`).
+
+### Lesson 30 · سامي يركب المهر
+
+A story lesson adapted (not translated) from a MED-EL reader: Sami, his toy rabbit Arnoob and the cat Bisbous at a riding club. 1 the story book (key word / who said it / a question), 2 what Sami needs (one / two / three in order), 3 what happened (one event / two events / what next), 4 story order (2 / 3 / 4 events).
 
 ## Recording list (PDF)
 

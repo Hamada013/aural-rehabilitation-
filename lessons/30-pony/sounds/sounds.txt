@@ -1,0 +1,88 @@
+Sounds for lesson 30-pony · spoken: Syrian (written text in the app: standard Arabic)
+Record each Syrian line as sounds/sy/<number>.m4a (a girl line: <number>f.m4a); the English line goes in sounds/en/<number>.m4a. Missing files use the device voice until you add them.
+Columns: file, spoken line, English, use, written line.
+
+1.m4a	أهلين! اليوم رح نقرا قصة سامي والمهر.	Hello! Today we read the story of Sami and the pony.	(Start)	أهلاً! اليوم سنقرأ قصة سامي والمهر.
+2.m4a	اسمع منيح.	Listen carefully.	(Before each station)	اسمع جيداً.
+2f.m4a	اسمعي منيح.		(for a girl)	اسمعي جيداً.
+3.m4a	برافو!	Well done!	(Station done)	رائع!
+4.m4a	اسمع كمان مرة.	Listen again.	(After a wrong choice)	اسمع مرة أخرى.
+4f.m4a	اسمعي كمان مرة.		(for a girl)	اسمعي مرة أخرى.
+5.m4a	خلصنا! شاطر كتير.	All done! Great job.	(Lesson done)	انتهينا! عمل رائع.
+5f.m4a	خلصنا! شاطرة كتير.		(for a girl)	انتهينا! عمل رائع.
+6.m4a	يلا نقرا القصة.	Let’s read the story.	(The story · intro)	هيا نقرأ القصة.
+7.m4a	شو بدّو سامي؟	What does Sami need?	(What Sami needs · intro)	ماذا يحتاج سامي؟
+8.m4a	شو صار بالقصة؟	What happened in the story?	(What happened · intro)	ماذا حدث في القصة؟
+9.m4a	يلا نرتّب القصة.	Let’s put the story in order.	(Story order · intro)	هيا نرتّب القصة.
+10.m4a	وخلصت القصة!	And that is the end of the story!	(The story · the end)	وانتهت القصة!
+11.m4a	هاد سامي. وهاد أرنوب، أرنبه الزغير.	This is Sami. And this is Arnoob, his little rabbit.	(The story · page 1)	هذا سامي. وهذا أرنوب، أرنبه الصغير.
+12.m4a	يلا نروح نشوف المهر!	Let’s go and see the pony!	(The story · page 1 (who said it, L2–3))	هيا نذهب لنرى المهر!
+13.m4a	مين رفيق سامي الزغير؟	Who is Sami’s little friend?	(The story · page 1 question (L3))	من صديق سامي الصغير؟
+14.m4a	ركب سامي بالسيارة مع بابا. بررررم!	Sami got in the car with Dad. Brrrm!	(The story · page 2)	ركب سامي السيارة مع بابا. برررم!
+15.m4a	اربط الحزام يا سامي.	Buckle up, Sami.	(The story · page 2 (who said it, L2–3))	اربط الحزام يا سامي.
+16.m4a	بشو راحوا لعند المهر؟	How did they go to the pony?	(The story · page 2 question (L3))	بماذا ذهبوا إلى المهر؟
+17.m4a	وصلوا عنادي الخيل. لبس سامي الخوذة.	They reached the riding club. Sami put on the helmet.	(The story · page 3)	وصلوا إلى نادي الخيل. لبس سامي الخوذة.
+18.m4a	آخ! لا تشدّلي دينتي!	Ouch! Don’t pull my ear!	(The story · page 3 (who said it, L2–3))	آي! لا تشدّ أذني!
+19.m4a	شو لبس سامي على راسه؟	What did Sami put on his head?	(The story · page 3 question (L3))	ماذا لبس سامي على رأسه؟
+20.m4a	سامي عم يمشّط المهر بالفرشاية.	Sami brushes the pony with the brush.	(The story · page 4)	سامي يمشّط المهر بالفرشاة.
+21.m4a	مياو! أنا عم اتفرّج.	Miaow! I’m watching.	(The story · page 4 (who said it, L2–3))	مياو! أنا أتفرّج.
+22.m4a	بشو عم يمشّط سامي المهر؟	What does Sami brush the pony with?	(The story · page 4 question (L3))	بماذا يمشّط سامي المهر؟
+23.m4a	المهر جاهز. إلو دنب طويل وأربع إجرين.	The pony is ready. It has a long tail and four legs.	(The story · page 5)	المهر جاهز. له ذيل طويل وأربع أرجل.
+24.m4a	هِيييه!	Neigh!	(The story · page 5 (who said it, L2–3))	هِيييه!
+25.m4a	مين إلو دنب طويل؟	Who has a long tail?	(The story · page 5 question (L3))	من له ذيل طويل؟
+26.m4a	قعد سامي عالسرج وركب المهر.	Sami sat on the saddle and rode the pony.	(The story · page 6)	جلس سامي على السرج وركب المهر.
+27.m4a	امسك منيح!	Hold on tight!	(The story · page 6 (who said it, L2–3))	امسك جيداً!
+28.m4a	وين قعد سامي؟	Where did Sami sit?	(The story · page 6 question (L3))	أين جلس سامي؟
+29.m4a	عطى سامي المهر جزرة. قرط قرط!	Sami gave the pony a carrot. Crunch crunch!	(The story · page 7)	أعطى سامي المهر جزرة. قرط قرط!
+30.m4a	إجا دوري إركب!	My turn to ride!	(The story · page 7 (who said it, L2–3))	جاء دوري لأركب!
+31.m4a	شو أكل المهر؟	What did the pony eat?	(The story · page 7 question (L3))	ماذا أكل المهر؟
+32.m4a	تخبّى أرنوب بالتبن.	Arnoob hid in the hay.	(The story · page 8)	اختبأ أرنوب في القشّ.
+33.m4a	وينك يا أرنوب؟	Where are you, Arnoob?	(The story · page 8 (who said it, L2–3))	أين أنت يا أرنوب؟
+34.m4a	وين تخبّى أرنوب؟	Where did Arnoob hide?	(The story · page 8 question (L3))	أين اختبأ أرنوب؟
+35.m4a	ركب سامي الحصان الكبير مع بابا. طق طق!	Sami rode the big horse with Dad. Clip clop!	(The story · page 9)	ركب سامي الحصان الكبير مع بابا. طق طق!
+36.m4a	الحصان أكبر من المهر!	The horse is bigger than the pony!	(The story · page 9 (who said it, L2–3))	الحصان أكبر من المهر!
+37.m4a	على شو ركب سامي مع بابا؟	What did Sami ride with Dad?	(The story · page 9 question (L3))	على ماذا ركب سامي مع بابا؟
+38.m4a	رجعوا بالسيارة عالبيت. مع السلامة يا مهر!	They drove home. Bye-bye, pony!	(The story · page 10)	رجعوا بالسيارة إلى البيت. مع السلامة يا مهر!
+39.m4a	كان يوم حلو كتير.	It was a lovely day.	(The story · page 10 (who said it, L2–3))	كان يوماً جميلاً.
+40.m4a	لمين قالوا مع السلامة؟	Who did they say bye-bye to?	(The story · page 10 question (L3))	لمن قالوا: مع السلامة؟
+41.m4a	سامي عم يلوّح بإيده.	Sami waves.	(What happened / story order)	سامي يلوّح بيده.
+42.m4a	سامي بالسيارة.	Sami is in the car.	(What happened / story order)	سامي في السيارة.
+43.m4a	بابا عم يقول مرحبا.	Dad says hello.	(What happened / story order)	بابا يقول: مرحباً.
+44.m4a	سامي عم يمشّط المهر.	Sami brushes the pony.	(What happened / story order)	سامي يمشّط المهر.
+45.m4a	المهر جاهز.	The pony is ready.	(What happened / story order)	المهر جاهز.
+46.m4a	سامي راكب عالمهر.	Sami rides the pony.	(What happened / story order)	سامي يركب المهر.
+47.m4a	المهر عم ياكل جزرة.	The pony eats a carrot.	(What happened / story order)	المهر يأكل جزرة.
+48.m4a	أرنوب بالتبن.	Arnoob is in the hay.	(What happened / story order)	أرنوب في القشّ.
+49.m4a	سامي وبابا عالحصان.	Sami and Dad are on the horse.	(What happened / story order)	سامي وبابا على الحصان.
+50.m4a	رجعوا عالبيت.	They went home.	(What happened / story order)	رجعوا إلى البيت.
+51.m4a	بعد ما لوّح سامي… شو صار؟	After Sami waved… what happened?	(What happened · L3 (what next))	بعدما لوّح سامي… ماذا حدث؟
+52.m4a	بعد ما ركبوا بالسيارة… شو صار؟	After they got in the car… what happened?	(What happened · L3 (what next))	بعدما ركبوا السيارة… ماذا حدث؟
+53.m4a	بعد ما وصلوا عالنادي… شو صار؟	After they reached the club… what happened?	(What happened · L3 (what next))	بعدما وصلوا إلى النادي… ماذا حدث؟
+54.m4a	بعد ما مشّط سامي المهر… شو صار؟	After Sami brushed the pony… what happened?	(What happened · L3 (what next))	بعدما مشّط سامي المهر… ماذا حدث؟
+55.m4a	بعد ما جهز المهر… شو صار؟	After the pony was ready… what happened?	(What happened · L3 (what next))	بعدما جهز المهر… ماذا حدث؟
+56.m4a	بعد ما ركب سامي المهر… شو صار؟	After Sami rode the pony… what happened?	(What happened · L3 (what next))	بعدما ركب سامي المهر… ماذا حدث؟
+57.m4a	بعد ما أكل المهر الجزرة… شو صار؟	After the pony ate the carrot… what happened?	(What happened · L3 (what next))	بعدما أكل المهر الجزرة… ماذا حدث؟
+58.m4a	بعد ما تخبّى أرنوب… شو صار؟	After Arnoob hid… what happened?	(What happened · L3 (what next))	بعدما اختبأ أرنوب… ماذا حدث؟
+59.m4a	بعد ما ركبوا الحصان الكبير… شو صار؟	After they rode the big horse… what happened?	(What happened · L3 (what next))	بعدما ركبوا الحصان الكبير… ماذا حدث؟
+60.m4a	سامي بدّو… الجزرة.	Sami needs… the carrot.	(What Sami needs · L1)	سامي يحتاج… الجزرة.
+61.m4a	سامي بدّو… الفرشاية.	Sami needs… the brush.	(What Sami needs · L1)	سامي يحتاج… الفرشاة.
+62.m4a	سامي بدّو… التبن.	Sami needs… the hay.	(What Sami needs · L1)	سامي يحتاج… القشّ.
+63.m4a	سامي بدّو… الخوذة.	Sami needs… the helmet.	(What Sami needs · L1)	سامي يحتاج… الخوذة.
+64.m4a	سامي بدّو… السرج.	Sami needs… the saddle.	(What Sami needs · L1)	سامي يحتاج… السرج.
+65.m4a	سامي بدّو… السيارة.	Sami needs… the car.	(What Sami needs · L1)	سامي يحتاج… السيارة.
+66.m4a	سامي بدّو الخوذة والفرشاية.	Sami needs the helmet and the brush.	(What Sami needs · L2 (two))	سامي يحتاج الخوذة والفرشاة.
+67.m4a	سامي بدّو الجزرة والتبن.	Sami needs the carrot and the hay.	(What Sami needs · L2 (two))	سامي يحتاج الجزرة والقشّ.
+68.m4a	سامي بدّو السرج والخوذة.	Sami needs the saddle and the helmet.	(What Sami needs · L2 (two))	سامي يحتاج السرج والخوذة.
+69.m4a	سامي بدّو الفرشاية والجزرة.	Sami needs the brush and the carrot.	(What Sami needs · L2 (two))	سامي يحتاج الفرشاة والجزرة.
+70.m4a	سامي بدّو التبن والسرج.	Sami needs the hay and the saddle.	(What Sami needs · L2 (two))	سامي يحتاج القشّ والسرج.
+71.m4a	سامي بدّو السيارة والخوذة.	Sami needs the car and the helmet.	(What Sami needs · L2 (two))	سامي يحتاج السيارة والخوذة.
+72.m4a	جيب الخوذة، وبعدين السرج، وبعدين الجزرة.	Bring the helmet, then the saddle, then the carrot.	(What Sami needs · L3 (three in order))	هات الخوذة، ثم السرج، ثم الجزرة.
+72f.m4a	جيبي الخوذة، وبعدين السرج، وبعدين الجزرة.		(for a girl)	هاتي الخوذة، ثم السرج، ثم الجزرة.
+73.m4a	جيب الفرشاية، وبعدين التبن، وبعدين السيارة.	Bring the brush, then the hay, then the car.	(What Sami needs · L3 (three in order))	هات الفرشاة، ثم القشّ، ثم السيارة.
+73f.m4a	جيبي الفرشاية، وبعدين التبن، وبعدين السيارة.		(for a girl)	هاتي الفرشاة، ثم القشّ، ثم السيارة.
+74.m4a	جيب الجزرة، وبعدين الخوذة، وبعدين الفرشاية.	Bring the carrot, then the helmet, then the brush.	(What Sami needs · L3 (three in order))	هات الجزرة، ثم الخوذة، ثم الفرشاة.
+74f.m4a	جيبي الجزرة، وبعدين الخوذة، وبعدين الفرشاية.		(for a girl)	هاتي الجزرة، ثم الخوذة، ثم الفرشاة.
+75.m4a	جيب السرج، وبعدين السيارة، وبعدين التبن.	Bring the saddle, then the car, then the hay.	(What Sami needs · L3 (three in order))	هات السرج، ثم السيارة، ثم القشّ.
+75f.m4a	جيبي السرج، وبعدين السيارة، وبعدين التبن.		(for a girl)	هاتي السرج، ثم السيارة، ثم القشّ.
+76.m4a	جيب التبن، وبعدين الفرشاية، وبعدين الخوذة.	Bring the hay, then the brush, then the helmet.	(What Sami needs · L3 (three in order))	هات القشّ، ثم الفرشاة، ثم الخوذة.
+76f.m4a	جيبي التبن، وبعدين الفرشاية، وبعدين الخوذة.		(for a girl)	هاتي القشّ، ثم الفرشاة، ثم الخوذة.
