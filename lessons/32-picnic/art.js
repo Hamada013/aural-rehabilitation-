@@ -100,14 +100,14 @@ const SC={
  rug:out()+tree(108,8,1)+put(OB.rug,20,46,.8)+put(body('mum','out'),14,8,.66)+put(body('sami','wave'),84,20,.56),
  grill:out()+sun+put(OB.grill,70,34,.9)+put(body('dad','out'),18,2,.72),
  tea:out()+put(OB.rug,14,44,.9)+put(OB.teapot,70,50,.5)+el(56,84,6,4,'#fffdf7')+el(108,84,6,4,'#fffdf7')+put(body('mum','out'),106,2,.66),
- net:out()+sun+river(64)+put(body('sami','out'),10,2,.66)+put(OB.net,40,30,.9)+F('fish',104,80,22),
+ net:out()+sun+river(64)+put(body('sami','out'),10,2,.66)+put(OB.net,40,30,.9)+put(p('M4 14q14-14 30 0-16 14-30 0z','#f08a3c')+p('M32 14l10-8v16z','#f08a3c')+eye(12,12,2)+ln('M8 10q4-4 10-4',1.600,'#fff','opacity=".6"'),100,78,.9),
  gun:out()+sun+put(body('sami','out'),10,12,.62)+put(OB.gun,30,48,.42)+ln('M64 66q30-30 52-14',3,'#4f9bd9','stroke-dasharray="6 5"')+put(body('dad','up'),104,10,.66),
  ball:out()+sun+put(body('sami','up'),14,10,.62)+put(body('salma','up'),108,14,.56)+put(OB.ball,64,4,.4)+ln('M60 30q20-20 40 0',2,'#9aa7b2','stroke-dasharray="4 4"'),
  melon:out()+put(OB.rug,24,46,.9)+F('watermelon',62,60,36)+put(body('dad','out'),8,4,.64)+put(body('salma','out'),112,18,.52)+put(RAB(.5),96,62),
  home:out('#fbd9a8')+el(30,20,12,12,'#f08a3c')+put(CAR('#e5646e',.8),74,36)+put(body('mum','out'),14,6,.66)+put(OB.rug,30,40,.4)
 };
 const page=id=>scene(SC[id]);
-const who=id=>HEAD[id]?svg(id==='sami'||id==='salma'?'-6 -18 64 120':'-6 -22 72 144',body(id,'wave'),'who-art'):obj(id==='rabbit'?'rabbit':id);
+const who=id=>HEAD[id]?svg(id==='sami'?'6 -6 44 66':'4 -8 56 80',body(id,'wave'),'who-art'):obj(id==='rabbit'?'rabbit':id);
 OB.rabbit=put(RAB(1.3),8,0);
 const hero=()=>svg('0 0 300 250',`<rect width="300" height="250" rx="28" fill="#cdeefa"/><path d="M0 150h300v72q0 28-28 28H28Q0 250 0 222z" fill="#8fd19e"/>`+put(OB.rug,90,140,1.8)+put(body('sami','wave'),30,30,1.3)+F('watermelon',140,130,70)+put(OB.teapot,210,140,.9),'picnic-hero');
 const UI={

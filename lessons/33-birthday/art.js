@@ -81,17 +81,17 @@ const KIT=(s=1)=>`<g transform="scale(${s})">`+ln('M50 46q14-2 14-18',6)+ln('M50
 const BAL=(c,x,y,s=1)=>put(ln('M20 46q-4 12 2 24',1.600)+el(20,24,16,20,c)+p('M17 44h6l-3 4z',c)+ln('M12 14q4-6 10-6',2,'#fff','opacity=".6"'),x,y,s);
 const CANDLE=(x,y,s=1)=>put(p('M14 30h12v40H14z','#7cc4e6')+ln('M14 40l12-6M14 52l12-6M14 64l12-6',2,'#fffdf7')+ln('M20 30v-6',1.600)+p('M20 8q8 10 0 16-8-6 0-16z','#f6c94c'),x,y,s);
 const OB={
- cake:F('cake',0,0,80),balloon:BAL('#e5646e',20,4,1),candle:CANDLE(20,2,1),
+ cake:el(40,74,30,3,K,'opacity=".1"')+p('M8 46h64v26H8z','#f2a7b8')+p('M18 26h44v20H18z','#fffdf7')+p('M18 26h44v6q-4 6-8 0-4 6-8 0-4 6-8 0-4 6-8 0-4 6-8 0-4 6-4 0z','#e5646e')+p('M8 46h64v6q-6 6-10 0-6 6-11 0-6 6-11 0-6 6-11 0-6 6-11 0-6 6-11 0z','#fffdf7')+ln('M14 64h52',2.400,'#fffdf7')+el(40,22,4,4,'#e5646e'),balloon:BAL('#e5646e',20,4,1),candle:CANDLE(20,2,1),
  gift:p('M12 34h56v38H12z','#4f9bd9')+p('M8 24h64v12H8z','#7cc4e6')+p('M34 24h12v48H34z','#f6c94c')+ln('M40 24q-16-18-20-4 4 6 20 4M40 24q16-18 20-4-4 6-20 4',2.400),
  hat:p('M40 6L64 70H16z','#f2a7b8')+ln('M30 34l18 8M24 52l28 10',3,'#f6c94c')+el(40,6,6,6,'#f6c94c')+el(40,72,26,4,'#e5646e'),
- card:p('M10 16h60v50H10z','#fffdf7')+p('M10 16l30 24 30-24','none')+ln('M10 16l30 24 30-24',2.600)+el(40,52,8,7,'#e5646e'),
+ card:el(40,74,28,3,K,'opacity=".1"')+p('M40 12L12 18l4 54 24-4z','#7cc4e6')+p('M40 12l28 6-4 54-24-4z','#fffdf7')+p('M52 36q4-6 8 0t-8 14q-12-8-8-14t8 0z','#e5646e')+ln('M48 56h12',2,'#9aa7b2'),
  kitten:put(KIT(1.3),4,2),rabbit:put(RAB(1.3),8,0)
 };
 const obj=id=>svg('-2 -2 84 84',OB[id],'obj-art');
 const scene=b=>svg('0 0 160 110',b,'scene-art');
 const room=(wall='#fde9f0',floor='#e9d7bd')=>`<rect width="160" height="110" rx="12" fill="${wall}"/><path d="M0 92h160v6q0 12-12 12H12Q0 110 0 98z" fill="${floor}"/>`+ln('M8 10q20 10 36 0t36 0 36 0 36 0',1.600)+[16,52,88,124].map((x,i)=>`<path d="M${x} 13l6 10 6-8z" fill="${['#e5646e','#f6c94c','#6cc08b','#4f9bd9'][i]}" stroke="${K}" stroke-width="1.400"/>`).join('');
 const table=(x=40,w=80)=>p(`M${x} 70h${w}v6H${x}z`,'#a87b5a')+ln(`M${x+8} 76v18M${x+w-8} 76v18`,4,'#8a5a3b');
-const bigCake=(x,y,s,lit=true)=>put(F('cake',0,0,80)+[22,31,40,49,58].map(c=>p(`M${c-2} 22h4v12h-4z`,'#7cc4e6')+(lit?p(`M${c} 12q4 5 0 9-4-4 0-9z`,'#f6c94c'):'')).join(''),x,y,s);
+const bigCake=(x,y,s,lit=true)=>put(OB.cake+(lit?[22,31,40,49,58].map(c=>p(`M${c-2} 14h4v12h-4z`,'#7cc4e6')+p(`M${c} 4q4 5 0 9-4-4 0-9z`,'#f6c94c')).join(''):''),x,y,s);
 const SC={
  balloons:room()+BAL('#e5646e',96,26,.9)+BAL('#4f9bd9',116,20,.9)+BAL('#f6c94c',134,30,.8)+put(body('mum','up'),30,6,.72),
  cake:room('#fdf3e3')+table(30,100)+bigCake(58,30,.55,false)+put(body('mum','out'),2,14,.66)+put(body('granny','out'),118,14,.66),
@@ -99,13 +99,13 @@ const SC={
  gift:room()+put(body('laila','out'),18,16,.62)+put(OB.gift,48,52,.5)+put(body('sami','up'),104,18,.6),
  candles:room('#fdf3e3')+table(30,100)+bigCake(54,22,.65)+put(body('dad','out'),112,10,.66),
  song:room()+table(40,80)+bigCake(58,26,.55)+put(body('granny','up'),4,10,.64)+put(body('laila','up'),118,24,.52)+ln('M60 16q4-6 8 0v-10M88 14q4-6 8 0v-10',2)+el(60,17,3,2,K)+el(88,15,3,2,K),
- blow:room('#fdf3e3')+table(60,90)+put(F('cake',0,0,80)+[22,31,40,49,58].map(c=>p(`M${c-2} 22h4v12h-4z`,'#7cc4e6')+ln(`M${c} 20q-3-4 0-8`,1.400,'#9aa7b2')).join(''),76,22,.6)+put(body('sami','out'),10,10,.7)+ln('M50 40h14M50 48h18M50 56h12',2,'#7cc4e6'),
+ blow:room('#fdf3e3')+table(60,90)+put(OB.cake+[22,31,40,49,58].map(c=>p(`M${c-2} 14h4v12h-4z`,'#7cc4e6')+ln(`M${c} 12q-3-4 0-8`,1.400,'#9aa7b2')).join(''),76,22,.6)+put(body('sami','out'),10,10,.7)+ln('M50 40h14M50 48h18M50 56h12',2,'#7cc4e6'),
  open:room()+p('M64 60h44v32H64z','#4f9bd9')+p('M58 30h56v10H58z','#7cc4e6','transform="rotate(-20 86 35)"')+ln('M78 56q-4-8 4-10M92 54q4-8 10-4',2)+put(body('sami','up'),12,12,.66),
  kitten:room()+p('M110 70h40v22h-40z','#4f9bd9')+put(body('sami','out'),30,10,.7)+put(KIT(.9),72,52),
  name:room('#e8f4fb','#e9d7bd')+put(KIT(1.2),36,34)+put(body('sami','wave'),106,12,.6)+[[20,40],[136,26],[24,80],[104,8]].map(([x,y])=>ln(`M${x-5} ${y}h10M${x} ${y-5}v10M${x-4} ${y-4}l8 8M${x+4} ${y-4}l-8 8`,1.600,'#7cc4e6')).join('')
 };
 const page=id=>scene(SC[id]);
-const who=id=>HEAD[id]?svg(id==='sami'||id==='laila'?'-6 -18 64 120':'-6 -22 72 144',body(id,'wave'),'who-art'):obj(id);
+const who=id=>HEAD[id]?svg(id==='sami'?'6 -6 44 66':'4 -8 56 80',body(id,'wave'),'who-art'):obj(id);
 const hero=()=>svg('0 0 300 250',`<rect width="300" height="250" rx="28" fill="#fde9f0"/>`+bigCake(90,90,1.6)+BAL('#e5646e',20,20,1.3)+BAL('#4f9bd9',230,30,1.2)+put(KIT(1.4),200,170),'birthday-hero');
 const UI={
  home:'<path d="M4 11 12 4l8 7v9H4z"/><path d="M10 20v-6h4v6"/>',info:'<circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/>',close:'<path d="M6 6l12 12M18 6 6 18"/>',

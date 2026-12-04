@@ -106,7 +106,7 @@ const SC={
  home:room('#cdeefa','#8fd19e')+p('M96 30l30-24 30 24v62H96z','#f6c94c')+p('M116 60h20v32h-20z','#a87b5a')+put(body('mum','wave'),8,8,.7)+put(body('sami','out'),52,22,.56)+put(OB.basket,56,60,.4)+F('bread',62,54,14)+F('banana',74,54,14)
 };
 const page=id=>scene(SC[id]);
-const who=id=>HEAD[id]?svg(id==='sami'?'-6 -18 64 120':'-6 -22 72 144',body(id,'wave'),'who-art'):obj(id);
+const who=id=>HEAD[id]?svg(id==='sami'?'6 -6 44 66':'4 -8 56 80',body(id,'wave'),'who-art'):obj(id);
 const hero=()=>svg('0 0 300 250',`<rect width="300" height="250" rx="28" fill="#fdf3e3"/>`+[0,1,2,3,4,5,6,7,8,9].map(i=>`<path d="M${i*30} 0h30v26q-15 12-30 0z" fill="${i%2?'#fffdf7':'#e5646e'}" stroke="${K}" stroke-width="2"/>`).join('')+put(body('sami','out'),40,50,1.4)+put(OB.basket,150,110,1.3)+F('bread',170,96,50)+F('banana',212,100,46)+F('apple',190,140,40),'shop-hero');
 const UI={
  home:'<path d="M4 11 12 4l8 7v9H4z"/><path d="M10 20v-6h4v6"/>',info:'<circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/>',close:'<path d="M6 6l12 12M18 6 6 18"/>',

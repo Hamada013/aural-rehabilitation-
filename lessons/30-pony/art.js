@@ -101,7 +101,7 @@ const SC={
  big:ground('#cdeefa','#8fd19e')+put(body('dad','out'),66,8,.52)+put(body('sami','up'),48,14,.42)+put(HORSE('#8a5a3b',.95),34,24)+ln('M8 104l6-6M24 104l6-6',3,'#f0b04c'),
  home:ground('#fde9c8','#8fd19e')+put(CAR('#4f9bd9',.7),8,44)+put(body('dad','wave'),104,4,.7)+`<g transform="translate(120 66) scale(.3)">${RAB(1)}</g>`+put(HORSE('#d9b48a',.5),56,56)
 };
-const who=id=>HEAD[id]?svg(id==='sami'?'-6 -18 64 120':'-6 -22 72 144',body(id,'wave'),'who-art'):obj(id);
+const who=id=>HEAD[id]?svg(id==='sami'?'6 -6 44 66':'4 -8 56 80',body(id,'wave'),'who-art'):obj(id);
 const page=id=>scene(SC[id]);
 const hero=()=>svg('0 0 300 250',`<rect width="300" height="250" rx="28" fill="#e8f4fb"/><path d="M0 200q150-22 300 0v22q0 28-28 28H28q-28 0-28-28z" fill="#8fd19e"/>`+put(HORSE('#d9b48a',2.4),30,40)+put(body('sami','out'),100,-24,1.2)+put(RAB(1.2),220,150),'pony-hero');
 
