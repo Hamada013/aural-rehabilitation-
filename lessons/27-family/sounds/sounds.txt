@@ -1,0 +1,100 @@
+Sounds for lesson 27-family · spoken: Syrian (written text in the app: standard Arabic)
+Record each Syrian line as sounds/sy/<number>.m4a (a girl line: <number>f.m4a); the English line goes in sounds/en/<number>.m4a. Missing files use the device voice until you add them.
+Columns: file, spoken line, English, use, written line.
+
+1.m4a	أهلاً! اليوم رح نحكي عن العيلة.	Hello! Today we’ll talk about the family.	(Start)	أهلاً! اليوم سنتكلّم عن العائلة.
+2.m4a	اسمع منيح.	Listen carefully.	(Before each station)	اسمع جيداً.
+2f.m4a	اسمعي منيح.		(for a girl)	اسمعي جيداً.
+3.m4a	برافو!	Well done!	(Station done)	رائع!
+4.m4a	اسمع كمان مرة.	Listen again.	(After a wrong choice)	اسمع مرة أخرى.
+4f.m4a	اسمعي كمان مرة.		(for a girl)	اسمعي مرة أخرى.
+5.m4a	خلصنا! شاطر كتير.	All done! Great job.	(Lesson done)	انتهينا! عمل رائع.
+5f.m4a	خلصنا! شاطرة كتير.		(for a girl)	انتهينا! عمل رائع.
+6.m4a	يلا نعمل شجرة العيلة.	Let’s make the family tree.	(Family tree · intro)	هيا نصنع شجرة العائلة.
+7.m4a	يلا ندير بالنا عالبيبي.	Let’s look after the baby.	(Looking after baby · intro)	هيا نعتني بالرضيع.
+8.m4a	مين معو؟ يلا ندوّر.	Who has it? Let’s look.	(Who has it? · intro)	من معه؟ هيا نبحث.
+9.m4a	يلا نغنّي غنية أصابع العيلة.	Let’s sing the finger family song.	(Finger family · intro)	هيا نغنّي أغنية أصابع العائلة.
+10.m4a	هون مكان… جدّو.	This is the place for… Grandpa.	(Family tree · L1)	هذا مكان… الجدّ.
+11.m4a	هون مكان… تيتا.	This is the place for… Grandma.	(Family tree · L1)	هذا مكان… الجدّة.
+12.m4a	هون مكان… بابا.	This is the place for… Dad.	(Family tree · L1)	هذا مكان… الأب.
+13.m4a	هون مكان… ماما.	This is the place for… Mum.	(Family tree · L1)	هذا مكان… الأم.
+14.m4a	هون مكان… الأخ.	This is the place for… the brother.	(Family tree · L1)	هذا مكان… الأخ.
+15.m4a	هون مكان… الأخت.	This is the place for… the sister.	(Family tree · L1)	هذا مكان… الأخت.
+16.m4a	هون مكان… البيبي.	This is the place for… the baby.	(Family tree · L1)	هذا مكان… الرضيع.
+17.m4a	منحطّ بابا وماما.	We put Dad and Mum.	(Family tree · L2 (two people))	نضع الأب والأم.
+18.m4a	منحطّ جدّو وتيتا.	We put Grandpa and Grandma.	(Family tree · L2 (two people))	نضع الجدّ والجدّة.
+19.m4a	منحطّ الأخ والأخت.	We put the brother and the sister.	(Family tree · L2 (two people))	نضع الأخ والأخت.
+20.m4a	منحطّ ماما والبيبي.	We put Mum and the baby.	(Family tree · L2 (two people))	نضع الأم والرضيع.
+21.m4a	منحطّ تيتا والأخ.	We put Grandma and the brother.	(Family tree · L2 (two people))	نضع الجدّة والأخ.
+22.m4a	منحطّ بابا والأخت.	We put Dad and the sister.	(Family tree · L2 (two people))	نضع الأب والأخت.
+23.m4a	أول شي تيتا، وبعدين الأخ، وبالآخر ماما.	First Grandma, then the brother, and last Mum.	(Family tree · L3 (three in order))	أولاً الجدّة، ثم الأخ، وفي النهاية الأم.
+24.m4a	أول شي جدّو، وبعدين البيبي، وبالآخر بابا.	First Grandpa, then the baby, and last Dad.	(Family tree · L3 (three in order))	أولاً الجدّ، ثم الرضيع، وفي النهاية الأب.
+25.m4a	أول شي ماما، وبعدين الأخت، وبالآخر جدّو.	First Mum, then the sister, and last Grandpa.	(Family tree · L3 (three in order))	أولاً الأم، ثم الأخت، وفي النهاية الجدّ.
+26.m4a	أول شي الأخ، وبعدين تيتا، وبالآخر بابا.	First the brother, then Grandma, and last Dad.	(Family tree · L3 (three in order))	أولاً الأخ، ثم الجدّة، وفي النهاية الأب.
+27.m4a	أول شي البيبي، وبعدين بابا، وبالآخر تيتا.	First the baby, then Dad, and last Grandma.	(Family tree · L3 (three in order))	أولاً الرضيع، ثم الأب، وفي النهاية الجدّة.
+28.m4a	هي عيلتي!	This is my family!	(Family tree · after each)	هذه عائلتي!
+29.m4a	جيب… الرضّاعة.	Bring… the bottle.	(Looking after baby · L1)	أحضر… الرضّاعة.
+29f.m4a	جيبي… الرضّاعة.		(for a girl)	أحضري… الرضّاعة.
+30.m4a	جيب… التخت.	Bring… the cot.	(Looking after baby · L1)	أحضر… السرير.
+30f.m4a	جيبي… التخت.		(for a girl)	أحضري… السرير.
+31.m4a	جيب… الخشخيشة.	Bring… the rattle.	(Looking after baby · L1)	أحضر… الخشخيشة.
+31f.m4a	جيبي… الخشخيشة.		(for a girl)	أحضري… الخشخيشة.
+32.m4a	جيب… اللقن.	Bring… the bath.	(Looking after baby · L1)	أحضر… الحوض.
+32f.m4a	جيبي… اللقن.		(for a girl)	أحضري… الحوض.
+33.m4a	جيب… الحرام.	Bring… the blanket.	(Looking after baby · L1)	أحضر… البطانية.
+33f.m4a	جيبي… الحرام.		(for a girl)	أحضري… البطانية.
+34.m4a	جيب… العربانة.	Bring… the pram.	(Looking after baby · L1)	أحضر… العربة.
+34f.m4a	جيبي… العربانة.		(for a girl)	أحضري… العربة.
+35.m4a	جيب الشي اللي بيشرب منه الحليب.	Bring the thing he drinks milk from.	(Looking after baby · L2 (what it is for))	أحضر الشيء الذي يشرب منه الحليب.
+35f.m4a	جيبي الشي اللي بيشرب منه الحليب.		(for a girl)	أحضري الشيء الذي يشرب منه الحليب.
+36.m4a	جيب الشي اللي بيلبسه وقت الأكل.	Bring the thing he wears when he eats.	(Looking after baby · L2 (what it is for))	أحضر الشيء الذي يلبسه وقت الأكل.
+36f.m4a	جيبي الشي اللي بيلبسه وقت الأكل.		(for a girl)	أحضري الشيء الذي يلبسه وقت الأكل.
+37.m4a	جيب الشي اللي بيلبسه تحت تيابه.	Bring the thing he wears under his clothes.	(Looking after baby · L2 (what it is for))	أحضر الشيء الذي يلبسه تحت ثيابه.
+37f.m4a	جيبي الشي اللي بيلبسه تحت تيابه.		(for a girl)	أحضري الشيء الذي يلبسه تحت ثيابه.
+38.m4a	جيب الشي اللي بينام فيه.	Bring the thing he sleeps in.	(Looking after baby · L2 (what it is for))	أحضر الشيء الذي ينام فيه.
+38f.m4a	جيبي الشي اللي بينام فيه.		(for a girl)	أحضري الشيء الذي ينام فيه.
+39.m4a	جيب الشي اللي بيلعب فيه وبيطلع صوت.	Bring the thing he shakes to make a sound.	(Looking after baby · L2 (what it is for))	أحضر الشيء الذي يلعب به فيصدر صوتاً.
+39f.m4a	جيبي الشي اللي بيلعب فيه وبيطلع صوت.		(for a girl)	أحضري الشيء الذي يلعب به فيصدر صوتاً.
+40.m4a	جيب الشي اللي بيشمّ الهوا فيه.	Bring the thing he goes out for a walk in.	(Looking after baby · L2 (what it is for))	أحضر الشيء الذي يتنزّه فيه.
+40f.m4a	جيبي الشي اللي بيشمّ الهوا فيه.		(for a girl)	أحضري الشيء الذي يتنزّه فيه.
+41.m4a	البيبي جوعان، وبعدين نعسان، وبعدين بردان.	The baby is hungry, then sleepy, then cold.	(Looking after baby · L3 (three feelings → three things))	الرضيع جائع، ثم نعسان، ثم بردان.
+42.m4a	البيبي متّسخ، وبعدين جوعان، وبعدين زهقان.	The baby is dirty, then hungry, then bored.	(Looking after baby · L3 (three feelings → three things))	الرضيع متّسخ، ثم جائع، ثم ملول.
+43.m4a	البيبي بردان، وبعدين متّسخ، وبعدين نعسان.	The baby is cold, then dirty, then sleepy.	(Looking after baby · L3 (three feelings → three things))	الرضيع بردان، ثم متّسخ، ثم نعسان.
+44.m4a	البيبي زهقان، وبعدين نعسان، وبعدين جوعان.	The baby is bored, then sleepy, then hungry.	(Looking after baby · L3 (three feelings → three things))	الرضيع ملول، ثم نعسان، ثم جائع.
+45.m4a	البيبي نعسان، وبعدين بردان، وبعدين متّسخ.	The baby is sleepy, then cold, then dirty.	(Looking after baby · L3 (three feelings → three things))	الرضيع نعسان، ثم بردان، ثم متّسخ.
+46.m4a	شوف! البيبي عم يضحك.	Look! The baby is smiling.	(Looking after baby · after each)	انظر! الرضيع يضحك.
+46f.m4a	شوفي! البيبي عم يضحك.		(for a girl)	انظري! الرضيع يضحك.
+47.m4a	مين معو… الطابة؟	Who has… the ball?	(Who has it? · L1)	من معه… الكرة؟
+48.m4a	مين معو… الكتاب؟	Who has… the book?	(Who has it? · L1)	من معه… الكتاب؟
+49.m4a	مين معو… التفاحة؟	Who has… the apple?	(Who has it? · L1)	من معه… التفاحة؟
+50.m4a	مين معو… الوردة؟	Who has… the flower?	(Who has it? · L1)	من معه… الزهرة؟
+51.m4a	مين معو… الكاسة؟	Who has… the cup?	(Who has it? · L1)	من معه… الكوب؟
+52.m4a	مين معو… البالون؟	Who has… the balloon?	(Who has it? · L1)	من معه… البالون؟
+53.m4a	مين معو الطابة والكتاب؟	Who has the ball and the book?	(Who has it? · L2 (two things))	من معه الكرة والكتاب؟
+54.m4a	مين معو التفاحة والكاسة؟	Who has the apple and the cup?	(Who has it? · L2 (two things))	من معه التفاحة والكوب؟
+55.m4a	مين معو الوردة والبالون؟	Who has the flower and the balloon?	(Who has it? · L2 (two things))	من معه الزهرة والبالون؟
+56.m4a	مين معو الكتاب والتفاحة؟	Who has the book and the apple?	(Who has it? · L2 (two things))	من معه الكتاب والتفاحة؟
+57.m4a	مين معو الكاسة والطابة؟	Who has the cup and the ball?	(Who has it? · L2 (two things))	من معه الكوب والكرة؟
+58.m4a	مين معو البالون والوردة؟	Who has the balloon and the flower?	(Who has it? · L2 (two things))	من معه البالون والزهرة؟
+59.m4a	مين معو الطابة والكتاب والتفاحة؟	Who has the ball, the book and the apple?	(Who has it? · L3 (three things))	من معه الكرة والكتاب والتفاحة؟
+60.m4a	مين معو الوردة والكاسة والبالون؟	Who has the flower, the cup and the balloon?	(Who has it? · L3 (three things))	من معه الزهرة والكوب والبالون؟
+61.m4a	مين معو التفاحة والبالون والطابة؟	Who has the apple, the balloon and the ball?	(Who has it? · L3 (three things))	من معه التفاحة والبالون والكرة؟
+62.m4a	مين معو الكتاب والوردة والكاسة؟	Who has the book, the flower and the cup?	(Who has it? · L3 (three things))	من معه الكتاب والزهرة والكوب؟
+63.m4a	مين معو الكاسة والتفاحة والبالون؟	Who has the cup, the apple and the balloon?	(Who has it? · L3 (three things))	من معه الكوب والتفاحة والبالون؟
+64.m4a	أنا! أنا معي.	Me! I have them.	(Who has it? · after each)	أنا! أنا معي.
+65.m4a	وين بابا؟ هيني، هيني!	Where is Dad? Here I am, here I am!	(Finger family · L1 (sing it))	أين الأب؟ ها أنا، ها أنا!
+66.m4a	وين ماما؟ هيني، هيني!	Where is Mum? Here I am, here I am!	(Finger family · L1 (sing it))	أين الأم؟ ها أنا، ها أنا!
+67.m4a	وين الأخ؟ هيني، هيني!	Where is the brother? Here I am, here I am!	(Finger family · L1 (sing it))	أين الأخ؟ ها أنا، ها أنا!
+68.m4a	وين الأخت؟ هيني، هيني!	Where is the sister? Here I am, here I am!	(Finger family · L1 (sing it))	أين الأخت؟ ها أنا، ها أنا!
+69.m4a	وين البيبي؟ هيني، هيني!	Where is the baby? Here I am, here I am!	(Finger family · L1 (sing it))	أين الرضيع؟ ها أنا، ها أنا!
+70.m4a	وين بابا وماما؟ هينا!	Where are Dad and Mum? Here we are!	(Finger family · L2 (two))	أين الأب والأم؟ ها نحن!
+71.m4a	وين الأخ والبيبي؟ هينا!	Where are the brother and the baby? Here we are!	(Finger family · L2 (two))	أين الأخ والرضيع؟ ها نحن!
+72.m4a	وين الأخت وبابا؟ هينا!	Where are the sister and Dad? Here we are!	(Finger family · L2 (two))	أين الأخت والأب؟ ها نحن!
+73.m4a	وين ماما والأخ؟ هينا!	Where are Mum and the brother? Here we are!	(Finger family · L2 (two))	أين الأم والأخ؟ ها نحن!
+74.m4a	وين البيبي والأخت؟ هينا!	Where are the baby and the sister? Here we are!	(Finger family · L2 (two))	أين الرضيع والأخت؟ ها نحن!
+75.m4a	وين الأخ؟ ووين البيبي؟ ووين ماما؟	Where is the brother? And the baby? And Mum?	(Finger family · L3 (three in order))	أين الأخ؟ وأين الرضيع؟ وأين الأم؟
+76.m4a	وين بابا؟ ووين الأخت؟ ووين البيبي؟	Where is Dad? And the sister? And the baby?	(Finger family · L3 (three in order))	أين الأب؟ وأين الأخت؟ وأين الرضيع؟
+77.m4a	وين ماما؟ ووين بابا؟ ووين الأخ؟	Where is Mum? And Dad? And the brother?	(Finger family · L3 (three in order))	أين الأم؟ وأين الأب؟ وأين الأخ؟
+78.m4a	وين الأخت؟ ووين الأخ؟ ووين بابا؟	Where is the sister? And the brother? And Dad?	(Finger family · L3 (three in order))	أين الأخت؟ وأين الأخ؟ وأين الأب؟
+79.m4a	وين البيبي؟ ووين ماما؟ ووين الأخت؟	Where is the baby? And Mum? And the sister?	(Finger family · L3 (three in order))	أين الرضيع؟ وأين الأم؟ وأين الأخت؟
+80.m4a	بحبّكن كلكن!	I love you all!	(Finger family · the end)	أحبّكم كلّكم!

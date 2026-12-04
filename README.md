@@ -61,6 +61,7 @@ No emoji anywhere in the interface: icons are simple line drawings (`I.icon(name
 | 24 | الأشكال والأعداد (Shapes and numbers) | `lessons/24-shapes/` |
 | 25 | المهن (Jobs) | `lessons/25-jobs/` |
 | 26 | رجال الإطفاء (Firefighters) | `lessons/26-fire/` |
+| 27 | عائلتي (My family) | `lessons/27-family/` |
 
 Each lesson folder holds `index.html`, `lesson.css`, `data.js` (all words, rounds and sound list), `art.js` (original SVG pictures), `game.js` and `cover.svg`. Pieces every lesson shares live in `assets/kit.js`: the therapist rating sheet, the book page flip, swipe, and the star burst.
 
@@ -213,6 +214,10 @@ Animals are drawn in layers, so parts come off and go back on. 1 the wheel: card
 ### Lesson 26 · رجال الإطفاء
 
 1 the fire engine (part / two parts / what it does), 2 fire station visit (room / who + room / who + how + room), 3 our own firefighters' song book (how many / + action / first, second, third), 4 find the equipment (name / use / thing + where).
+
+### Lesson 27 · عائلتي
+
+1 family tree (one / two / three in order), 2 looking after baby (thing / what it is for / three feelings), 3 who has it (one / two / three things), 4 our own finger family song book.
 
 ## Recording list (PDF)
 

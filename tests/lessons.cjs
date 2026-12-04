@@ -298,6 +298,17 @@ for(const[o,v]of Object.entries(D.objects))assert.ok(Object.values(D.objects).fi
  for(const[a,b]of [['parts','parts'],['rooms','rooms'],['equip','equipment'],['refs','refs'],['positions','positions']])for(const x of Object.keys(N[a]))assert.ok(A[b].includes(x),x);
  console.log(`PASS: lesson 26 has ${N.sounds.length} sounds, all rounds and pictures complete.`);
 }
+// Lesson 27 · عائلتي
+{
+ const d=path.join(root,'lessons/27-family'),w={};for(const f of ['data.js','art.js'])new Function('window',fs.readFileSync(path.join(d,f),'utf8'))(w);
+ const N=w.MY_FAMILY,A=w.FAMILY_ART,k=new Set(N.sounds.map(s=>s.key)),n=x=>assert.ok(k.has(x),'lesson 27 missing sound '+x);
+ assert.equal(k.size,N.sounds.length);for(const s of N.sounds)assert.ok(s.text&&s.textEn&&!/undefined/.test(s.text+s.textEn),s.key);
+ ['welcome','listen','bravo','again','done','tree','smile','me','love',...N.stations.map(s=>'intro.'+s.id)].forEach(n);
+ N.a1.forEach(x=>n('put.'+x));N.a2.forEach(x=>n('put2.'+x.join('.')));N.a3.forEach(x=>n('put3.'+x.join('.')));N.b1.forEach(x=>n('bring.'+x));N.b2.forEach(x=>n('use.'+x));N.b3.forEach(x=>n('feel.'+x.join('.')));
+ N.c1.forEach(x=>n('has.'+x));N.c2.forEach(x=>n('has2.'+x.join('.')));N.c3.forEach(x=>n('has3.'+x.join('.')));N.fingers.forEach(x=>n('where.'+x));N.d2.forEach(x=>n('where2.'+x.join('.')));N.d3.forEach(x=>n('where3.'+x.join('.')));
+ for(const[a,b]of [['members','members'],['things','things'],['held','held'],['moods','moods']])for(const x of Object.keys(N[a]))assert.ok(A[b].includes(x),x);
+ console.log(`PASS: lesson 27 has ${N.sounds.length} sounds, all rounds and pictures complete.`);
+}
 // A step with several answers must wait for all of them.
 for(const l of fs.readdirSync(path.join(root,'lessons'))){const f=path.join(root,'lessons',l,'game.js');if(!fs.existsSync(f))continue;const s=fs.readFileSync(f,'utf8');if(/\banswers:/.test(s))assert.ok(s.includes('run.got.length<'),l+': a two-answer step ends after one');}
 execFileSync(process.execPath,[path.join(root,'scripts/sounds-list.cjs'),'--check'],{stdio:'inherit'});
