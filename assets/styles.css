@@ -251,3 +251,7 @@ dialog.print-dialog::backdrop{background:#0f172a55;backdrop-filter:blur(4px)}
 .ask-gender span{display:flex;gap:16px}.ask-gender button{display:grid;justify-items:center;gap:4px;min-width:120px;padding:10px;border:2px solid var(--line);border-radius:18px;background:#f6fafc;font-weight:800;font-size:1.1rem}.ask-gender svg{width:72px;height:72px}
 .gender-pill{display:inline-flex;align-items:center;justify-content:center;gap:2px;min-width:48px;min-height:48px;padding:2px 6px;border:1px solid var(--line,#dceaf4);border-radius:999px;background:#f6fafc;color:#22445a;font:inherit;font-weight:700;cursor:pointer}
 .suite-account-row .suite-account-tools button.gender-pill{width:52px;height:52px}.suite-account-row .suite-account-tools button.gender-pill svg{width:40px;height:40px}
+/* offline download button in the side list (assets/offline.js) */
+.menu-links .offline-get{position:relative;overflow:hidden;align-items:flex-start;padding:10px 12px;background:#eef6fb;border:2px solid #cfe3f1}.offline-get span{display:grid;gap:2px}.offline-get small{font-weight:500;color:#4f6676}
+.offline-get[data-state=done]{background:#eaf7ef;border-color:#bfe5cc}.offline-get[data-state=done] .ic{color:#2f8f57}.offline-get[data-state=update]{background:#fff5e6;border-color:#f6d39a}
+.offline-bar{position:absolute;inset-inline-start:0;bottom:0;height:4px;width:calc(var(--p,0)*100%);background:#4f9bd9;transition:width .2s}.offline-get[data-state=done] .offline-bar{background:#3fae6a}

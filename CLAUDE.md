@@ -84,6 +84,8 @@ To build a new lesson from a therapy kit PDF, use the `new-lesson` skill (`.clau
 
 ## Commands
 
+Offline download (side list, `assets/offline.js`): after ANY file or recording change run `node scripts/offline-list.cjs` (rewrites `assets/offline-files.js` with content hashes; `tests/check.cjs` fails if it is old). Devices that downloaded the app then fetch only the changed files.
+
 ```sh
 node tests/check.cjs && node tests/lessons.cjs          # fast checks
 node scripts/sounds-list.cjs && node scripts/cover.cjs   # after editing data.js / art.js
