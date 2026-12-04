@@ -1,0 +1,14 @@
+/* Lesson 29 · الحكايات الخيالية. Builds on lesson 4's styles (../04-my-house/lesson.css): only this lesson's stations are here. */
+.hero{aspect-ratio:300/250}
+.choice.k-piece{padding:6px}.choice.k-who,.choice.k-feel{padding:2px}.choice.k-who>svg,.choice.k-feel>svg,.choice.k-place>svg{border-radius:14px}.choice.k-place{padding:3px}
+.build29{display:grid;place-items:center;width:100cqw;height:100cqh}.plan29{position:relative;display:block;width:min(96cqw,106cqh);aspect-ratio:200/180}.plan29>svg{display:block;width:100%;height:100%}
+.slot29{position:absolute;border:4px dashed #42a96f;border-radius:10px;background:#ffffff55;animation:pulse29 1.2s ease-in-out infinite}.slot29.is-wrong{animation:shake .4s ease;border-color:var(--bad)}
+.cube29s{display:flex;align-items:center;justify-content:center;gap:3cqw;width:100cqw;height:100cqh}.dice29{display:grid;width:min(18cqw,24cqh);aspect-ratio:1;animation:roll29 1s ease-out}.dice29 svg{width:100%;height:100%}
+.cards29{display:grid;grid-template-columns:repeat(3,min(24cqw,40cqh));gap:8px}
+@container stage (max-aspect-ratio:1/1){.cube29s{flex-direction:column}.cards29{grid-template-columns:repeat(2,min(40cqw,24cqh))}}
+.card29{display:grid;min-width:0;padding:3px;border:4px solid #e2dcf3;border-radius:18px;background:#fff;aspect-ratio:100/108}.card29>svg{width:100%;height:100%;min-width:0;min-height:0}.stage.choose .card29{border-color:#c9b8ee}.card29.is-wrong,.do29.is-wrong{animation:shake .4s ease;border-color:var(--bad)}.card29.right29,.do29.right29{border-color:var(--ok);box-shadow:0 0 0 4px #c7edd7;animation:hop .45s ease}
+.dos29{display:grid;grid-template-columns:repeat(2,min(48cqw,64cqh));align-content:center;justify-content:center;gap:8px;width:100cqw;height:100cqh}
+.do29{display:block;min-width:0;padding:3px;border:4px solid #f0e2c4;border-radius:18px;background:#fff;align-self:start}.do29>svg{display:block;width:100%;height:auto;aspect-ratio:160/110}.stage.choose .do29{border-color:#b9dcc6}
+.page-pic.pic29{display:grid;place-items:center;min-width:0}.pic29>svg{width:100%;height:100%;min-width:0;min-height:0;animation:hop .45s ease}.note29{display:grid;place-items:center;width:100%;height:100%;min-height:120px;border-radius:12px;background:#efe8fb;color:#7a5cc0}.note29 svg{width:44%;height:44%}
+@keyframes pulse29{50%{background:#c7edd788}}@keyframes roll29{from{transform:rotate(-200deg) scale(.6)}}
+@media (prefers-reduced-motion:reduce){.slot29,.dice29,.card29.right29,.do29.right29,.pic29>svg{animation:none}}

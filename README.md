@@ -63,6 +63,7 @@ No emoji anywhere in the interface: icons are simple line drawings (`I.icon(name
 | 26 | رجال الإطفاء (Firefighters) | `lessons/26-fire/` |
 | 27 | عائلتي (My family) | `lessons/27-family/` |
 | 28 | هواياتنا (Our hobbies) | `lessons/28-hobbies/` |
+| 29 | الحكايات الخيالية (Fairy tales) | `lessons/29-tales/` |
 
 Each lesson folder holds `index.html`, `lesson.css`, `data.js` (all words, rounds and sound list), `art.js` (original SVG pictures), `game.js` and `cover.svg`. Pieces every lesson shares live in `assets/kit.js`: the therapist rating sheet, the book page flip, swipe, and the star burst.
 
@@ -223,6 +224,10 @@ Animals are drawn in layers, so parts come off and go back on. 1 the wheel: card
 ### Lesson 28 · هواياتنا
 
 1 our hobbies book (one / two / three in order), 2 the field (thing / where + thing / who + where + thing), 3 what we need (one / two / for three hobbies), 4 who likes it (one / two / likes… but not…).
+
+### Lesson 29 · الحكايات الخيالية
+
+1 build a castle (shape / + colour / + left or right), 2 the magic cube (one / who + animal / + place), 3 what are they doing (verb / who + verb / + animal), 4 our tale book (where / who + where / who + feeling + where). Uses the horse, fox and mouse from lesson 8 (`../08-animals/art.js`).
 
 ## Recording list (PDF)
 

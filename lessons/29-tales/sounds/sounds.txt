@@ -1,0 +1,89 @@
+Sounds for lesson 29-tales · spoken: Syrian (written text in the app: standard Arabic)
+Record each Syrian line as sounds/sy/<number>.m4a (a girl line: <number>f.m4a); the English line goes in sounds/en/<number>.m4a. Missing files use the device voice until you add them.
+Columns: file, spoken line, English, use, written line.
+
+1.m4a	أهلاً! اليوم رح نفوت عَ عالم الحكايات.	Hello! Today we go into the world of tales.	(Start)	أهلاً! اليوم سندخل عالم الحكايات.
+2.m4a	اسمع منيح.	Listen carefully.	(Before each station)	اسمع جيداً.
+2f.m4a	اسمعي منيح.		(for a girl)	اسمعي جيداً.
+3.m4a	برافو!	Well done!	(Station done)	رائع!
+4.m4a	اسمع كمان مرة.	Listen again.	(After a wrong choice)	اسمع مرة أخرى.
+4f.m4a	اسمعي كمان مرة.		(for a girl)	اسمعي مرة أخرى.
+5.m4a	خلصنا! شاطر كتير.	All done! Great job.	(Lesson done)	انتهينا! عمل رائع.
+5f.m4a	خلصنا! شاطرة كتير.		(for a girl)	انتهينا! عمل رائع.
+6.m4a	يلا نعمّر قلعة.	Let’s build a castle.	(Build a castle · intro)	هيا نبني قلعة.
+7.m4a	شو في عالمكعّب السحري؟	What is on the magic cube?	(Magic cube · intro)	ماذا على المكعّب السحري؟
+8.m4a	شو عم يعملوا؟	What are they doing?	(What are they doing? · intro)	ماذا يفعلون؟
+9.m4a	يلا نحكي حكاية.	Let’s tell a tale.	(Our tale · intro)	هيا نحكي حكاية.
+10.m4a	بدنا… متلّت.	We need… a triangle.	(Build a castle · L1)	نحتاج… مثلّثاً.
+11.m4a	بدنا… مربّع.	We need… a square.	(Build a castle · L1)	نحتاج… مربّعاً.
+12.m4a	بدنا… مستطيل.	We need… a rectangle.	(Build a castle · L1)	نحتاج… مستطيلاً.
+13.m4a	بدنا… قوس.	We need… an arch.	(Build a castle · L1)	نحتاج… قوساً.
+14.m4a	بدنا المربّع الأصفر.	We need the yellow square.	(Build a castle · L2 (shape + colour))	نحتاج المربّع الأصفر.
+15.m4a	بدنا المستطيل الأزرق.	We need the blue rectangle.	(Build a castle · L2 (shape + colour))	نحتاج المستطيل الأزرق.
+16.m4a	بدنا المستطيل الأخضر.	We need the green rectangle.	(Build a castle · L2 (shape + colour))	نحتاج المستطيل الأخضر.
+17.m4a	بدنا المتلّت الأحمر.	We need the red triangle.	(Build a castle · L2 (shape + colour))	نحتاج المثلّث الأحمر.
+18.m4a	بدنا المتلّت الأزرق.	We need the blue triangle.	(Build a castle · L2 (shape + colour))	نحتاج المثلّث الأزرق.
+19.m4a	بدنا القوس الأحمر.	We need the red arch.	(Build a castle · L2 (shape + colour))	نحتاج القوس الأحمر.
+20.m4a	حطّ المستطيل الأزرق عالشمال.	Put the blue rectangle on the left.	(Build a castle · L3 (shape + colour + side))	ضع المستطيل الأزرق على اليسار.
+20f.m4a	حطّي المستطيل الأزرق عالشمال.		(for a girl)	ضعي المستطيل الأزرق على اليسار.
+21.m4a	حطّ المستطيل الأخضر عاليمين.	Put the green rectangle on the right.	(Build a castle · L3 (shape + colour + side))	ضع المستطيل الأخضر على اليمين.
+21f.m4a	حطّي المستطيل الأخضر عاليمين.		(for a girl)	ضعي المستطيل الأخضر على اليمين.
+22.m4a	حطّ المتلّت الأحمر عالشمال.	Put the red triangle on the left.	(Build a castle · L3 (shape + colour + side))	ضع المثلّث الأحمر على اليسار.
+22f.m4a	حطّي المتلّت الأحمر عالشمال.		(for a girl)	ضعي المثلّث الأحمر على اليسار.
+23.m4a	حطّ المتلّت الأصفر عاليمين.	Put the yellow triangle on the right.	(Build a castle · L3 (shape + colour + side))	ضع المثلّث الأصفر على اليمين.
+23f.m4a	حطّي المتلّت الأصفر عاليمين.		(for a girl)	ضعي المثلّث الأصفر على اليمين.
+24.m4a	قلعتنا جاهزة!	Our castle is ready!	(Build a castle · the end)	قلعتنا جاهزة!
+25.m4a	عالمكعّب… التنين!	On the cube… the dragon!	(Magic cube · L1)	على المكعّب… التنين!
+26.m4a	عالمكعّب… الملك!	On the cube… the king!	(Magic cube · L1)	على المكعّب… الملك!
+27.m4a	عالمكعّب… الضفدع!	On the cube… the frog!	(Magic cube · L1)	على المكعّب… الضفدع!
+28.m4a	عالمكعّب… الأميرة!	On the cube… the princess!	(Magic cube · L1)	على المكعّب… الأميرة!
+29.m4a	عالمكعّب… البومة!	On the cube… the owl!	(Magic cube · L1)	على المكعّب… البومة!
+30.m4a	عالمكعّب… الفارس!	On the cube… the knight!	(Magic cube · L1)	على المكعّب… الفارس!
+31.m4a	عالمكعّبين الملك والتعلب.	On the cubes: the king and the fox.	(Magic cube · L2 (who + animal))	على المكعّبين الملك والثعلب.
+32.m4a	عالمكعّبين الجنّية والتنين.	On the cubes: the fairy and the dragon.	(Magic cube · L2 (who + animal))	على المكعّبين الجنّية والتنين.
+33.m4a	عالمكعّبين الفارس والحصان.	On the cubes: the knight and the horse.	(Magic cube · L2 (who + animal))	على المكعّبين الفارس والحصان.
+34.m4a	عالمكعّبين الملكة والبومة.	On the cubes: the queen and the owl.	(Magic cube · L2 (who + animal))	على المكعّبين الملكة والبومة.
+35.m4a	عالمكعّبين الساحر والضفدع.	On the cubes: the wizard and the frog.	(Magic cube · L2 (who + animal))	على المكعّبين الساحر والضفدع.
+36.m4a	عالمكعّبين الأميرة والفار.	On the cubes: the princess and the mouse.	(Magic cube · L2 (who + animal))	على المكعّبين الأميرة والفأر.
+37.m4a	الملك والتعلب بالمغارة.	The king and the fox in the cave.	(Magic cube · L3 (who + animal + place))	الملك والثعلب في الكهف.
+38.m4a	الجنّية والتنين عالجبل.	The fairy and the dragon on the mountain.	(Magic cube · L3 (who + animal + place))	الجنّية والتنين على الجبل.
+39.m4a	الفارس والبومة بالغابة.	The knight and the owl in the forest.	(Magic cube · L3 (who + animal + place))	الفارس والبومة في الغابة.
+40.m4a	الملكة والضفدع جنب البحيرة.	The queen and the frog by the lake.	(Magic cube · L3 (who + animal + place))	الملكة والضفدع عند البحيرة.
+41.m4a	الأميرة والحصان عالجسر.	The princess and the horse on the bridge.	(Magic cube · L3 (who + animal + place))	الأميرة والحصان على الجسر.
+42.m4a	يا سلام! سحر!	Wow! Magic!	(Magic cube · after each)	يا سلام! سحر!
+43.m4a	الملكة… عم تطعمي الحصان.	The queen… is feeding the horse.	(What are they doing? · L1 (the doing word))	الملكة… تطعم الحصان.
+44.m4a	الملك… حامل التعلب.	The king… is carrying the fox.	(What are they doing? · L1 (the doing word))	الملك… يحمل الثعلب.
+45.m4a	الفارس… عم يصيد الضفدع.	The knight… is catching the frog.	(What are they doing? · L1 (the doing word))	الفارس… يصطاد الضفدع.
+46.m4a	الجنّية… عم تلحق الفار.	The fairy… is chasing the mouse.	(What are they doing? · L1 (the doing word))	الجنّية… تلحق الفأر.
+47.m4a	الساحر… عم يطعمي البومة.	The wizard… is feeding the owl.	(What are they doing? · L1 (the doing word))	الساحر… يطعم البومة.
+48.m4a	الأميرة… حاملة الضفدع.	The princess… is carrying the frog.	(What are they doing? · L1 (the doing word))	الأميرة… تحمل الضفدع.
+49.m4a	الفارس عم يلحق.	The knight is chasing something.	(What are they doing? · L2 (who + doing))	الفارس يلحق.
+50.m4a	الملكة عم تصيد.	The queen is catching something.	(What are they doing? · L2 (who + doing))	الملكة تصطاد.
+51.m4a	الساحر حامل.	The wizard is carrying something.	(What are they doing? · L2 (who + doing))	الساحر يحمل.
+52.m4a	الأميرة عم تطعمي.	The princess is feeding something.	(What are they doing? · L2 (who + doing))	الأميرة تطعم.
+53.m4a	الملك عم يلحق.	The king is chasing something.	(What are they doing? · L2 (who + doing))	الملك يلحق.
+54.m4a	الجنّية عم تصيد.	The fairy is catching something.	(What are they doing? · L2 (who + doing))	الجنّية تصطاد.
+55.m4a	الملك عم يصيد الضفدع.	The king is catching the frog.	(What are they doing? · L3 (who + doing + animal))	الملك يصطاد الضفدع.
+56.m4a	الأميرة عم تطعمي الحصان.	The princess is feeding the horse.	(What are they doing? · L3 (who + doing + animal))	الأميرة تطعم الحصان.
+57.m4a	الفارس عم يلحق التعلب.	The knight is chasing the fox.	(What are they doing? · L3 (who + doing + animal))	الفارس يلحق الثعلب.
+58.m4a	الجنّية حاملة البومة.	The fairy is carrying the owl.	(What are they doing? · L3 (who + doing + animal))	الجنّية تحمل البومة.
+59.m4a	الساحر عم يصيد الفار.	The wizard is catching the mouse.	(What are they doing? · L3 (who + doing + animal))	الساحر يصطاد الفأر.
+60.m4a	يا عيني!	Oh my!	(What are they doing? · after each)	يا للعجب!
+61.m4a	الفارس راح… عالمغارة.	The knight went to… the cave.	(Our tale · L1 (where))	ذهب الفارس إلى… الكهف.
+62.m4a	الأميرة راحت… عالغابة.	The princess went to… the forest.	(Our tale · L1 (where))	ذهبت الأميرة إلى… الغابة.
+63.m4a	الملك راح… عالقلعة.	The king went to… the castle.	(Our tale · L1 (where))	ذهب الملك إلى… القلعة.
+64.m4a	الجنّية راحت… عالبحيرة.	The fairy went to… the lake.	(Our tale · L1 (where))	ذهبت الجنّية إلى… البحيرة.
+65.m4a	الساحر راح… عالجبل.	The wizard went to… the mountain.	(Our tale · L1 (where))	ذهب الساحر إلى… الجبل.
+66.m4a	الملكة راحت… عالجسر.	The queen went to… the bridge.	(Our tale · L1 (where))	ذهبت الملكة إلى… الجسر.
+67.m4a	الملكة راحت عالغابة.	The queen went to the forest.	(Our tale · L2 (who + where))	ذهبت الملكة إلى الغابة.
+68.m4a	الفارس راح عالجسر.	The knight went to the bridge.	(Our tale · L2 (who + where))	ذهب الفارس إلى الجسر.
+69.m4a	الجنّية راحت عالقلعة.	The fairy went to the castle.	(Our tale · L2 (who + where))	ذهبت الجنّية إلى القلعة.
+70.m4a	الساحر راح عالمغارة.	The wizard went to the cave.	(Our tale · L2 (who + where))	ذهب الساحر إلى الكهف.
+71.m4a	الأميرة راحت عالبحيرة.	The princess went to the lake.	(Our tale · L2 (who + where))	ذهبت الأميرة إلى البحيرة.
+72.m4a	الملك راح عالجبل.	The king went to the mountain.	(Our tale · L2 (who + where))	ذهب الملك إلى الجبل.
+73.m4a	الأميرة خايفة بالغابة.	The princess is scared in the forest.	(Our tale · L3 (who + feeling + where))	الأميرة خائفة في الغابة.
+74.m4a	الفارس مبسوط بالقلعة.	The knight is happy in the castle.	(Our tale · L3 (who + feeling + where))	الفارس سعيد في القلعة.
+75.m4a	الملكة زعلانة جنب البحيرة.	The queen is sad by the lake.	(Our tale · L3 (who + feeling + where))	الملكة حزينة عند البحيرة.
+76.m4a	الساحر معصّب بالمغارة.	The wizard is angry in the cave.	(Our tale · L3 (who + feeling + where))	الساحر غاضب في الكهف.
+77.m4a	الجنّية مبسوطة عالجسر.	The fairy is happy on the bridge.	(Our tale · L3 (who + feeling + where))	الجنّية سعيدة على الجسر.
+78.m4a	وعاشوا كلّن مبسوطين!	And they all lived happily!	(Our tale · the end)	وعاشوا جميعاً في سعادة!
