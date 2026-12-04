@@ -1,0 +1,16 @@
+/* Lesson 26 · رجال الإطفاء. Builds on lesson 4's styles (../04-my-house/lesson.css): only this lesson's stations are here. */
+.hero{aspect-ratio:300/250}
+.choice.k-part,.choice.k-equip{padding:4px}.choice.k-kid{padding:2px}.choice.k-crew{padding:2px}.choice.k-crew>svg{border-radius:12px}
+.truck26{display:grid;place-items:center;width:100cqw;height:100cqh}.truck26>svg{width:min(98cqw,158cqh);height:auto;aspect-ratio:200/124}.truck26.go26>svg{animation:drive26 .8s ease-in-out}
+.rooms26{display:grid;grid-template-columns:repeat(2,min(48cqw,60cqh));align-content:center;justify-content:center;gap:6px;width:100cqw;height:100cqh;padding:6px;border-radius:24px;background:#a33f4b}
+@container stage (min-aspect-ratio:2/1){.rooms26{grid-template-columns:repeat(4,min(24cqw,110cqh))}}
+.room26{display:block;min-width:0;padding:0;border:4px solid #fffdf7;border-radius:14px;overflow:hidden;background:#fff;align-self:start}.room26>svg{display:block;width:100%;height:auto;aspect-ratio:100/80}.stage.choose .room26{border-color:#c7edd7}.room26.is-wrong,.eq26.is-wrong{animation:shake .4s ease;border-color:var(--bad)}.room26.in26{border-color:var(--ok);animation:hop .45s ease}
+.page-pic.pic26{display:grid;place-items:center;min-width:0}.pic26>svg{width:100%;height:100%;min-width:0;min-height:0}.note26{display:grid;place-items:center;width:100%;height:100%;min-height:120px;border-radius:12px;background:#fdeedd;color:#c05f12}.note26 svg{width:44%;height:44%}
+.three26{display:grid;grid-template-rows:minmax(0,1fr) auto;width:100%;height:100%;min-height:0}.three26>svg{width:100%;height:100%;min-height:0}.carry26{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;padding:0 8%}.carry26 span{display:grid;aspect-ratio:1;width:min(100%,18cqh);justify-self:center;border:2px dashed #e0b98a;border-radius:10px;background:#fff}.carry26 svg{width:100%;height:100%;animation:hop .45s ease}
+.eqs26{display:grid;grid-template-columns:repeat(3,min(31cqw,46cqh));grid-auto-rows:min(31cqw,46cqh);align-content:center;justify-content:center;gap:8px;width:100cqw;height:100cqh}.eqs26.n4{grid-template-columns:repeat(2,min(46cqw,46cqh));grid-auto-rows:min(46cqw,46cqh)}
+@container stage (min-aspect-ratio:2/1){.eqs26.n4,.eqs26.n6{grid-template-columns:repeat(var(--c,6),min(15.5cqw,90cqh));grid-auto-rows:min(15.5cqw,90cqh)}.eqs26.n4{--c:4;grid-template-columns:repeat(4,min(23cqw,90cqh));grid-auto-rows:min(23cqw,90cqh)}}
+.eqs26.sp26{grid-template-columns:repeat(2,min(48cqw,62cqh));grid-auto-rows:auto}.eqs26.sp26 .eq26{aspect-ratio:120/90;padding:2px}
+@container stage (min-aspect-ratio:2/1){.eqs26.sp26{grid-template-columns:repeat(2,min(48cqw,60cqh));grid-auto-rows:auto}}
+.eq26{display:grid;min-width:0;min-height:0;padding:8%;border:4px solid #dceaf4;border-radius:22px;background:#fff}.eq26>svg{width:100%;height:100%;min-width:0;min-height:0}.stage.choose .eq26{border-color:#b9dcc6}.eq26.right26{border-color:var(--ok);box-shadow:0 0 0 4px #c7edd7;animation:hop .45s ease}
+@keyframes drive26{50%{transform:translateX(-4%)}100%{transform:translateX(0)}}
+@media (prefers-reduced-motion:reduce){.truck26.go26>svg,.room26.in26,.carry26 svg,.eq26.right26{animation:none}}

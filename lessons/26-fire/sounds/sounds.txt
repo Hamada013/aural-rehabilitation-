@@ -1,0 +1,99 @@
+Sounds for lesson 26-fire · spoken: Syrian (written text in the app: standard Arabic)
+Record each Syrian line as sounds/sy/<number>.m4a (a girl line: <number>f.m4a); the English line goes in sounds/en/<number>.m4a. Missing files use the device voice until you add them.
+Columns: file, spoken line, English, use, written line.
+
+1.m4a	أهلاً! اليوم رح نلعب مع رجال الإطفاء.	Hello! Today we’ll play with the firefighters.	(Start)	أهلاً! اليوم سنلعب مع رجال الإطفاء.
+2.m4a	اسمع منيح.	Listen carefully.	(Before each station)	اسمع جيداً.
+2f.m4a	اسمعي منيح.		(for a girl)	اسمعي جيداً.
+3.m4a	برافو!	Well done!	(Station done)	رائع!
+4.m4a	اسمع كمان مرة.	Listen again.	(After a wrong choice)	اسمع مرة أخرى.
+4f.m4a	اسمعي كمان مرة.		(for a girl)	اسمعي مرة أخرى.
+5.m4a	خلصنا! شاطر كتير.	All done! Great job.	(Lesson done)	انتهينا! عمل رائع.
+5f.m4a	خلصنا! شاطرة كتير.		(for a girl)	انتهينا! عمل رائع.
+6.m4a	يلا نعمل سيارة الإطفاء.	Let’s build the fire engine.	(Fire engine · intro)	هيا نصنع شاحنة الإطفاء.
+7.m4a	يلا نزور مركز الإطفاء.	Let’s visit the fire station.	(Fire station visit · intro)	هيا نزور مركز الإطفاء.
+8.m4a	يلا نغنّي غنية رجال الإطفاء.	Let’s sing the firefighters’ song.	(Firefighters’ song · intro)	هيا نغنّي أغنية رجال الإطفاء.
+9.m4a	وين العدّة؟ يلا ندوّر.	Where is the equipment? Let’s look.	(Find the equipment · intro)	أين المعدّات؟ هيا نبحث.
+10.m4a	منركّب… السلّم.	We put on… the ladder.	(Fire engine · L1)	نركّب… السلّم.
+11.m4a	منركّب… الزمّور.	We put on… the siren.	(Fire engine · L1)	نركّب… صفّارة الإنذار.
+12.m4a	منركّب… الدواليب.	We put on… the wheels.	(Fire engine · L1)	نركّب… العجلات.
+13.m4a	منركّب… النبريش.	We put on… the hose.	(Fire engine · L1)	نركّب… الخرطوم.
+14.m4a	منركّب… الشبّاك.	We put on… the window.	(Fire engine · L1)	نركّب… النافذة.
+15.m4a	منركّب… الباب.	We put on… the door.	(Fire engine · L1)	نركّب… الباب.
+16.m4a	منركّب الشبّاك والدواليب.	We put on the window and the wheels.	(Fire engine · L2 (two parts))	نركّب النافذة والعجلات.
+17.m4a	منركّب السلّم والباب.	We put on the ladder and the door.	(Fire engine · L2 (two parts))	نركّب السلّم والباب.
+18.m4a	منركّب الزمّور والنبريش.	We put on the siren and the hose.	(Fire engine · L2 (two parts))	نركّب صفّارة الإنذار والخرطوم.
+19.m4a	منركّب الدواليب والسلّم.	We put on the wheels and the ladder.	(Fire engine · L2 (two parts))	نركّب العجلات والسلّم.
+20.m4a	منركّب الباب والزمّور.	We put on the door and the siren.	(Fire engine · L2 (two parts))	نركّب الباب وصفّارة الإنذار.
+21.m4a	منركّب النبريش والشبّاك.	We put on the hose and the window.	(Fire engine · L2 (two parts))	نركّب الخرطوم والنافذة.
+22.m4a	بدّي الشي اللي… منطلع فيه لفوق.	I want the part we climb to go up high.	(Fire engine · L3 (what it does))	أريد الشيء الذي… نصعد به إلى مكان عالٍ.
+23.m4a	بدّي الشي اللي… بيعمل صوت عالي: نينو نينو.	I want the part that makes a loud noise: nee-naw.	(Fire engine · L3 (what it does))	أريد الشيء الذي… يصدر صوتاً عالياً: نينو نينو.
+24.m4a	بدّي الشي اللي… بيدوروا لتمشي السيارة.	I want the part that turns to make the truck go.	(Fire engine · L3 (what it does))	أريد الشيء الذي… يدور لتمشي الشاحنة.
+25.m4a	بدّي الشي اللي… بتطلع منه المي.	I want the part that water comes out of.	(Fire engine · L3 (what it does))	أريد الشيء الذي… يخرج منه الماء.
+26.m4a	بدّي الشي اللي… منطلّع منه عالطريق.	I want the part we look out at the road through.	(Fire engine · L3 (what it does))	أريد الشيء الذي… ننظر منه إلى الطريق.
+27.m4a	بدّي الشي اللي… منفتحه لنركب.	I want the part we open to get in.	(Fire engine · L3 (what it does))	أريد الشيء الذي… نفتحه لنركب.
+28.m4a	نينو نينو! السيارة جاهزة.	Nee-naw! The fire engine is ready.	(Fire engine · after each)	نينو نينو! الشاحنة جاهزة.
+29.m4a	الصبي رايح… عالمطبخ.	The boy goes to… the kitchen.	(Fire station visit · L1)	يذهب الولد إلى… المطبخ.
+30.m4a	الصبي رايح… على غرفة النوم.	The boy goes to… the bedroom.	(Fire station visit · L1)	يذهب الولد إلى… غرفة النوم.
+31.m4a	الصبي رايح… عالكراج.	The boy goes to… the garage.	(Fire station visit · L1)	يذهب الولد إلى… المرآب.
+32.m4a	الصبي رايح… عالمكتب.	The boy goes to… the office.	(Fire station visit · L1)	يذهب الولد إلى… المكتب.
+33.m4a	حطّ البنت بغرفة النوم.	Put the girl in the bedroom.	(Fire station visit · L2 (who + room))	ضع البنت في غرفة النوم.
+33f.m4a	حطّي البنت بغرفة النوم.		(for a girl)	ضعي البنت في غرفة النوم.
+34.m4a	حطّ الصبي بالكراج.	Put the boy in the garage.	(Fire station visit · L2 (who + room))	ضع الولد في المرآب.
+34f.m4a	حطّي الصبي بالكراج.		(for a girl)	ضعي الولد في المرآب.
+35.m4a	حطّ البنت بالمطبخ.	Put the girl in the kitchen.	(Fire station visit · L2 (who + room))	ضع البنت في المطبخ.
+35f.m4a	حطّي البنت بالمطبخ.		(for a girl)	ضعي البنت في المطبخ.
+36.m4a	حطّ الصبي بالمكتب.	Put the boy in the office.	(Fire station visit · L2 (who + room))	ضع الولد في المكتب.
+36f.m4a	حطّي الصبي بالمكتب.		(for a girl)	ضعي الولد في المكتب.
+37.m4a	حطّ الصبي بغرفة النوم.	Put the boy in the bedroom.	(Fire station visit · L2 (who + room))	ضع الولد في غرفة النوم.
+37f.m4a	حطّي الصبي بغرفة النوم.		(for a girl)	ضعي الولد في غرفة النوم.
+38.m4a	حطّ البنت بالكراج.	Put the girl in the garage.	(Fire station visit · L2 (who + room))	ضع البنت في المرآب.
+38f.m4a	حطّي البنت بالكراج.		(for a girl)	ضعي البنت في المرآب.
+39.m4a	حطّ الصبي اللي عالكرسي المتحرّك بالمطبخ.	Put the boy in the wheelchair in the kitchen.	(Fire station visit · L3 (who + how + room))	ضع الولد الذي على الكرسي المتحرّك في المطبخ.
+39f.m4a	حطّي الصبي اللي عالكرسي المتحرّك بالمطبخ.		(for a girl)	ضعي الولد الذي على الكرسي المتحرّك في المطبخ.
+40.m4a	حطّ البنت القاعدة على ركبها بالكراج.	Put the girl who is kneeling in the garage.	(Fire station visit · L3 (who + how + room))	ضع البنت الراكعة في المرآب.
+40f.m4a	حطّي البنت القاعدة على ركبها بالكراج.		(for a girl)	ضعي البنت الراكعة في المرآب.
+41.m4a	حطّ الصبي الواقف بغرفة النوم.	Put the boy who is standing in the bedroom.	(Fire station visit · L3 (who + how + room))	ضع الولد الواقف في غرفة النوم.
+41f.m4a	حطّي الصبي الواقف بغرفة النوم.		(for a girl)	ضعي الولد الواقف في غرفة النوم.
+42.m4a	حطّ البنت اللي عالكرسي المتحرّك بالمكتب.	Put the girl in the wheelchair in the office.	(Fire station visit · L3 (who + how + room))	ضع البنت التي على الكرسي المتحرّك في المكتب.
+42f.m4a	حطّي البنت اللي عالكرسي المتحرّك بالمكتب.		(for a girl)	ضعي البنت التي على الكرسي المتحرّك في المكتب.
+43.m4a	حطّ الصبي القاعد على ركبه بالمكتب.	Put the boy who is kneeling in the office.	(Fire station visit · L3 (who + how + room))	ضع الولد الراكع في المكتب.
+43f.m4a	حطّي الصبي القاعد على ركبه بالمكتب.		(for a girl)	ضعي الولد الراكع في المكتب.
+44.m4a	حطّ البنت الواقفة بالمطبخ.	Put the girl who is standing in the kitchen.	(Fire station visit · L3 (who + how + room))	ضع البنت الواقفة في المطبخ.
+44f.m4a	حطّي البنت الواقفة بالمطبخ.		(for a girl)	ضعي البنت الواقفة في المطبخ.
+45.m4a	مرحبا! أهلاً فيكن بمركز الإطفاء.	Hello! Welcome to the fire station.	(Fire station visit · after each)	مرحباً! أهلاً بكم في مركز الإطفاء.
+46.m4a	بالصف… خمسة رجال إطفاء!	In a row… five firefighters!	(Firefighters’ song · L1 (sing it))	في الصف… خمسة رجال إطفاء!
+47.m4a	بالصف… أربعة رجال إطفاء!	In a row… four firefighters!	(Firefighters’ song · L1 (sing it))	في الصف… أربعة رجال إطفاء!
+48.m4a	بالصف… تلاتة رجال إطفاء!	In a row… three firefighters!	(Firefighters’ song · L1 (sing it))	في الصف… ثلاثة رجال إطفاء!
+49.m4a	بالصف… رجلين إطفاء!	In a row… two firefighters!	(Firefighters’ song · L1 (sing it))	في الصف… رجلا إطفاء!
+50.m4a	بالصف… رجل إطفاء واحد!	In a row… one firefighter!	(Firefighters’ song · L1 (sing it))	في الصف… رجل إطفاء واحد!
+51.m4a	تلاتة عم يسحبوا النبريش.	Three pull the hose.	(Firefighters’ song · L2 (how many + what they do))	ثلاثة يسحبون الخرطوم.
+52.m4a	تنين عم يطلعوا عالسلّم.	Two climb the ladder.	(Firefighters’ song · L2 (how many + what they do))	اثنان يصعدون السلّم.
+53.m4a	أربعة عم يرشّوا المي.	Four spray the water.	(Firefighters’ song · L2 (how many + what they do))	أربعة يرشّون الماء.
+54.m4a	خمسة عم يسحبوا النبريش.	Five pull the hose.	(Firefighters’ song · L2 (how many + what they do))	خمسة يسحبون الخرطوم.
+55.m4a	واحد عم يطلع عالسلّم.	One climbs the ladder.	(Firefighters’ song · L2 (how many + what they do))	واحد يصعد السلّم.
+56.m4a	الأوّل حامل الخوذة، والتاني حامل السلّم، والتالت حامل النبريش.	The first carries the helmet, the second carries the ladder, and the third carries the hose.	(Firefighters’ song · L3 (first, second, third))	الأوّل يحمل الخوذة، والثاني يحمل السلّم، والثالث يحمل الخرطوم.
+57.m4a	الأوّل حامل الجزمة، والتاني حامل الخوذة، والتالت حامل البيل.	The first carries the boots, the second carries the helmet, and the third carries the torch.	(Firefighters’ song · L3 (first, second, third))	الأوّل يحمل الجزمة، والثاني يحمل الخوذة، والثالث يحمل المصباح.
+58.m4a	الأوّل حامل النبريش، والتاني حامل الجاكيت، والتالت حامل طفّاية الحريق.	The first carries the hose, the second carries the jacket, and the third carries the fire extinguisher.	(Firefighters’ song · L3 (first, second, third))	الأوّل يحمل الخرطوم، والثاني يحمل المعطف، والثالث يحمل طفّاية الحريق.
+59.m4a	الأوّل حامل البيل، والتاني حامل السلّم، والتالت حامل الجزمة.	The first carries the torch, the second carries the ladder, and the third carries the boots.	(Firefighters’ song · L3 (first, second, third))	الأوّل يحمل المصباح، والثاني يحمل السلّم، والثالث يحمل الجزمة.
+60.m4a	الأوّل حامل طفّاية الحريق، والتاني حامل الخوذة، والتالت حامل الجاكيت.	The first carries the fire extinguisher, the second carries the helmet, and the third carries the jacket.	(Firefighters’ song · L3 (first, second, third))	الأوّل يحمل طفّاية الحريق، والثاني يحمل الخوذة، والثالث يحمل المعطف.
+61.m4a	انطفت النار! شكراً يا رجال الإطفاء.	The fire is out! Thank you, firefighters.	(Firefighters’ song · the end)	انطفأت النار! شكراً يا رجال الإطفاء.
+62.m4a	وين… الخوذة؟	Where is… the helmet?	(Find the equipment · L1)	أين… الخوذة؟
+63.m4a	وين… الجزمة؟	Where are… the boots?	(Find the equipment · L1)	أين… الجزمة؟
+64.m4a	وين… النبريش؟	Where is… the hose?	(Find the equipment · L1)	أين… الخرطوم؟
+65.m4a	وين… البيل؟	Where is… the torch?	(Find the equipment · L1)	أين… المصباح؟
+66.m4a	وين… طفّاية الحريق؟	Where is… the fire extinguisher?	(Find the equipment · L1)	أين… طفّاية الحريق؟
+67.m4a	وين… الجاكيت؟	Where is… the jacket?	(Find the equipment · L1)	أين… المعطف؟
+68.m4a	وين الشي اللي منلبسه عالراس؟	Where is the thing we wear on our head?	(Find the equipment · L2 (what it is for))	أين الشيء الذي نلبسه على الرأس؟
+69.m4a	وين الشي اللي منلبسه بإجرينا؟	Where is the thing we wear on our feet?	(Find the equipment · L2 (what it is for))	أين الشيء الذي نلبسه في القدمين؟
+70.m4a	وين الشي اللي بتطلع منه المي؟	Where is the thing that water comes out of?	(Find the equipment · L2 (what it is for))	أين الشيء الذي يخرج منه الماء؟
+71.m4a	وين الشي اللي بيضوّي بالعتمة؟	Where is the thing that shines in the dark?	(Find the equipment · L2 (what it is for))	أين الشيء الذي يضيء في العتمة؟
+72.m4a	وين الشي اللي منطفّي فيه نار صغيرة؟	Where is the thing that puts out a small fire?	(Find the equipment · L2 (what it is for))	أين الشيء الذي نطفئ به ناراً صغيرة؟
+73.m4a	وين الشي اللي بيحمي الجسم من النار؟	Where is the thing that keeps the body safe from fire?	(Find the equipment · L2 (what it is for))	أين الشيء الذي يحمي الجسم من النار؟
+74.m4a	الخوذة عالطاولة.	The helmet is on the table.	(Find the equipment · L3 (thing + where + what))	الخوذة على الطاولة.
+75.m4a	الجزمة تحت الكرسي.	The boots are under the chair.	(Find the equipment · L3 (thing + where + what))	الجزمة تحت الكرسي.
+76.m4a	البيل جنب الصندوق.	The torch is beside the box.	(Find the equipment · L3 (thing + where + what))	المصباح بجانب الصندوق.
+77.m4a	الجاكيت تحت الطاولة.	The jacket is under the table.	(Find the equipment · L3 (thing + where + what))	المعطف تحت الطاولة.
+78.m4a	طفّاية الحريق جنب الكرسي.	The fire extinguisher is beside the chair.	(Find the equipment · L3 (thing + where + what))	طفّاية الحريق بجانب الكرسي.
+79.m4a	النبريش عالصندوق.	The hose is on the box.	(Find the equipment · L3 (thing + where + what))	الخرطوم على الصندوق.
+80.m4a	لقيناه!	We found it!	(Find the equipment · after each)	وجدناه!

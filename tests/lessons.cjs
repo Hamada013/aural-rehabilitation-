@@ -287,6 +287,17 @@ for(const[o,v]of Object.entries(D.objects))assert.ok(Object.values(D.objects).fi
  for(const[j,v]of Object.entries(N.jobs)){assert.ok(A.workers.includes(j));assert.ok(A.places.includes(v[2]));v[5].forEach(t=>assert.ok(A.tools.includes(t)&&N.tools[t],t));}
  console.log(`PASS: lesson 25 has ${N.sounds.length} sounds, all rounds and pictures complete.`);
 }
+// Lesson 26 · رجال الإطفاء
+{
+ const d=path.join(root,'lessons/26-fire'),w={};for(const f of ['data.js','art.js'])new Function('window',fs.readFileSync(path.join(d,f),'utf8'))(w);
+ const N=w.MY_FIRE,A=w.FIRE_ART,k=new Set(N.sounds.map(s=>s.key)),n=x=>assert.ok(k.has(x),'lesson 26 missing sound '+x);
+ assert.equal(k.size,N.sounds.length);for(const s of N.sounds)assert.ok(s.text&&s.textEn&&!/undefined/.test(s.text+s.textEn),s.key);
+ ['welcome','listen','bravo','again','done','vroom','hello','out','got',...N.stations.map(s=>'intro.'+s.id)].forEach(n);
+ N.a1.forEach(x=>{n('part.'+x);n('job.'+x);});N.a2.forEach(x=>n('part2.'+x.join('.')));N.b1.forEach(x=>n('room.'+x));N.b2.forEach(x=>n('room2.'+x.join('.')));N.b3.forEach(x=>n('room3.'+x.join('.')));
+ N.c1.forEach(x=>n('row.'+x));N.c2.forEach(x=>n('act.'+x.join('.')));N.c3.forEach(x=>n('carry.'+x.join('.')));N.d1.forEach(x=>{n('find.'+x);n('what.'+x);});N.d3.forEach(x=>n('spot.'+x.join('.')));
+ for(const[a,b]of [['parts','parts'],['rooms','rooms'],['equip','equipment'],['refs','refs'],['positions','positions']])for(const x of Object.keys(N[a]))assert.ok(A[b].includes(x),x);
+ console.log(`PASS: lesson 26 has ${N.sounds.length} sounds, all rounds and pictures complete.`);
+}
 // A step with several answers must wait for all of them.
 for(const l of fs.readdirSync(path.join(root,'lessons'))){const f=path.join(root,'lessons',l,'game.js');if(!fs.existsSync(f))continue;const s=fs.readFileSync(f,'utf8');if(/\banswers:/.test(s))assert.ok(s.includes('run.got.length<'),l+': a two-answer step ends after one');}
 execFileSync(process.execPath,[path.join(root,'scripts/sounds-list.cjs'),'--check'],{stdio:'inherit'});
