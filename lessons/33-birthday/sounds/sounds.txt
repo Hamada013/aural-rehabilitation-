@@ -1,0 +1,88 @@
+Sounds for lesson 33-birthday · spoken: Syrian (written text in the app: standard Arabic)
+Record each Syrian line as sounds/sy/<number>.m4a (a girl line: <number>f.m4a); the English line goes in sounds/en/<number>.m4a. Missing files use the device voice until you add them.
+Columns: file, spoken line, English, use, written line.
+
+1.m4a	أهلين! اليوم عيد ميلاد سامي.	Hello! Today is Sami’s birthday.	(Start)	أهلاً! اليوم عيد ميلاد سامي.
+2.m4a	اسمع منيح.	Listen carefully.	(Before each station)	اسمع جيداً.
+2f.m4a	اسمعي منيح.		(for a girl)	اسمعي جيداً.
+3.m4a	برافو!	Well done!	(Station done)	رائع!
+4.m4a	اسمع كمان مرة.	Listen again.	(After a wrong choice)	اسمع مرة أخرى.
+4f.m4a	اسمعي كمان مرة.		(for a girl)	اسمعي مرة أخرى.
+5.m4a	خلصنا! شاطر كتير.	All done! Great job.	(Lesson done)	انتهينا! عمل رائع.
+5f.m4a	خلصنا! شاطرة كتير.		(for a girl)	انتهينا! عمل رائع.
+6.m4a	يلا نقرا القصة.	Let’s read the story.	(The story · intro)	هيا نقرأ القصة.
+7.m4a	شو بدنا للحفلة؟	What do we need for the party?	(Things · intro)	ماذا نحتاج للحفلة؟
+8.m4a	شو صار بالقصة؟	What happened in the story?	(What happened · intro)	ماذا حدث في القصة؟
+9.m4a	يلا نرتّب القصة.	Let’s put the story in order.	(Story order · intro)	هيا نرتّب القصة.
+10.m4a	وخلصت الحفلة!	And the party is over!	(The story · the end)	وانتهت الحفلة!
+11.m4a	اليوم عيد ميلاد سامي. علّقت ماما البالونات.	Today is Sami’s birthday. Mum hung up the balloons.	(The story · page 1)	اليوم عيد ميلاد سامي. علّقت ماما البالونات.
+12.m4a	اليوم صار عمري خمس سنين!	Today I’m five!	(The story · page 1 (who said it, L2–3))	اليوم عمري خمس سنوات!
+13.m4a	شو علّقت ماما؟	What did Mum hang up?	(The story · page 1 question (L3))	ماذا علّقت ماما؟
+14.m4a	عملت ماما وتيتا الكاتو.	Mum and Granny made the cake.	(The story · page 2)	صنعت ماما والجدّة الكعكة.
+15.m4a	الكاتو بالشوكولا!	It’s a chocolate cake!	(The story · page 2 (who said it, L2–3))	الكعكة بالشوكولا!
+16.m4a	شو عملت ماما وتيتا؟	What did Mum and Granny make?	(The story · page 2 question (L3))	ماذا صنعت ماما والجدّة؟
+17.m4a	إجوا الرفقات، ولبس الكل الطواقي.	The friends came, and everyone put on party hats.	(The story · page 3)	جاء الأصدقاء، ولبس الجميع القبّعات.
+18.m4a	أهلا وسهلا! تفضّلوا!	Welcome!	(The story · page 3 (who said it, L2–3))	أهلاً وسهلاً!
+19.m4a	شو لبس الكل على راسن؟	What did everyone wear on their heads?	(The story · page 3 question (L3))	ماذا لبس الجميع على رؤوسهم؟
+20.m4a	جابت ليلى هدية كبيرة.	Laila brought a big present.	(The story · page 4)	أحضرت ليلى هديّة كبيرة.
+21.m4a	هاي إلك يا سامي!	This is for you, Sami!	(The story · page 4 (who said it, L2–3))	هذه لك يا سامي!
+22.m4a	شو جابت ليلى؟	What did Laila bring?	(The story · page 4 question (L3))	ماذا أحضرت ليلى؟
+23.m4a	ولّع بابا خمس شمعات عالكاتو.	Dad lit five candles on the cake.	(The story · page 5)	أشعل بابا خمس شمعات على الكعكة.
+24.m4a	انتبهوا، النار شوب!	Careful, the fire is hot!	(The story · page 5 (who said it, L2–3))	انتبهوا، النار حارّة!
+25.m4a	شو ولّع بابا؟	What did Dad light?	(The story · page 5 question (L3))	ماذا أشعل بابا؟
+26.m4a	غنّى الكل حوالي الكاتو: سنة حلوة يا جميل!	Everyone sang around the cake: Happy birthday!	(The story · page 6)	غنّى الجميع حول الكعكة: سنة حلوة يا جميل!
+27.m4a	كل سنة وإنت سالم يا سامي!	Many happy returns, Sami!	(The story · page 6 (who said it, L2–3))	كلّ عام وأنت بخير يا سامي!
+28.m4a	حوالي شو غنّى الكل؟	What did everyone sing around?	(The story · page 6 question (L3))	حول ماذا غنّى الجميع؟
+29.m4a	نفخ سامي الشمعات. فووو!	Sami blew out the candles. Whoosh!	(The story · page 7)	نفخ سامي الشمعات. فووو!
+30.m4a	تمنّى شي!	Make a wish!	(The story · page 7 (who said it, L2–3))	تمنَّ أمنية!
+31.m4a	شو نفخ سامي؟	What did Sami blow out?	(The story · page 7 question (L3))	ماذا نفخ سامي؟
+32.m4a	فتح سامي الهدية… شو في بالصندوق؟	Sami opened the present… what is in the box?	(The story · page 8)	فتح سامي الهديّة… ماذا في الصندوق؟
+33.m4a	عم يتحرّك!	It’s moving!	(The story · page 8 (who said it, L2–3))	إنّه يتحرّك!
+34.m4a	شو فتح سامي؟	What did Sami open?	(The story · page 8 question (L3))	ماذا فتح سامي؟
+35.m4a	بالصندوق في بسّة بيضا زغيرة!	In the box is a little white kitten!	(The story · page 9)	في الصندوق قطّة بيضاء صغيرة!
+36.m4a	شو رح تسمّيها يا سامي؟	What will you call her, Sami?	(The story · page 9 (who said it, L2–3))	ماذا ستسمّيها يا سامي؟
+37.m4a	شو كان بالصندوق؟	What was in the box?	(The story · page 9 question (L3))	ماذا كان في الصندوق؟
+38.m4a	سمّاها سامي «تلجة»، لأنها بيضا متل التلج.	Sami called her “Snowy”, because she is white like snow.	(The story · page 10)	سمّاها سامي «ثلجة»، لأنّها بيضاء مثل الثلج.
+39.m4a	أهلين يا تلجة!	Hello, Snowy!	(The story · page 10 (who said it, L2–3))	أهلاً يا ثلجة!
+40.m4a	مين هي تلجة؟	Who is Snowy?	(The story · page 10 question (L3))	من هي ثلجة؟
+41.m4a	ماما عم تعلّق البالونات.	Mum hangs up the balloons.	(What happened / story order)	ماما تعلّق البالونات.
+42.m4a	ماما وتيتا عم يعملوا الكاتو.	Mum and Granny make the cake.	(What happened / story order)	ماما والجدّة تصنعان الكعكة.
+43.m4a	الرفقات عم يوصلوا.	The friends arrive.	(What happened / story order)	الأصدقاء يصلون.
+44.m4a	ليلى حاملة الهدية.	Laila carries the present.	(What happened / story order)	ليلى تحمل الهديّة.
+45.m4a	بابا عم يولّع الشمعات.	Dad lights the candles.	(What happened / story order)	بابا يشعل الشمعات.
+46.m4a	الكل عم يغنّوا.	Everyone sings.	(What happened / story order)	الجميع يغنّون.
+47.m4a	سامي عم ينفخ الشمعات.	Sami blows out the candles.	(What happened / story order)	سامي ينفخ الشمعات.
+48.m4a	سامي عم يفتح الهدية.	Sami opens the present.	(What happened / story order)	سامي يفتح الهديّة.
+49.m4a	سامي عم يحمل البسّة.	Sami holds the kitten.	(What happened / story order)	سامي يحمل القطّة.
+50.m4a	سامي عم يسمّي البسّة تلجة.	Sami names the kitten Snowy.	(What happened / story order)	سامي يسمّي القطّة ثلجة.
+51.m4a	بعد ما علّقت ماما البالونات… شو صار؟	After Mum hung up the balloons… what happened?	(What happened · L3 (what next))	بعدما علّقت ماما البالونات… ماذا حدث؟
+52.m4a	بعد ما عملوا الكاتو… شو صار؟	After they made the cake… what happened?	(What happened · L3 (what next))	بعدما صنعتا الكعكة… ماذا حدث؟
+53.m4a	بعد ما وصلوا الرفقات… شو صار؟	After the friends arrived… what happened?	(What happened · L3 (what next))	بعدما وصل الأصدقاء… ماذا حدث؟
+54.m4a	بعد ما جابت ليلى الهدية… شو صار؟	After Laila brought the present… what happened?	(What happened · L3 (what next))	بعدما أحضرت ليلى الهديّة… ماذا حدث؟
+55.m4a	بعد ما ولّع بابا الشمعات… شو صار؟	After Dad lit the candles… what happened?	(What happened · L3 (what next))	بعدما أشعل بابا الشمعات… ماذا حدث؟
+56.m4a	بعد ما غنّى الكل… شو صار؟	After everyone sang… what happened?	(What happened · L3 (what next))	بعدما غنّى الجميع… ماذا حدث؟
+57.m4a	بعد ما نفخ سامي الشمعات… شو صار؟	After Sami blew out the candles… what happened?	(What happened · L3 (what next))	بعدما نفخ سامي الشمعات… ماذا حدث؟
+58.m4a	بعد ما فتح سامي الهدية… شو صار؟	After Sami opened the present… what happened?	(What happened · L3 (what next))	بعدما فتح سامي الهديّة… ماذا حدث؟
+59.m4a	بعد ما لقى سامي البسّة… شو صار؟	After Sami found the kitten… what happened?	(What happened · L3 (what next))	بعدما وجد سامي القطّة… ماذا حدث؟
+60.m4a	للحفلة بدنا… الكاتو.	For the party we need… the cake.	(Things · L1)	للحفلة نحتاج… الكعكة.
+61.m4a	للحفلة بدنا… البالون.	For the party we need… the balloon.	(Things · L1)	للحفلة نحتاج… البالون.
+62.m4a	للحفلة بدنا… الشمعة.	For the party we need… the candle.	(Things · L1)	للحفلة نحتاج… الشمعة.
+63.m4a	للحفلة بدنا… الهدية.	For the party we need… the present.	(Things · L1)	للحفلة نحتاج… الهديّة.
+64.m4a	للحفلة بدنا… الطاقية.	For the party we need… the party hat.	(Things · L1)	للحفلة نحتاج… القبّعة.
+65.m4a	للحفلة بدنا… الكرت.	For the party we need… the card.	(Things · L1)	للحفلة نحتاج… البطاقة.
+66.m4a	بدنا البالون والكاتو.	We need the balloon and the cake.	(Things · L2 (two))	نحتاج البالون والكعكة.
+67.m4a	بدنا الشمعة والهدية.	We need the candle and the present.	(Things · L2 (two))	نحتاج الشمعة والهديّة.
+68.m4a	بدنا الطاقية والكرت.	We need the party hat and the card.	(Things · L2 (two))	نحتاج القبّعة والبطاقة.
+69.m4a	بدنا الكاتو والشمعة.	We need the cake and the candle.	(Things · L2 (two))	نحتاج الكعكة والشمعة.
+70.m4a	بدنا الهدية والطاقية.	We need the present and the party hat.	(Things · L2 (two))	نحتاج الهديّة والقبّعة.
+71.m4a	بدنا الكرت والبالون.	We need the card and the balloon.	(Things · L2 (two))	نحتاج البطاقة والبالون.
+72.m4a	حطّ الكاتو، وبعدين الشمعة، وبعدين الهدية عالطاولة.	Put the cake, then the candle, then the present on the table.	(Things · L3 (three in order))	ضع الكعكة، ثم الشمعة، ثم الهديّة على الطاولة.
+72f.m4a	حطّي الكاتو، وبعدين الشمعة، وبعدين الهدية عالطاولة.		(for a girl)	ضعي الكعكة، ثم الشمعة، ثم الهديّة على الطاولة.
+73.m4a	حطّ الطاقية، وبعدين البالون، وبعدين الكرت عالطاولة.	Put the party hat, then the balloon, then the card on the table.	(Things · L3 (three in order))	ضع القبّعة، ثم البالون، ثم البطاقة على الطاولة.
+73f.m4a	حطّي الطاقية، وبعدين البالون، وبعدين الكرت عالطاولة.		(for a girl)	ضعي القبّعة، ثم البالون، ثم البطاقة على الطاولة.
+74.m4a	حطّ الهدية، وبعدين الكاتو، وبعدين الطاقية عالطاولة.	Put the present, then the cake, then the party hat on the table.	(Things · L3 (three in order))	ضع الهديّة، ثم الكعكة، ثم القبّعة على الطاولة.
+74f.m4a	حطّي الهدية، وبعدين الكاتو، وبعدين الطاقية عالطاولة.		(for a girl)	ضعي الهديّة، ثم الكعكة، ثم القبّعة على الطاولة.
+75.m4a	حطّ الشمعة، وبعدين الكرت، وبعدين البالون عالطاولة.	Put the candle, then the card, then the balloon on the table.	(Things · L3 (three in order))	ضع الشمعة، ثم البطاقة، ثم البالون على الطاولة.
+75f.m4a	حطّي الشمعة، وبعدين الكرت، وبعدين البالون عالطاولة.		(for a girl)	ضعي الشمعة، ثم البطاقة، ثم البالون على الطاولة.
+76.m4a	حطّ البالون، وبعدين الهدية، وبعدين الشمعة عالطاولة.	Put the balloon, then the present, then the candle on the table.	(Things · L3 (three in order))	ضع البالون، ثم الهديّة، ثم الشمعة على الطاولة.
+76f.m4a	حطّي البالون، وبعدين الهدية، وبعدين الشمعة عالطاولة.		(for a girl)	ضعي البالون، ثم الهديّة، ثم الشمعة على الطاولة.

@@ -366,6 +366,17 @@ for(const[o,v]of Object.entries(D.objects))assert.ok(Object.values(D.objects).fi
  for(const x of Object.keys(N.who))assert.ok(A.who(x).includes('<svg'),x);
  console.log(`PASS: lesson 32 has ${N.sounds.length} sounds, all rounds and pictures complete.`);
 }
+// Lesson 33 · عيد ميلاد سامي
+{
+ const d=path.join(root,'lessons/33-birthday'),w={};for(const f of [path.join(root,'lessons/12-food/art.js'),path.join(d,'data.js'),path.join(d,'art.js')])new Function('window',fs.readFileSync(f,'utf8'))(w);
+ const N=w.MY_BIRTHDAY,A=w.BIRTHDAY_ART,k=new Set(N.sounds.map(s=>s.key)),n=x=>assert.ok(k.has(x),'lesson 33 missing sound '+x);
+ assert.equal(k.size,N.sounds.length);for(const s of N.sounds)assert.ok(s.text&&s.textEn&&!/undefined/.test(s.text+s.textEn),s.key);
+ ['welcome','listen','bravo','again','done','end',...N.stations.map(s=>'intro.'+s.id)].forEach(n);
+ N.pages.forEach((p,i)=>{['p','q','ask','ev'].forEach(z=>n(z+'.'+p.id));if(i<N.pages.length-1)n('next.'+p.id);assert.ok(A.pages.includes(p.id),p.id);for(const x of [p.word,p.ans])assert.ok(A.objects.includes(x),x);assert.ok(N.who[p.who],p.who);});
+ [...Object.keys(N.things),...Object.keys(N.more)].forEach(x=>assert.ok(A.objects.includes(x),x));Object.keys(N.things).forEach(x=>n('need.'+x));N.w2.forEach(x=>n('need2.'+x.join('.')));N.w3.forEach(x=>n('need3.'+x.join('.')));
+ for(const x of Object.keys(N.who))assert.ok(A.who(x).includes('<svg'),x);
+ console.log(`PASS: lesson 33 has ${N.sounds.length} sounds, all rounds and pictures complete.`);
+}
 // A step with several answers must wait for all of them.
 for(const l of fs.readdirSync(path.join(root,'lessons'))){const f=path.join(root,'lessons',l,'game.js');if(!fs.existsSync(f))continue;const s=fs.readFileSync(f,'utf8');if(/\banswers:/.test(s))assert.ok(s.includes('run.got.length<'),l+': a two-answer step ends after one');}
 execFileSync(process.execPath,[path.join(root,'scripts/sounds-list.cjs'),'--check'],{stdio:'inherit'});

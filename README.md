@@ -67,6 +67,7 @@ No emoji anywhere in the interface: icons are simple line drawings (`I.icon(name
 | 30 | سامي يركب المهر (Sami rides a pony) | `lessons/30-pony/` |
 | 31 | سامي يتسوّق (Sami goes shopping) | `lessons/31-shop/` |
 | 32 | سيران عند النهر (A picnic by the river) | `lessons/32-picnic/` |
+| 33 | عيد ميلاد سامي (Sami’s birthday) | `lessons/33-birthday/` |
 
 Each lesson folder holds `index.html`, `lesson.css`, `data.js` (all words, rounds and sound list), `art.js` (original SVG pictures), `game.js` and `cover.svg`. Pieces every lesson shares live in `assets/kit.js`: the therapist rating sheet, the book page flip, swipe, and the star burst.
 
@@ -243,6 +244,10 @@ A story lesson adapted (not translated) from a MED-EL reader: Sami and Mum shop 
 ### Lesson 32 · سيران عند النهر
 
 A story lesson adapted (not translated) from a MED-EL reader: a Syrian «سيران» by the river with Sami, his sister Salma, Mum, Dad and Arnoob — stepping stones, the mat, the grill, tea, fishing, a water pistol, a ball and watermelon. Stations as lesson 30. Food pictures come from lesson 12.
+
+### Lesson 33 · عيد ميلاد سامي
+
+A story lesson adapted (not translated) from a MED-EL reader: Sami’s fifth birthday — balloons, Granny’s cake, friends in party hats, five candles, «سنة حلوة يا جميل», and a white kitten called «ثلجة» in the present box. Stations as lesson 30. The cake picture comes from lesson 12.
 
 ## Recording list (PDF)
 

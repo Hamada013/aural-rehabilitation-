@@ -101,8 +101,8 @@ const SC={
  song:room()+table(40,80)+bigCake(58,26,.55)+put(body('granny','up'),4,10,.64)+put(body('laila','up'),118,24,.52)+ln('M60 16q4-6 8 0v-10M88 14q4-6 8 0v-10',2)+el(60,17,3,2,K)+el(88,15,3,2,K),
  blow:room('#fdf3e3')+table(60,90)+put(F('cake',0,0,80)+[22,31,40,49,58].map(c=>p(`M${c-2} 22h4v12h-4z`,'#7cc4e6')+ln(`M${c} 20q-3-4 0-8`,1.400,'#9aa7b2')).join(''),76,22,.6)+put(body('sami','out'),10,10,.7)+ln('M50 40h14M50 48h18M50 56h12',2,'#7cc4e6'),
  open:room()+p('M64 60h44v32H64z','#4f9bd9')+p('M58 30h56v10H58z','#7cc4e6','transform="rotate(-20 86 35)"')+ln('M78 56q-4-8 4-10M92 54q4-8 10-4',2)+put(body('sami','up'),12,12,.66),
- kitten:room()+put(body('sami','out'),40,10,.7)+put(KIT(.9),84,52)+p('M110 70h40v22h-40z','#4f9bd9'),
- name:room('#e8f4fb','#e9d7bd')+put(KIT(1.6),40,22)+put(body('sami','wave'),106,12,.6)+[[20,40],[136,26],[24,80],[104,8]].map(([x,y])=>ln(`M${x-5} ${y}h10M${x} ${y-5}v10M${x-4} ${y-4}l8 8M${x+4} ${y-4}l-8 8`,1.600,'#7cc4e6')).join('')
+ kitten:room()+p('M110 70h40v22h-40z','#4f9bd9')+put(body('sami','out'),30,10,.7)+put(KIT(.9),72,52),
+ name:room('#e8f4fb','#e9d7bd')+put(KIT(1.2),36,34)+put(body('sami','wave'),106,12,.6)+[[20,40],[136,26],[24,80],[104,8]].map(([x,y])=>ln(`M${x-5} ${y}h10M${x} ${y-5}v10M${x-4} ${y-4}l8 8M${x+4} ${y-4}l-8 8`,1.600,'#7cc4e6')).join('')
 };
 const page=id=>scene(SC[id]);
 const who=id=>HEAD[id]?svg(id==='sami'||id==='laila'?'-6 -18 64 120':'-6 -22 72 144',body(id,'wave'),'who-art'):obj(id);
