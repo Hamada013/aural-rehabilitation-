@@ -14,7 +14,7 @@ Columns: file, spoken line, English, use, written line.
 8.m4a	عطي الدبدوب الموزة.	Give teddy the banana.	(Snack time · L2)	أعطِ الدبدوب الموزة.
 9.m4a	قرمش قرمش… بسكوتة!	Crunch crunch… a biscuit!	(Snack time · L1)	قرمش قرمش… بسكويتة!
 10.m4a	عطي الدبدوب البسكوتة.	Give teddy the biscuit.	(Snack time · L2)	أعطِ الدبدوب البسكويتة.
-11.m4a	غلّ غلّ… حليب!	Glug glug… milk!	(Snack time · L1)	غُلغُل غُلغُل… حليب!
+11.m4a	يم يم… حليب!	Yum yum… milk!	(Snack time · L1)	يم يم… حليب!
 12.m4a	عطي الدبدوب الحليب.	Give teddy the milk.	(Snack time · L2)	أعطِ الدبدوب الحليب.
 13.m4a	نام نام… خبزة!	Yum yum… bread!	(Snack time · L1)	نام نام… خبز!
 14.m4a	عطي الدبدوب الخبزة.	Give teddy the bread.	(Snack time · L2)	أعطِ الدبدوب الخبز.
@@ -25,8 +25,8 @@ Columns: file, spoken line, English, use, written line.
 18.m4a	حطّ الكلب بالحمّام.	Put the dog in the bath.	(Bath time · L2)	ضع الكلب في الحمّام.
 18f.m4a	حطّي الكلب بالحمّام.		(for a girl)	ضعي الكلب في الحمّام.
 19.m4a	مياااو	Meeow	(Bath time · L1)	مياااو
-20.m4a	حطّ البسّة بالحمّام.	Put the cat in the bath.	(Bath time · L2)	ضع القطة في الحمّام.
-20f.m4a	حطّي البسّة بالحمّام.		(for a girl)	ضعي القطة في الحمّام.
+20.m4a	حطّ القطة بالحمّام.	Put the cat in the bath.	(Bath time · L2)	ضع القطة في الحمّام.
+20f.m4a	حطّي القطة بالحمّام.		(for a girl)	ضعي القطة في الحمّام.
 21.m4a	واك واك واك	Quack quack quack	(Bath time · L1)	واك واك واك
 22.m4a	حطّ البطّة بالحمّام.	Put the duck in the bath.	(Bath time · L2)	ضع البطة في الحمّام.
 22f.m4a	حطّي البطّة بالحمّام.		(for a girl)	ضعي البطة في الحمّام.
@@ -39,8 +39,8 @@ Columns: file, spoken line, English, use, written line.
 27.m4a	فيييق!	Wake up!	(Bedtime · L1)	استيييقظ!
 28.m4a	نيّم الدبدوب.	Put teddy to bed.	(Bedtime · L2)	نوّم الدبدوب.
 28f.m4a	نيّمي الدبدوب.		(for a girl)	نوّمي الدبدوب.
-29.m4a	نيّم البسّة.	Put the cat to bed.	(Bedtime · L2)	نوّم القطة.
-29f.m4a	نيّمي البسّة.		(for a girl)	نوّمي القطة.
+29.m4a	نيّم القطة.	Put the cat to bed.	(Bedtime · L2)	نوّم القطة.
+29f.m4a	نيّمي القطة.		(for a girl)	نوّمي القطة.
 30.m4a	خمس قرود عم ينطّوا عالتخت. هوب هوب! وقع واحد… أوبّا! الماما حكت الدكتور، والدكتور قال: لا! ما في نطّ عالتخت!	Five little monkeys jumping on the bed. Hop hop! One fell off… uh-oh! Mama called the doctor and the doctor said: No! No more jumping on the bed!	(Five little monkeys · page)	خمسة قرود تقفز على السرير. هوب هوب! وقع واحد… أوبّا! اتصلت الماما بالطبيب، فقال الطبيب: لا! لا قفز على السرير!
 31.m4a	وين الدكتور؟	Where is the doctor?	(Five little monkeys · question)	أين الطبيب؟
 32.m4a	أربع قرود عم ينطّوا عالتخت. هوب هوب! وقع واحد… أوبّا! الماما حكت الدكتور، والدكتور قال: لا! ما في نطّ عالتخت!	Four little monkeys jumping on the bed. Hop hop! One fell off… uh-oh! Mama called the doctor and the doctor said: No! No more jumping on the bed!	(Five little monkeys · page)	أربعة قرود تقفز على السرير. هوب هوب! وقع واحد… أوبّا! اتصلت الماما بالطبيب، فقال الطبيب: لا! لا قفز على السرير!

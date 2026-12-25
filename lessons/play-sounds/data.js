@@ -24,7 +24,7 @@ const LESSONS={
    it('food:apple','نام نام… تفاحة!','أعطِ الدبدوب التفاحة.','Yum yum… an apple!','Give teddy the apple.'),
    it('food:banana','نام نام… موزة!','أعطِ الدبدوب الموزة.','Yum yum… a banana!','Give teddy the banana.'),
    it('food:biscuit','قرمش قرمش… بسكويتة!','أعطِ الدبدوب البسكويتة.','Crunch crunch… a biscuit!','Give teddy the biscuit.'),
-   it('food:milk','غُلغُل غُلغُل… حليب!','أعطِ الدبدوب الحليب.','Glug glug… milk!','Give teddy the milk.'),
+   it('food:milk','يم يم… حليب!','أعطِ الدبدوب الحليب.','Yum yum… milk!','Give teddy the milk.'),
    it('food:bread','نام نام… خبز!','أعطِ الدبدوب الخبز.','Yum yum… bread!','Give teddy the bread.')]},
   {id:'bath',title:'وقت الحمّام',titleEn:'Bath time',icon:'bath',coach:'highlight',scene:'tub',items:[
    it('animal:cow','مووووووو','ضع البقرة في الحمّام.','Mooooo','Put the cow in the bath.'),
@@ -96,7 +96,7 @@ const SONGS={
   textEn:`${['','One little monkey','Two little monkeys','Three little monkeys','Four little monkeys','Five little monkeys'][n]} jumping on the bed. Hop hop! One fell off… uh-oh! Mama called the doctor and the doctor said: No! No more jumping on the bed!`,
   q:n%2?'أين الطبيب؟':'أين الماما؟',qEn:n%2?'Where is the doctor?':'Where is Mama?',ans:n%2?'monkey:doc':'monkey:mom',alt:[n%2?'monkey:mom':'monkey:doc','monkey:sit']})),
  walk:[['bee','knee','نحلة','ركبتي','الركبة','a bee','my knee'],['bird','nose','عصفورة','أنفي','الأنف','a bird','my nose'],['cat','ear','قطة','أذني','الأذن','a cat','my ear'],['duck','toes','بطة','أصابيعي','الأصابيع','a duck','my toes']].map(([a,b,an,bn,qn,aEn,bEn])=>({
-  pic:a==='bee'||a==='bird'?'body:'+a:'animal:'+a,text:`نمشي نمشي نمشي… هذه ${an}! ${an} ${an}، تعالي إلى ${bn}.`,textEn:`Walk, walk, walking… we see ${aEn}! Come and sit on ${bEn}.`,
+  pic:a==='bee'||a==='bird'?'body:'+a:'animal:'+a,text:`نمشي نمشي نمشي… هذه ${an}! ${an} ${an}، وقفت على ${bn}.`,textEn:`Walk, walk, walking… we see ${aEn}! It landed on ${bEn}.`,
   q:`أين ${qn}؟`,qEn:`Where is ${bEn.replace('my ','the ')}?`,ans:'body:'+b,alt:['knee','nose','ear','toes'].filter(x=>x!==b).map(x=>'body:'+x)}))
 };
 // Every spoken line once per lesson, numbered in this order (lessons/NN-name/sounds/<n>.m4a): keep the order stable.

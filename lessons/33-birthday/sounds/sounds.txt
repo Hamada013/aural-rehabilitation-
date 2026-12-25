@@ -39,7 +39,7 @@ Columns: file, spoken line, English, use, written line.
 32.m4a	فتح سامي الهدية… شو في بالصندوق؟	Sami opened the present… what is in the box?	(The story · page 8)	فتح سامي الهديّة… ماذا في الصندوق؟
 33.m4a	عم يتحرّك!	It’s moving!	(The story · page 8 (who said it, L2–3))	إنّه يتحرّك!
 34.m4a	شو فتح سامي؟	What did Sami open?	(The story · page 8 question (L3))	ماذا فتح سامي؟
-35.m4a	بالصندوق في بسّة بيضا زغيرة!	In the box is a little white kitten!	(The story · page 9)	في الصندوق قطّة بيضاء صغيرة!
+35.m4a	بالصندوق في قطة بيضا زغيرة!	In the box is a little white kitten!	(The story · page 9)	في الصندوق قطّة بيضاء صغيرة!
 36.m4a	شو رح تسمّيها يا سامي؟	What will you call her, Sami?	(The story · page 9 (who said it, L2–3))	ماذا ستسمّيها يا سامي؟
 37.m4a	شو كان بالصندوق؟	What was in the box?	(The story · page 9 question (L3))	ماذا كان في الصندوق؟
 38.m4a	سمّاها سامي «تلجة»، لأنها بيضا متل التلج.	Sami called her “Snowy”, because she is white like snow.	(The story · page 10)	سمّاها سامي «ثلجة»، لأنّها بيضاء مثل الثلج.
@@ -53,8 +53,8 @@ Columns: file, spoken line, English, use, written line.
 46.m4a	الكل عم يغنّوا.	Everyone sings.	(What happened / story order)	الجميع يغنّون.
 47.m4a	سامي عم ينفخ الشمعات.	Sami blows out the candles.	(What happened / story order)	سامي ينفخ الشمعات.
 48.m4a	سامي عم يفتح الهدية.	Sami opens the present.	(What happened / story order)	سامي يفتح الهديّة.
-49.m4a	سامي عم يحمل البسّة.	Sami holds the kitten.	(What happened / story order)	سامي يحمل القطّة.
-50.m4a	سامي عم يسمّي البسّة تلجة.	Sami names the kitten Snowy.	(What happened / story order)	سامي يسمّي القطّة ثلجة.
+49.m4a	سامي عم يحمل القطة.	Sami holds the kitten.	(What happened / story order)	سامي يحمل القطّة.
+50.m4a	سامي عم يسمّي القطة تلجة.	Sami names the kitten Snowy.	(What happened / story order)	سامي يسمّي القطّة ثلجة.
 51.m4a	بعد ما علّقت ماما البالونات… شو صار؟	After Mum hung up the balloons… what happened?	(What happened · L3 (what next))	بعدما علّقت ماما البالونات… ماذا حدث؟
 52.m4a	بعد ما عملوا الكاتو… شو صار؟	After they made the cake… what happened?	(What happened · L3 (what next))	بعدما صنعتا الكعكة… ماذا حدث؟
 53.m4a	بعد ما وصلوا الرفقات… شو صار؟	After the friends arrived… what happened?	(What happened · L3 (what next))	بعدما وصل الأصدقاء… ماذا حدث؟
@@ -63,7 +63,7 @@ Columns: file, spoken line, English, use, written line.
 56.m4a	بعد ما غنّى الكل… شو صار؟	After everyone sang… what happened?	(What happened · L3 (what next))	بعدما غنّى الجميع… ماذا حدث؟
 57.m4a	بعد ما نفخ سامي الشمعات… شو صار؟	After Sami blew out the candles… what happened?	(What happened · L3 (what next))	بعدما نفخ سامي الشمعات… ماذا حدث؟
 58.m4a	بعد ما فتح سامي الهدية… شو صار؟	After Sami opened the present… what happened?	(What happened · L3 (what next))	بعدما فتح سامي الهديّة… ماذا حدث؟
-59.m4a	بعد ما لقى سامي البسّة… شو صار؟	After Sami found the kitten… what happened?	(What happened · L3 (what next))	بعدما وجد سامي القطّة… ماذا حدث؟
+59.m4a	بعد ما لقى سامي القطة… شو صار؟	After Sami found the kitten… what happened?	(What happened · L3 (what next))	بعدما وجد سامي القطّة… ماذا حدث؟
 60.m4a	للحفلة بدنا… الكاتو.	For the party we need… the cake.	(Things · L1)	للحفلة نحتاج… الكعكة.
 61.m4a	للحفلة بدنا… البالون.	For the party we need… the balloon.	(Things · L1)	للحفلة نحتاج… البالون.
 62.m4a	للحفلة بدنا… الشمعة.	For the party we need… the candle.	(Things · L1)	للحفلة نحتاج… الشمعة.

@@ -15,7 +15,7 @@ Columns: file, spoken line, English, use, written line.
 8.m4a	الحيوانات جوعانة. يلا نطعميها.	The animals are hungry. Let’s feed them.	(Food · intro)	الحيوانات جائعة. هيا نطعمها.
 9.m4a	مين متخبّي؟ يلا نشوف.	Who is hiding? Let’s see.	(Book · intro)	من يختبئ؟ هيا نرَ.
 10.m4a	يي! لقينا.	Yay! Found it.	(Wheel · found)	ياي! وجدناها.
-11.m4a	لاقي… البسّة.	Find… the cat.	(Wheel · L1)	أين… القطة؟
+11.m4a	لاقي… القطة.	Find… the cat.	(Wheel · L1)	أين… القطة؟
 12.m4a	لاقي… الكلب.	Find… the dog.	(Wheel · L1)	أين… الكلب؟
 13.m4a	لاقي… الحصان.	Find… the horse.	(Wheel · L1)	أين… الحصان؟
 14.m4a	لاقي… البقرة.	Find… the cow.	(Wheel · L1)	أين… البقرة؟
@@ -28,14 +28,14 @@ Columns: file, spoken line, English, use, written line.
 21.m4a	لاقي… السنجاب.	Find… the squirrel.	(Wheel · L1)	أين… السنجاب؟
 22.m4a	لاقي… البطّة.	Find… the duck.	(Wheel · L1)	أين… البطة؟
 23.m4a	مين معه الكلب والحصان؟	Who has the dog and the horse?	(Wheel · L2)	من معه الكلب والحصان؟
-24.m4a	مين معه البسّة والفارة؟	Who has the cat and the mouse?	(Wheel · L2)	من معه القطة والفأرة؟
+24.m4a	مين معه القطة والفارة؟	Who has the cat and the mouse?	(Wheel · L2)	من معه القطة والفأرة؟
 25.m4a	مين معه البقرة والخاروف؟	Who has the cow and the sheep?	(Wheel · L2)	من معه البقرة والخروف؟
 26.m4a	مين معه الأرنب والتعلب؟	Who has the rabbit and the fox?	(Wheel · L2)	من معه الأرنب والثعلب؟
 27.m4a	وين الفارة الصغيرة؟	Where is the little mouse?	(Wheel · L2)	أين الفأرة الصغيرة؟
 28.m4a	وين البقرة الكبيرة؟	Where is the big cow?	(Wheel · L2)	أين البقرة الكبيرة؟
 29.m4a	وين الكلب الصغير؟	Where is the little dog?	(Wheel · L2)	أين الكلب الصغير؟
 30.m4a	وين البطّة الكبيرة؟	Where is the big duck?	(Wheel · L2)	أين البطة الكبيرة؟
-31.m4a	معي البسّة الصغيرة. مين معه الحصان الكبير؟	I have the little cat. Who has the big horse?	(Wheel · L3)	معي القطة الصغيرة. من معه الحصان الكبير؟
+31.m4a	معي القطة الصغيرة. مين معه الحصان الكبير؟	I have the little cat. Who has the big horse?	(Wheel · L3)	معي القطة الصغيرة. من معه الحصان الكبير؟
 32.m4a	معي الحصان الكبير. مين معه الفارة الصغيرة؟	I have the big horse. Who has the little mouse?	(Wheel · L3)	معي الحصان الكبير. من معه الفأرة الصغيرة؟
 33.m4a	معي الفارة الصغيرة. مين معه الغزال الكبير؟	I have the little mouse. Who has the big deer?	(Wheel · L3)	معي الفأرة الصغيرة. من معه الغزال الكبير؟
 34.m4a	معي الغزال الكبير. مين معه الخاروف الصغير؟	I have the big deer. Who has the little sheep?	(Wheel · L3)	معي الغزال الكبير. من معه الخروف الصغير؟
@@ -46,7 +46,7 @@ Columns: file, spoken line, English, use, written line.
 39.m4a	وين… الرجلين؟	Find… the legs.	(Parts · L1)	أين… الأرجل؟
 40.m4a	وين… القرون؟	Find… the horns.	(Parts · L1)	أين… القرنان؟
 41.m4a	وين… المنقار؟	Find… the beak.	(Parts · L1)	أين… المنقار؟
-42.m4a	بدّي دنب البسّة.	I need the cat’s tail.	(Parts · L2)	أريد ذيل القطة.
+42.m4a	بدّي دنب القطة.	I need the cat’s tail.	(Parts · L2)	أريد ذيل القطة.
 43.m4a	بدّي دينات الحصان.	I need the horse’s ears.	(Parts · L2)	أريد أذني الحصان.
 44.m4a	بدّي رجلين الكلب.	I need the dog’s legs.	(Parts · L2)	أريد أرجل الكلب.
 45.m4a	بدّي دينات التعلب.	I need the fox’s ears.	(Parts · L2)	أريد أذني الثعلب.
@@ -55,7 +55,7 @@ Columns: file, spoken line, English, use, written line.
 48.m4a	بدّي منقار البطّة.	I need the duck’s beak.	(Parts · L2)	أريد منقار البطة.
 49.m4a	بدّي دنب الكلب وديناته.	I need the dog’s tail and ears.	(Parts · L3)	أريد ذيل الكلب وأذنيه.
 50.m4a	بدّي قرون البقرة ورجليها.	I need the cow’s horns and legs.	(Parts · L3)	أريد قرني البقرة وأرجلها.
-51.m4a	بدّي دينات البسّة ورجليها.	I need the cat’s ears and legs.	(Parts · L3)	أريد أذني القطة وأرجلها.
+51.m4a	بدّي دينات القطة ورجليها.	I need the cat’s ears and legs.	(Parts · L3)	أريد أذني القطة وأرجلها.
 52.m4a	بدّي دنب الحصان ورجليه.	I need the horse’s tail and legs.	(Parts · L3)	أريد ذيل الحصان وأرجله.
 53.m4a	بدّي دنب التعلب وديناته.	I need the fox’s tail and ears.	(Parts · L3)	أريد ذيل الثعلب وأذنيه.
 54.m4a	بدّي منقار البطّة ورجليها.	I need the duck’s beak and legs.	(Parts · L3)	أريد منقار البطة وأرجلها.
@@ -69,7 +69,7 @@ Columns: file, spoken line, English, use, written line.
 62.m4a	هون في… حشيش.	Here is… some grass.	(Food · L1)	هنا… عشب.
 63.m4a	مين بياكل هالأكلة؟	Who eats it?	(Food · L1 · second step)	من يأكل هذا الطعام؟
 64.m4a	الأرنب بدّه جزرة.	The rabbit wants a carrot.	(Food · L2)	الأرنب يريد الجزرة.
-65.m4a	البسّة بدها جبنة.	The cat wants some cheese.	(Food · L2)	القطة تريد الجبنة.
+65.m4a	القطة بدها جبنة.	The cat wants some cheese.	(Food · L2)	القطة تريد الجبنة.
 66.m4a	الكلب بدّه عضمة.	The dog wants a bone.	(Food · L2)	الكلب يريد العظمة.
 67.m4a	البقرة بدها حشيش.	The cow wants some grass.	(Food · L2)	البقرة تريد العشب.
 68.m4a	البطّة بدها سمكة.	The duck wants a fish.	(Food · L2)	البطة تريد السمكة.
@@ -84,7 +84,7 @@ Columns: file, spoken line, English, use, written line.
 77.m4a	حيوان صغير، بيطلع عالشجر، وبيحب الجوز.	A small animal that climbs trees and loves walnuts.	(Food · L3)	حيوان صغير، يتسلّق الأشجار، ويحب الجوز.
 78.m4a	حيوان عنده أربع رجلين، بيعوّي، وبيحب العضم.	An animal with four legs that barks and loves bones.	(Food · L3)	حيوان له أربع أرجل، ينبح، ويحب العظام.
 79.m4a	شو بياكل؟	What does it eat?	(Food · L3 · second step)	ماذا يأكل؟
-80.m4a	البسّة بتاكل سمكة. يمّ!	The cat eats a fish. Yum!	(Food · L1, L3 · answer)	القطة تأكل السمكة. ممم!
+80.m4a	القطة بتاكل سمكة. يمّ!	The cat eats a fish. Yum!	(Food · L1, L3 · answer)	القطة تأكل السمكة. ممم!
 81.m4a	الكلب بياكل عضمة. يمّ!	The dog eats a bone. Yum!	(Food · L1, L3 · answer)	الكلب يأكل العظمة. ممم!
 82.m4a	الحصان بياكل تبن. يمّ!	The horse eats some hay. Yum!	(Food · L1, L3 · answer)	الحصان يأكل التبن. ممم!
 83.m4a	البقرة بتاكل حشيش. يمّ!	The cow eats some grass. Yum!	(Food · L1, L3 · answer)	البقرة تأكل العشب. ممم!

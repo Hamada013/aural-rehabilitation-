@@ -12,12 +12,12 @@ Columns: file, spoken line, English, use, written line.
 6.m4a	وين البرج العالي؟	Where is the tall tower?	(Building towers · L2)	أين البرج العالي؟
 7.m4a	أوبّا! وقع البرج.	Uh-oh! The tower fell.	(Building towers · L1)	أوبّا! وقع البرج.
 8.m4a	وين البرج اللي وقع؟	Where is the tower that fell?	(Building towers · L2)	أين البرج الذي وقع؟
-9.m4a	مياو… البسّة تحت.	Meeow… cat under.	(Building towers · L1)	مياو… القطة تحت.
-10.m4a	حطّ البسّة تحت الكاسة.	Put the cat under the cup.	(Building towers · L2)	ضع القطة تحت الكأس.
-10f.m4a	حطّي البسّة تحت الكاسة.		(for a girl)	ضعي القطة تحت الكأس.
-11.m4a	مياو… البسّة فوق.	Meeow… cat on top.	(Building towers · L1)	مياو… القطة فوق.
-12.m4a	حطّ البسّة فوق البرج.	Put the cat on the tower.	(Building towers · L2)	ضع القطة فوق البرج.
-12f.m4a	حطّي البسّة فوق البرج.		(for a girl)	ضعي القطة فوق البرج.
+9.m4a	مياو… القطة تحت.	Meeow… cat under.	(Building towers · L1)	مياو… القطة تحت.
+10.m4a	حطّ القطة تحت الكاسة.	Put the cat under the cup.	(Building towers · L2)	ضع القطة تحت الكأس.
+10f.m4a	حطّي القطة تحت الكاسة.		(for a girl)	ضعي القطة تحت الكأس.
+11.m4a	مياو… القطة فوق.	Meeow… cat on top.	(Building towers · L1)	مياو… القطة فوق.
+12.m4a	حطّ القطة فوق البرج.	Put the cat on the tower.	(Building towers · L2)	ضع القطة فوق البرج.
+12f.m4a	حطّي القطة فوق البرج.		(for a girl)	ضعي القطة فوق البرج.
 13.m4a	بيب بيب!	Beep beep!	(Vehicle play · L1)	بيب بيب!
 14.m4a	وين السيارة؟	Where is the car?	(Vehicle play · L2)	أين السيارة؟
 15.m4a	آآآآآآآ	Aaaaah	(Vehicle play · L1)	آآآآآآآ
@@ -28,13 +28,13 @@ Columns: file, spoken line, English, use, written line.
 20.m4a	وين القطار؟	Where is the train?	(Vehicle play · L2)	أين القطار؟
 21.m4a	ني نو ني نو	Nee-naw nee-naw	(Vehicle play · L1)	ني نو ني نو
 22.m4a	وين سيارة الإطفاء؟	Where is the fire engine?	(Vehicle play · L2)	أين سيارة الإطفاء؟
-23.m4a	نمشي نمشي نمشي… شفنا نحلة! نحلة نحلة، تعي لعند ركبتي.	Walk, walk, walking… we see a bee! Come and sit on my knee.	(Walking song · page)	نمشي نمشي نمشي… هذه نحلة! نحلة نحلة، تعالي إلى ركبتي.
+23.m4a	نمشي نمشي نمشي… شفنا نحلة! نحلة نحلة، وقفت على ركبتي.	Walk, walk, walking… we see a bee! It landed on my knee.	(Walking song · page)	نمشي نمشي نمشي… هذه نحلة! نحلة نحلة، وقفت على ركبتي.
 24.m4a	وين الركبة؟	Where is the knee?	(Walking song · question)	أين الركبة؟
-25.m4a	نمشي نمشي نمشي… شفنا عصفورة! عصفورة عصفورة، تعي لعند أنفي.	Walk, walk, walking… we see a bird! Come and sit on my nose.	(Walking song · page)	نمشي نمشي نمشي… هذه عصفورة! عصفورة عصفورة، تعالي إلى أنفي.
+25.m4a	نمشي نمشي نمشي… شفنا عصفورة! عصفورة عصفورة، وقفت على أنفي.	Walk, walk, walking… we see a bird! It landed on my nose.	(Walking song · page)	نمشي نمشي نمشي… هذه عصفورة! عصفورة عصفورة، وقفت على أنفي.
 26.m4a	وين الأنف؟	Where is the nose?	(Walking song · question)	أين الأنف؟
-27.m4a	نمشي نمشي نمشي… شفنا بسّة! بسّة بسّة، تعي لعند دينتي.	Walk, walk, walking… we see a cat! Come and sit on my ear.	(Walking song · page)	نمشي نمشي نمشي… هذه قطة! قطة قطة، تعالي إلى أذني.
+27.m4a	نمشي نمشي نمشي… شفنا قطة! قطة قطة، وقفت على إدني.	Walk, walk, walking… we see a cat! It landed on my ear.	(Walking song · page)	نمشي نمشي نمشي… هذه قطة! قطة قطة، وقفت على أذني.
 28.m4a	وين الدينة؟	Where is the ear?	(Walking song · question)	أين الأذن؟
-29.m4a	نمشي نمشي نمشي… شفنا بطّة! بطّة بطّة، تعي لعند أصابيعي.	Walk, walk, walking… we see a duck! Come and sit on my toes.	(Walking song · page)	نمشي نمشي نمشي… هذه بطة! بطة بطة، تعالي إلى أصابيعي.
+29.m4a	نمشي نمشي نمشي… شفنا بطّة! بطّة بطّة، وقفت على أصابعي.	Walk, walk, walking… we see a duck! It landed on my toes.	(Walking song · page)	نمشي نمشي نمشي… هذه بطة! بطة بطة، وقفت على أصابيعي.
 30.m4a	وين الأصابيع؟	Where is the toes?	(Walking song · question)	أين الأصابيع؟
 31.m4a	هوب هوب هوب!	Hop hop hop!	(What is he doing? · L1)	هوب هوب هوب!
 32.m4a	مين عم ينطّ؟	Who is jumping?	(What is he doing? · L2)	من يقفز؟

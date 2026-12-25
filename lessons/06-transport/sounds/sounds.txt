@@ -35,7 +35,7 @@ Columns: file, spoken line, English, use, written line.
 28.m4a	عندك سيارة الإطفاء، والهليكوبتر، والسفينة؟	Do you have the fire engine, the helicopter and the ship?	(Post · L3)	هل عندك سيارة الإطفاء، والمروحية، والسفينة؟
 29.m4a	عندك السيارة، والقطار، والموتور؟	Do you have the car, the train and the motorbike?	(Post · L3)	هل عندك السيارة، والقطار، والدراجة النارية؟
 30.m4a	عندك الطيارة، والسفينة، وسيارة الإطفاء؟	Do you have the plane, the ship and the fire engine?	(Post · L3)	هل عندك الطائرة، والسفينة، وسيارة الإطفاء؟
-31.m4a	معي… بسّة.	I’ve got… a cat.	(Sort · L1)	معي… قطة.
+31.m4a	معي… قطة.	I’ve got… a cat.	(Sort · L1)	معي… قطة.
 32.m4a	معي… كلب.	I’ve got… a dog.	(Sort · L1)	معي… كلب.
 33.m4a	معي… بقرة.	I’ve got… a cow.	(Sort · L1)	معي… بقرة.
 34.m4a	معي… حصان.	I’ve got… a horse.	(Sort · L1)	معي… حصان.
@@ -66,8 +66,8 @@ Columns: file, spoken line, English, use, written line.
 57f.m4a	حطّي الحصان بالأول، بالصف الفوقاني.		(for a girl)	ضعي الحصان في البداية، في الصف العلوي.
 58.m4a	حطّ الباص بالآخر، بالصف النصّاني.	Put the bus last in the middle row.	(Sort · L3)	ضع الحافلة في النهاية، في الصف الأوسط.
 58f.m4a	حطّي الباص بالآخر، بالصف النصّاني.		(for a girl)	ضعي الحافلة في النهاية، في الصف الأوسط.
-59.m4a	حطّ البسّة بالأول، بالصف التحتاني.	Put the cat first in the bottom row.	(Sort · L3)	ضع القطة في البداية، في الصف السفلي.
-59f.m4a	حطّي البسّة بالأول، بالصف التحتاني.		(for a girl)	ضعي القطة في البداية، في الصف السفلي.
+59.m4a	حطّ القطة بالأول، بالصف التحتاني.	Put the cat first in the bottom row.	(Sort · L3)	ضع القطة في البداية، في الصف السفلي.
+59f.m4a	حطّي القطة بالأول، بالصف التحتاني.		(for a girl)	ضعي القطة في البداية، في الصف السفلي.
 60.m4a	حطّ الطيارة بالآخر، بالصف الفوقاني.	Put the plane last in the top row.	(Sort · L3)	ضع الطائرة في النهاية، في الصف العلوي.
 60f.m4a	حطّي الطيارة بالآخر، بالصف الفوقاني.		(for a girl)	ضعي الطائرة في النهاية، في الصف العلوي.
 61.m4a	حطّ البقرة بالنص، بالصف النصّاني.	Put the cow in the middle in the middle row.	(Sort · L3)	ضع البقرة في الوسط، في الصف الأوسط.

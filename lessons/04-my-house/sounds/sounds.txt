@@ -17,17 +17,17 @@ Columns: file, spoken line, English, use, written line.
 10.m4a	السطح	the roof	(Build · L1)	السطح
 11.m4a	الباب	the door	(Build · L1 · also book word)	الباب
 12.m4a	الشباك	the window	(Build · L1 · also book word)	النافذة
-13.m4a	الستارة	the curtain	(Build · L1)	الستارة
+13.m4a	البرداية	the curtain	(Build · L1)	الستارة
 14.m4a	المدخنة	the chimney	(Build · L1)	المدخنة
 15.m4a	السطح الأحمر	the red roof	(Build · L2)	السطح الأحمر
 16.m4a	الباب الأصفر	the yellow door	(Build · L2)	الباب الأصفر
 17.m4a	الشباك الأزرق	the blue window	(Build · L2)	النافذة الزرقاء
-18.m4a	الستارة الخضرا	the green curtain	(Build · L2)	الستارة الخضراء
+18.m4a	البرداية الخضرا	the green curtain	(Build · L2)	الستارة الخضراء
 19.m4a	المدخنة الزرقا	the blue chimney	(Build · L2)	المدخنة الزرقاء
 20.m4a	بيحمي البيت من الشتي والشمس.	It keeps the house safe from rain and sun.	(Build · L3 · roof)	يحمي البيت من المطر والشمس.
 21.m4a	منه منفوت ومنطلع من البيت.	We go in and out of the house through it.	(Build · L3 · door)	ندخل منه إلى البيت ونخرج.
 22.m4a	منه منشوف برّا وبيفوت الضو.	We look outside through it, and the light comes in.	(Build · L3 · window)	ننظر منها إلى الخارج ويدخل منها الضوء.
-23.m4a	منسكّرها بالليل لحتى تعتم الغرفة.	We close it at night to make the room dark.	(Build · L3 · curtain)	نغلقها في الليل لتصبح الغرفة مظلمة.
+23.m4a	منسكّرها بالليل لحتى يصير عتم.	We close it at night to make the room dark.	(Build · L3 · curtain)	نغلقها في الليل لتصبح الغرفة مظلمة.
 24.m4a	منه بيطلع الدخان لفوق.	The smoke goes up through it.	(Build · L3 · chimney)	يخرج منها الدخان إلى الأعلى.
 25.m4a	بابا	Dad	(Who · L1)	بابا
 26.m4a	ماما	Mum	(Who · L1)	ماما
