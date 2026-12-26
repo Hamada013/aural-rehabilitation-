@@ -17,6 +17,7 @@
 .sb-ring{transform-origin:50% 8%}.sb-fall,.sb-droop,.sb-breathe,.sb-bounce,.sb-splash,.sb-flicker,.sb-grow{transform-origin:50% 92%}.sb-kick{transform-origin:40% 95%}
 .sb-wipe .a{transform-origin:22.5% 77.6%}.sb-wipe .b{transform-origin:77.26% 77.6%}
 .sb-fire .b{transform-origin:50% 100%}
+.sb-throw .a{transform-origin:62% 96%}.sb-blow .a{transform-origin:50% 100%}.sb-blow .b{transform-origin:59.7% 63%}.sb-twinkle img{transform-origin:20.7% 93.6%}
 /* the doorway of the bus: the two doors slide behind the blue frame */
 .sb-hole{clip-path:inset(7% 23.5% 3.2% 23.3%)}.sb-hole .a{clip-path:inset(0 50% 0 0)}.sb-hole .b{clip-path:inset(0 0 0 50%)}
 

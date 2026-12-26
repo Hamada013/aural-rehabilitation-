@@ -258,3 +258,16 @@ dialog.print-dialog::backdrop{background:#0f172a55;backdrop-filter:blur(4px)}
 .offline-bar{position:absolute;inset-inline-start:0;bottom:0;height:4px;width:calc(var(--p,0)*100%);background:#4f9bd9;transition:width .2s}.offline-get[data-state=done] .offline-bar{background:#3fae6a}
 
 .sound-credit{margin:14px 0 0;font-size:.82rem;color:#4d6676;text-align:center}.sound-credit a{color:inherit}
+
+/* report: goals over the days (one line per goal, dashed 80%) */
+.r-lines{margin:14px 0;padding:14px;border:1px solid var(--line);border-radius:20px;background:#fff;break-inside:avoid}
+.r-lines figcaption{margin-bottom:6px}.r-lines figcaption small,.r-lines li small{color:var(--muted)}
+.r-lines svg{display:block;width:100%;height:auto;font-family:inherit}
+.r-lines text{fill:#5c7285;font-size:12.5px}.r-lines .t80{fill:#15803d;font-weight:700}
+.r-lines .g{stroke:#e3edf3;stroke-width:1}.r-lines .g80{stroke:#15803d;stroke-width:1.5;stroke-dasharray:6 5}
+.r-lines polyline{fill:none;stroke:var(--c);stroke-width:2.5;stroke-linejoin:round;stroke-linecap:round}.r-lines circle{fill:var(--c);stroke:#fff;stroke-width:2}
+.r-lines ul{display:grid;gap:6px;margin:8px 0 0;padding:0;list-style:none}.r-lines li{display:grid;grid-template-columns:22px 1fr auto;gap:8px;align-items:start}
+.r-lines li i{width:22px;height:6px;margin-top:9px;border-radius:3px;background:var(--c)}.r-lines li span{min-width:0}.r-lines li small{display:block;font-size:.8rem}
+@media (max-width:480px){.r-lines{padding:12px 10px}}
+@media print{.r-lines *{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+.sr-only{position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}

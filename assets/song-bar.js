@@ -26,7 +26,7 @@ const src=k=>k.startsWith('ps/')?`../play-sounds/img/${k.slice(3)}.webp`:`../../
 const NO='<svg viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="80" fill="#e5484d" stroke="#2b2f3a" stroke-width="5"/><path d="M68 68l64 64M132 68l-64 64" stroke="#fff" stroke-width="22" stroke-linecap="round"/></svg>';
 const img=(k,cls='')=>k==='no'?NO:`<img${cls?` class="${cls}"`:''} src="${src(k)}" alt="" draggable="false">`;
 const marks=d=>`<svg class="b" viewBox="0 0 100 100" fill="none" stroke="#2f8fb8" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
-// Pictures with a part that moves (a = the picture or its first part, b = the second part or the marks around it).
+// Pictures with a part that moves (a = the picture or its first part, b = the second part or the marks around it, c = a third part).
 const LIVE={
  turn:k=>img(k,'a')+marks('<path d="M17.5 17.5A46 46 0 0 1 60 5.1M52.5 .8l8 4.2-5.2 7.2"/><path d="M82.5 82.5A46 46 0 0 1 40 94.9M47.5 99.2l-8-4.2 5.2-7.2"/>'),
  wipe:()=>img('song/windscreen')+img('song/wiper-left','a')+img('song/wiper-right','b'),
@@ -36,7 +36,10 @@ const LIVE={
  steam:k=>img(k,'a')+marks('<path d="M32 24c-5-5 5-9 0-15M50 21c-5-5 5-9 0-15M68 24c-5-5 5-9 0-15"/>'),
  stomp:k=>img(k,'a')+marks('<path d="M8 82 2 76M20 91l-5 7M80 91l5 7M92 82l6-6"/>'),
  hard:k=>img(k,'a')+marks('<path d="M26 17l-7-9M50 12V1M74 17l7-9"/>'),
- twinkle:k=>img(k,'a')+marks('<path d="M12 40v12M6 46h12M34 5v10M29 10h10M7 9v8M3 13h8" stroke="#8a5cc2"/>'),
+ throw:()=>img('song/throw-boy','a')+img('song/throw-lines','c')+img('song/throw-ball','b'),
+ catch:()=>img('song/catch-boy','a')+img('song/catch-lines','c')+img('song/catch-ball','b'),
+ blow:()=>img('song/puff-boy','a')+img('song/puff-air','b'),
+ twinkle:()=>img('song/wand','a')+img('song/wand-stars','b'),
  fire:k=>img(k,'a')+img('song/flame','b'),
  swap:k=>k.split('>').map((q,i)=>img(q,'ab'[i])).join(''),
  wear:k=>k.split('+').map((q,i)=>img(q,'ab'[i])).join(''),
@@ -82,7 +85,11 @@ const ACT={
  run:(c,n,H)=>move(c.pic,`${pct(-5*wave(n,H,.6,hump),-4*wave(n,H,.6,u=>Math.abs(Math.sin(3*Math.PI*u))))} rotate(${f2(3*wave(n,H,.6,u=>Math.sin(4*Math.PI*u)))}deg)`),
  gallop:(c,n,H)=>move(c.pic,`${pct(-4*wave(n,H,.5,hump),-9*wave(n,H,.5,hump))} rotate(${f2(7*wave(n,H,.5,u=>Math.sin(2*Math.PI*u)))}deg)`),
  kick:(c,n,H)=>move(c.pic,`${pct(-3*wave(n,H,.36,hump),0)} rotate(${f2(9*wave(n,H,.36,hump))}deg)`),
- throw:(c,n,H)=>move(c.pic,`rotate(${f2(-10*wave(n,H,.5,u=>Math.sin(2*Math.PI*u)))}deg)`),
+ // the ball waits in the hand and flies off on the word; the next picture catches it on its own word and keeps it
+ throw:(c,n,H)=>{const h=H[0],v=h?out(part(n,h.t,.42)):1,q=1-v,to=pct(23*q,4*q-5*hump(v));move(c.a,`rotate(${f2(4*q-(h?3*hump(part(n,h.t+.04,.5)):0))}deg)`);move(c.b,to);move(c.c,to);fade(c.c,clamp((v-.5)*3));},
+ catch:(c,n,H)=>{const h=H[0],u=h?part(n,h.t-.06,.34)**1.3:0,q=h?2.2*hump(part(n,h.t+.26,.24)):0,to=h?pct(4-15.7*u,-9+30.5*u+q):pct(0,0);move(c.a,pct(0,q));move(c.b,to);move(c.c,to);fade(c.c,1-clamp((u-.55)*3));},
+ // the air streams out of the mouth for as long as the word is sung
+ blow:(c,n,H)=>{let v=0,q=0;for(const h of H){v=Math.max(v,out(part(n,h.t,.26))*(1-.5*part(n,h.e+.1,.4)));q=Math.max(q,hump(part(n,h.t-.32,.34)));}const w=v*(1+.05*Math.sin(26*n));move(c.a,`${pct(1.4*v,0)} rotate(${f2(2.4*v-1.8*q)}deg)`);move(c.b,H.length?`${pct(3*v,.4*v)} scale(${f2(.6+.46*w)},${f2(.75+.3*w)})`:'scale(1)');fade(c.b,H.length?.3+.7*v:1);},
  bite:(c,n,H)=>{const v=wave(n,H,.34,hump);move(c.pic,`${pct(-3*v,0)} scale(${f2(1+.13*v)}) rotate(${f2(-6*v)}deg)`);},
  look:(c,n,H)=>move(c.pic,pct(5*wave(n,H,.7,u=>Math.sin(2*Math.PI*u)),0)),
  sniff:(c,n,H)=>move(c.pic,`scale(${f2(1+.08*wave(n,H,.6,u=>Math.abs(Math.sin(2*Math.PI*u))))})`),
@@ -104,7 +111,8 @@ const ACT={
  steam:(c,n,H)=>{const v=wave(n,H,.42,hump),u=wave(n,H,.42,x=>x);move(c.a,`${pct(0,9)} scale(${f2(.84+.04*v)})`);move(c.b,pct(0,-4*u));fade(c.b,H.length?.4+.6*v:.9);},
  stomp:(c,n,H)=>{let y=0,m=0;for(const h of H){if(n>=h.t-.2&&n<h.t+.07)y=-15*(n<h.t?hump(part(n,h.t-.2,.4)):1-part(n,h.t,.07));if(n>=h.t+.03&&n<h.t+.3)m=1-part(n,h.t+.06,.24);}move(c.a,`${pct(0,y)} scale(.86)`);move(c.b,`scale(${f2(1+.05*m)})`);fade(c.b,H.length?m:.8);},
  hard:(c,n,H)=>{const m=wave(n,H,.36,u=>1-u);move(c.a,`${pct(0,8)} scale(.84)`);move(c.b,`scale(${f2(1+.06*m)})`);fade(c.b,H.length?m:.8);},
- twinkle:(c,n,H)=>{const v=wave(n,H,.6,hump);move(c.a,`rotate(${f2(-5*v)}deg)`);move(c.b,`scale(${f2(.86+.2*v)})`);fade(c.b,H.length?.35+.65*v:.9);},
+ // the wand waves, its stars light up around its own star
+ twinkle:(c,n,H)=>{const v=wave(n,H,.6,hump),r=`rotate(${f2(-5*v)}deg)`;move(c.a,r);move(c.b,`${r} translate(41.3%,-61.6%) scale(${f2(H.length?.78+.34*v:1)}) translate(-41.3%,61.6%)`);fade(c.b,H.length?.35+.65*v:1);},
  fire:(c,n,H)=>{let v=H.length?0:.9;for(const h of H)if(n>=h.t)v=out(part(n,h.t,.4))*(1-.9*part(n,h.e+.2,.35))*(1+.07*Math.sin(24*n));move(c.a,`${pct(9,5)} scale(.86) rotate(${f2(begun(n,H)&&v>.2?-4:0)}deg)`);move(c.b,`${pct(3,-49)} rotate(-104deg) scale(${f2(.4*v)},${f2(.6*v)})`);fade(c.b,clamp(v*3));},
  swap:(c,n,H)=>{const on=!H.length||begun(n,H),u=H.length?part(n,H[0].t,.24):1;fade(c.a,on?0:1);fade(c.b,on?1:0);move(c.b,`scale(${f2(.86+.14*out(u)+.08*hump(u))})`);},
  wear:(c,n,H)=>{const u=H.length?part(n,H[0].t-.12,.3):1,drop=1-u*u;fade(c.b,H.length?clamp(u*5):1);move(c.a,`${pct(0,13)} scale(.74)`);move(c.b,`${pct(-7.4,-21.8-26*drop+3*hump(part(n,(H[0]?.t??1e9)+.18,.2)))} scale(.74)`);},
@@ -156,7 +164,7 @@ function bars(area,tap){
  const st={mode:'song',cur:0,base:0,t:0,on:false};let slide=null,W=0,H=0;area.replaceChildren();
  const B=LINES.map(l=>{
   const e=el('sb-bar','','button');e.type='button';e.setAttribute('aria-label',l.say);e.onclick=()=>tap(l.i);
-  const cards=l.cards.map((c,k)=>{const p=picture(c),x=el('sb-card',p.html,'span');e.append(x);return{e:x,act:p.act,pic:x.querySelector('.sb-pic'),a:x.querySelector('.a'),b:x.querySelector('.b'),hits:l.hits[k]};});
+  const cards=l.cards.map((c,k)=>{const p=picture(c),x=el('sb-card',p.html,'span');e.append(x);return{e:x,act:p.act,pic:x.querySelector('.sb-pic'),a:x.querySelector('.a'),b:x.querySelector('.b'),c:x.querySelector('.c'),hits:l.hits[k]};});
   // four together stand side by side; one or two each sing their own words
   const all=l.who.length>2,heads=l.who.map((who,k)=>({e:head(who),k,all,words:all?l.words:l.words.filter(w=>w.who===who)}));heads.push({e:head('kid'),kid:true,k:0,words:l.ask});
   for(const h of heads){e.append(h.e);

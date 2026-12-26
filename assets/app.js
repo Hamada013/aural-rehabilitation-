@@ -46,6 +46,7 @@ function hereIndex(){const R=LESSONS;let last=-1;for(let i=0;i<R.length;i++){if(
 function render(){
  S.reload();const kid=S.current();syncLock();
  $('open-kids').innerHTML=kid?`<span class="avatar">${face(kid)}</span><span class="kid-name">${esc(kid.name)}<small>${svg('star')} ${n(S.totalStars())}</small></span>`:`<span class="avatar">${svg('plus')}</span><span class="kid-name">${t('newKid')}</span>`;
+ if(kid&&parentMode()){const chip=$('open-kids');chip.disabled=true;chip.setAttribute('aria-label',kid.name);} // the family only has its own child: a name, not a button
  $('welcome').hidden=!!kid;$('road-area').hidden=!kid;
  if(!kid)return;
  $('road-title').innerHTML=esc(t('letsGo',{name:kid.name}));
@@ -80,13 +81,10 @@ async function openGuide(){
 // Boy or girl decides how the app speaks to the child: asked once when the clinic has not said.
 $('ask-gender').innerHTML=`<b>${t('askGender')}</b><span>${['boy','girl'].map(g=>`<button type="button" data-gender="${g}">${HEAD(g==='girl')}${t(g==='girl'?'isGirl':'isBoy')}</button>`).join('')}</span>`;
 $('ask-gender').addEventListener('click',e=>{const b=e.target.closest('[data-gender]'),k=S.current();if(b&&k){S.updateKid(k.id,{gender:b.dataset.gender});render();}});
-// The clinic's own value, when the child's file on the reports page has one.
+// The answer chosen once on the clinic board (assets/suite-child.js) comes by itself, so the question is asked only without it.
+function fromClinic(){let changed=false;for(const k of S.kids()){const v={male:'boy',female:'girl'}[window.SuiteChild?.of(k.name).gender];if(v&&v!==k.clinicGender){S.updateKid(k.id,{clinicGender:v,gender:v});changed=true;}}if(changed)render();}
+addEventListener('suite-child',fromClinic);
 setTimeout(render,200);setTimeout(render,8200); // ask only if the clinic's answer did not arrive
-setInterval(()=>{
- const list=window.SpeechSync?.sync?.children||[];if(!list.length)return;
- let map={};try{map=JSON.parse(localStorage.getItem('speech-sync-map-v1'))?.aural||{};}catch{}
- for(const k of S.kids()){const c=list.find(x=>x.id===map[k.id]),v=/^(f|girl|أنث|انث|بنت)/i.test(c?.gender||'')?'girl':/^(m|boy|ذكر|صبي|ولد)/i.test(c?.gender||'')?'boy':'';if(v&&v!==k.clinicGender){S.updateKid(k.id,{clinicGender:v,gender:v});render();}}
-},4000);
 $('now-guide').addEventListener('click',openGuide);
 function drawRoad(){
  const road=$('road'),box=road.getBoundingClientRect(),p=$('road-path');if(!box.width)return;
@@ -120,7 +118,7 @@ const goalLevels=l=>LV(l).filter(v=>l.goals[v]).map(v=>`<section class="goal-lev
 /* ---------- side list ---------- */
 function renderMenu(){
  const kid=S.current();
- $('menu-kid').innerHTML=kid?`<button class="menu-kid" type="button" data-go="kids"><span class="avatar">${face(kid)}</span><span><b>${esc(kid.name)}</b><small>${svg('star')} ${n(S.totalStars())} ${t('starsWord')}</small></span>${parentMode()?'':`<em>${t('switchKid')}</em>`}</button>`:'';
+ $('menu-kid').innerHTML=kid?`<button class="menu-kid" type="button" data-go="kids" ${parentMode()?'disabled':''}><span class="avatar">${face(kid)}</span><span><b>${esc(kid.name)}</b><small>${svg('star')} ${n(S.totalStars())} ${t('starsWord')}</small></span>${parentMode()?'':`<em>${t('switchKid')}</em>`}</button>`:'';
  $('all-lessons').innerHTML=LESSONS.map((l,i)=>{const open=kid&&S.unlocked(l.id,1);
   return`<li><button type="button" class="${open?'':'locked'}" data-lesson="${esc(l.id)}"><span class="thumb" style="--tint:${esc(l.tint||'#e7f1f8')}"><img src="${esc(l.cover)}" alt="" width="300" height="250">${open?'':svg('lock','thumb-lock')}</span><span class="row-text"><small>${t('lesson',{n:n(i+1)})}</small><b>${esc(P(l,'title'))}</b></span>${kid?levelBadges(l.id):''}</button></li>`;}).join('')+
   `<li><span class="row-soon"><span class="thumb">?</span><span class="row-text"><small>${t('lesson',{n:n(LESSONS.length+1)})}</small><b>${t('soon')}</b></span></span></li>`;
@@ -131,7 +129,7 @@ function renderMenu(){
 const face=kid=>{const el=window.SuiteAccounts?.avatarFor(kid);return el?el.outerHTML:I.avatar(kid.avatar);};
 // Child accounts window, the same as every app (VB-MAPP layout), behind the parent gate.
 let kidsWindow;
-const parentMode=()=>{try{return JSON.parse(localStorage.getItem('speech-entry-v1'))?.mode==='parent';}catch{return false;}};
+const parentMode=()=>!!window.SuiteChild?.family;
 async function openAccounts(){
  if(parentMode())return; // parents only ever have their own child
  if(S.kids().length&&window.ChildAccountGate&&!await window.ChildAccountGate.request())return;
@@ -153,15 +151,44 @@ const LOCK_ICON={closed:'<svg viewBox="0 0 24 24" fill="none" stroke="currentCol
 function syncLock(){const on=S.therapist(),b=$('therapist-lock');if(!b)return;b.innerHTML=on?LOCK_ICON.open:LOCK_ICON.closed;b.setAttribute('aria-pressed',String(on));const label=on?'وضع المعالج مفتوح · اضغط للقفل':'وضع المعالج مقفل · اضغط وأدخل الرمز';b.setAttribute('aria-label',label);b.title=label;$('open-report').hidden=$('open-plan').hidden=!on;document.documentElement.classList.toggle('suite-therapist-on',on);}
 function openKids(){void openAccounts();}
 /* ---------- report ---------- */
-// Every goal of every open lesson, with its status for this kid.
+// A level counts once the child has played in it, or when it is where the child is now. (In therapist mode every level is
+// open; without this the report listed every goal of the app as «working on».)
+const started=(l,v,kid)=>{const now=S.now(kid.id);return(now&&now.lesson===l&&now.level===v)||l.stations.some(s=>S.station(l.id,v,s.id,kid.id).tries);};
+const startedLessons=kid=>LESSONS.filter(l=>LV(l).some(v=>started(l,v,kid)));
+// Every goal with its status for this kid: the goals of started levels and the rated ones; the others are for later.
 function goalRows(kid){
  const rows=[];
- for(const l of LESSONS)for(const v of LV(l))for(const g of l.goals?.[v]?.items||[])rows.push({l,v,g,s:S.goalStatus(l.id,v,g,kid.id),r:S.rating(l.id,v,g,kid.id)});
+ for(const l of LESSONS)for(const v of LV(l)){const on=started(l,v,kid);for(const g of l.goals?.[v]?.items||[]){const r=S.rating(l.id,v,g,kid.id);rows.push({l,v,g,s:on||r?S.goalStatus(l.id,v,g,kid.id):'later',r});}}
  return rows;
 }
 const bar=(c,total)=>total?`<span class="r-bar" role="img" aria-label="${n(c.done)} ${t('tDone')} · ${n(c.now)} ${t('tNow')} · ${n(c.hard)} ${t('tHard')}">${['done','now','hard','later'].map(k=>c[k]?`<i class="b-${k}" style="flex:${c[k]}"></i>`:'').join('')}</span>`:'';
 const stars3=k=>`<span class="r-stars" aria-label="${n(k)} / ${n(3)}">${[1,2,3].map(i=>svg('star',i<=k?'on':'')).join('')}</span>`;
 const count=rows=>rows.reduce((a,x)=>(a[x.s]++,a),{done:0,now:0,hard:0,later:0});
+// Goals over time: one line per goal, a point for each day it was practised (the mean of the newest result of its stations)
+// or rated by the therapist. The goals practised last come first; four lines at most, so each can be read.
+const LINES=['#0284c7','#c2410c','#7c3aed','#15803d'],dayKey=x=>{const d=new Date(x);return`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;};
+function goalLines(kid){
+ const log=S.log(kid.id),plan=S.plan(kid.id)?.goals||[],all=[];
+ for(const l of LESSONS)for(const v of LV(l))(l.goals?.[v]?.items||[]).forEach((g,i)=>{
+  const ids=g.stations||l.stations.map(s=>s.id),latest={},points=new Map();
+  if(!g.speak)for(const r of log)if(r.l===l.id&&r.v===v&&ids.includes(r.s)){latest[r.s]=r.pct;const x=Object.values(latest);points.set(dayKey(r.t),Math.round(x.reduce((a,b)=>a+b,0)/x.length));}
+  for(const h of plan.find(p=>p.id===`${l.id}.${v}.${i}`)?.history||[])if(h.date&&h.rating!=null)points.set(dayKey(h.date),+h.rating);
+  const r=S.rating(l.id,v,g,kid.id);if(r)points.set(dayKey(r.t),r.pct);
+  if(points.size)all.push({name:P(g,'text'),where:`${P(l,'title')} · ${t('level',{n:n(v)})}`,points:[...points].sort((a,b)=>a[0].localeCompare(b[0])),last:[...points.keys()].sort().at(-1)});});
+ const list=all.sort((a,b)=>(b.points.length>1)-(a.points.length>1)||b.last.localeCompare(a.last)||b.points.length-a.points.length).slice(0,4);
+ return{list,dates:[...new Set(list.flatMap(x=>x.points.map(p=>p[0])))].sort()};
+}
+const dmy=(iso,year)=>{const[y,m,d]=iso.split('-').map(Number);return year?`${d}/${m}/${y}`:`${d}/${m}`;};
+function goalChart(kid,small){
+ const{list,dates}=goalLines(kid);if(!list.length)return'';
+ const W=small?360:640,H=small?240:250,L=44,R=small?22:18,T=14,B=34,c=dates.length,px=i=>c===1?(L+W-R)/2:L+i*(W-L-R)/(c-1),py=v=>T+(100-v)*(H-T-B)/100,every=Math.max(1,Math.ceil(c/(small?4:7))),title=t('rOverTime');
+ return`<figure class="r-lines"><figcaption><b>${title}</b> <small>${t('rDashed')} <bdi dir="ltr">80%</bdi></small></figcaption>
+  <svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${title}" dir="ltr">${[0,25,50,100].map(v=>`<line x1="${L}" x2="${W-R}" y1="${py(v)}" y2="${py(v)}" class="g"/><text x="${L-8}" y="${py(v)+4}" text-anchor="end">${v}%</text>`).join('')}<line x1="${L}" x2="${W-R}" y1="${py(80)}" y2="${py(80)}" class="g80"/><text x="${L-8}" y="${py(80)+4}" text-anchor="end" class="t80">80%</text>
+  ${dates.map((d,i)=>i%every&&i!==c-1?'':`<text x="${px(i)}" y="${H-10}" text-anchor="middle">${dmy(d)}</text>`).join('')}
+  ${list.map((s,i)=>{const pts=s.points.map(([d,v])=>[px(dates.indexOf(d)),py(v)]);return`<g style="--c:${LINES[i]}">${pts.length>1?`<polyline points="${pts.map(p=>p.join(',')).join(' ')}"/>`:''}${pts.map(p=>`<circle cx="${p[0]}" cy="${p[1]}" r="5"/>`).join('')}</g>`;}).join('')}</svg>
+  <ul>${list.map((s,i)=>`<li style="--c:${LINES[i]}"><i aria-hidden="true"></i><span>${esc(s.name)}<small>${esc(s.where)}</small></span><b dir="ltr">${s.points.at(-1)[1]}%</b></li>`).join('')}</ul>
+  <table class="sr-only"><caption>${title}</caption><tr><th>${t('rGoals')}</th>${dates.map(d=>`<th>${dmy(d,true)}</th>`).join('')}</tr>${list.map(s=>`<tr><th>${esc(s.name)}</th>${dates.map(d=>`<td>${s.points.find(p=>p[0]===d)?.[1]??'—'}</td>`).join('')}</tr>`).join('')}</table></figure>`;
+}
 function reportHTML(kid,forPrint){
  const log=S.log(kid.id),rows=goalRows(kid),open=rows.filter(x=>x.s!=='later'),c=count(rows);
  const levels=LESSONS.reduce((a,l)=>a+LV(l).filter(v=>S.levelDone(l.id,v,kid.id)).length,0);
@@ -175,12 +202,13 @@ function reportHTML(kid,forPrint){
    return`<td>${!S.unlocked(l.id,v,kid.id)?`<span class="muted">${t('locked')}</span>`:x.tries?`${stars3(x.stars)}<small>${n(x.pct)}% · ${t('rTries',{n:n(x.tries)})}</small>`:'<span class="muted">—</span>'}</td>`;}).join('')}</tr>`).join('')}</tbody></table>`;
  const recent=log.slice(-12).reverse();
  const stName=(lid,sid)=>P(LESSONS.find(l=>l.id===lid)?.stations.find(s=>s.id===sid),'title')||sid;
- const openLessons=LESSONS.filter(l=>S.unlocked(l.id,1,kid.id));
+ const openLessons=startedLessons(kid);
  return`<header class="r-head"><img src="icons/logo.svg" width="64" height="64" alt=""><div><h1>${t('rFor')}</h1><p class="r-kid"><span class="avatar">${face(kid)}</span><b>${esc(kid.name)}</b></p><p>${day(Date.now())} · ${esc(C('name'))}</p></div></header>
   <div class="r-tiles"><div><b>${n(S.totalStars(kid.id))}<small> / ${n(max)}</small></b><span>${I.icon('star')}${t('rStars')}</span></div><div><b>${n(levels)}<small> / ${n(LEVELS_ALL())}</small></b><span>${I.icon('flag')}${t('rLevels')}</span></div><div><b>${n(c.done)}<small> / ${n(open.length)}</small></b><span>${I.icon('goal')}${t('tDone')}</span></div><div><b class="date">${day(log.at(-1)?.t)}</b><span>${I.icon('calendar')}${t('rLast')} · ${n(log.length)} ${t('rPlays')}</span></div></div>
   <section class="r-progress"><h2>${t('rProgress')}</h2>${bar({...c,later:0},open.length)}<p class="r-legend"><span class="k-done">${t('tDone')} ${n(c.done)}</span><span class="k-now">${t('tNow')} ${n(c.now)}</span><span class="k-hard">${t('tHard')} ${n(c.hard)}</span></p>
    <ul class="r-lessons">${openLessons.map(lessonRow).join('')}</ul></section>
   <aside class="r-next"><b>${svg('flag')}${t('rNext')}</b><p>${next?esc(t('rNextText',{goal:P(next.g,'text'),lesson:P(next.l,'title'),lv:n(next.v)})):t('rNextDone')}</p></aside>
+  ${goalChart(kid,!forPrint&&innerWidth<600)}
   <h2>${t('rGoals')}</h2><div class="r-goal-grid">${goalList('now')}${goalList('done')}${goalList('hard')}</div>
   <h2>${t('rLessons')}</h2><p class="r-legend muted">${t('rLegend')}</p>${openLessons.map(table).join('')}
   <h2>${t('rRecent')}</h2>${recent.length?`<table class="r-table"><thead><tr><th>${t('rDate')}</th><th>${t('rLesson')}</th><th>${t('rLevel')}</th><th>${t('rStation')}</th><th>${t('rResult')}</th></tr></thead><tbody>${recent.map(r=>`<tr><td>${day(r.t)}</td><td>${esc(P(LESSONS.find(l=>l.id===r.l),'title')||r.l)}</td><td>${n(r.v)}</td><td>${esc(stName(r.l,r.s))}</td><td>${stars3(r.stars)} ${n(r.pct)}%</td></tr>`).join('')}</tbody></table>`:`<p class="muted">${t('rNoSessions')}</p>`}
@@ -211,7 +239,7 @@ async function printReports(){
  try{for(const [i,id] of chosen.entries()){if(i)await new Promise(r=>setTimeout(r,900));(await reportPdf(kid,id)).save(`التأهيل-السمعي-${id==='goals'?'الأهداف':'التقدم'}-${name}-${date}.pdf`);}}
  catch(error){console.error(error);toast('تعذّر إنشاء التقرير. أعد المحاولة.');}
 }
-// A4 pages drawn on canvas (right to left, Arabic) and saved through jsPDF. Bars only.
+// A4 pages drawn on canvas (right to left, Arabic) and saved through jsPDF: the goals over the days as lines, then bars.
 async function reportPdf(kid,kind){
  const jsPDF=window.jspdf?.jsPDF;if(!jsPDF)throw Error('PDF library unavailable');await document.fonts?.ready;
  const W=1240,H=1754,M=90,pages=[],font=getComputedStyle(document.body).fontFamily;let canvas,x,y;
@@ -219,18 +247,26 @@ async function reportPdf(kid,kind){
  const text=(v,at,size,weight=400,color='#22445a',align='right')=>{x.font=`${weight} ${size}px ${font}`;x.fillStyle=color;x.textAlign=align;x.direction=/[؀-ۿ]/.test(String(v))?'rtl':'ltr';x.fillText(String(v),at,y);};
  const need=h=>{if(y+h>H-M)page();};
  const bar=(label,value,note,color)=>{need(100);y+=40;text(label,W-M,26,700);text(value==null?'—':value+'%',M,24,700,'#5c7285','left');y+=20;x.fillStyle='#eaf0f4';x.beginPath();x.roundRect(M,y,W-2*M,22,11);x.fill();if(value){x.fillStyle=color;x.beginPath();x.roundRect(M+(W-2*M)*(1-value/100),y,(W-2*M)*value/100,22,11);x.fill();}y+=22;if(note){y+=30;text(note,W-M,20,400,'#5c7285');}y+=10;};
+ // the same lines as on screen: one per goal over the days, dashed 80%, legend with the latest %
+ const lines=()=>{const{list,dates}=goalLines(kid);if(!list.length)return;
+  const H0=360,L=M+74,R0=W-M-10,c=dates.length;need(H0+150+list.length*66);y+=54;text('الأهداف عبر الأيام',W-M,30,800);const top=y+30,py=v=>top+(100-v)*H0/100,px=i=>c===1?(L+R0)/2:L+i*(R0-L)/(c-1),every=Math.max(1,Math.ceil(c/8));
+  for(const v of [0,25,50,80,100]){x.strokeStyle=v===80?'#15803d':'#dceaf4';x.lineWidth=v===80?2.5:1.5;x.setLineDash(v===80?[12,9]:[]);x.beginPath();x.moveTo(L,py(v));x.lineTo(R0,py(v));x.stroke();y=py(v)+7;text(v+'%',L-12,20,v===80?700:400,v===80?'#15803d':'#5c7285','right');}
+  x.setLineDash([]);y=top+H0+36;dates.forEach((d,i)=>{if(!(i%every)||i===c-1)text(dmy(d),px(i),20,400,'#5c7285','center');});
+  list.forEach((s,i)=>{const pts=s.points.map(([d,v])=>[px(dates.indexOf(d)),py(v)]);x.strokeStyle=x.fillStyle=LINES[i];x.lineWidth=4;x.lineJoin='round';x.beginPath();pts.forEach((p,k)=>k?x.lineTo(...p):x.moveTo(...p));if(pts.length>1)x.stroke();for(const p of pts){x.beginPath();x.arc(...p,8,0,7);x.fillStyle='#fff';x.fill();x.beginPath();x.arc(...p,6.5,0,7);x.fillStyle=LINES[i];x.fill();}});
+  y+=16;list.forEach((s,i)=>{y+=40;x.fillStyle=LINES[i];x.beginPath();x.roundRect(W-M-34,y-15,34,10,5);x.fill();text(s.name,W-M-48,23,700);text(s.points.at(-1)[1]+'%',M,23,700,'#22445a','left');y+=26;text(s.where,W-M-48,18,400,'#5c7285');});y+=20;};
  page();text('التأهيل السمعي',W-M,24,700,'#0369a1');y+=58;text(`${kind==='goals'?'الأهداف':'تقرير التقدم'} · ${kid.name}`,W-M,44,800);y+=44;text(new Intl.DateTimeFormat('en-GB').format(new Date()),W-M,24,400,'#5c7285');y+=28;x.strokeStyle='#dceaf4';x.lineWidth=2;x.beginPath();x.moveTo(M,y);x.lineTo(W-M,y);x.stroke();y+=24;
+ lines();
  if(kind==='goals'){
-  const rows=goalRows(kid),open=rows.filter(r=>r.s!=='later'),next=rows.filter(r=>r.s==='later').slice(0,3);
-  for(const [state,title,color,list] of [['now','نعمل عليها الآن','#dc2626',open.filter(r=>r.s==='now'||r.s==='hard')],['done','تحققت','#16a34a',open.filter(r=>r.s==='done')],['next','مقترحة للمرحلة القادمة','#ca8a04',next]]){
+  const rows=goalRows(kid),open=rows.filter(r=>r.s!=='later'),at=rows.findLastIndex(r=>r.s==='now'||r.s==='hard'),next=[...rows.slice(at+1),...rows.slice(0,at+1)].filter(r=>r.s==='later').slice(0,3);
+  for(const [state,title,color,list] of [['now','نعمل عليها الآن','#dc2626',open.filter(r=>r.s==='now'||r.s==='hard')],['done','تحققت','#16a34a',open.filter(r=>r.s==='done')],['next','مقترحة للمرحلة القادمة','#0284c7',next]]){
    need(90);y+=50;text(`${title} (${list.length})`,W-M,32,800,color);if(!list.length){y+=40;text('—',W-M,24,400,'#7a8e9b');}
    for(const r of list){const best=Math.max(0,...(r.g.stations||r.l.stations.map(s=>s.id)).map(id=>S.station(r.l.id,r.v,id,kid.id).pct||0));bar(P(r.g,'text'),r.r?.pct??(state==='next'?null:best),`${P(r.l,'title')} · المستوى ${r.v}${r.s==='hard'?' · يحتاج دعماً':''}`,color);}
   }
   need(60);y+=56;text('يتحقق الهدف عند ٨٠٪ في كل محطاته من أول مرة، أو بتقييم المعالج.',W-M,20,400,'#7a8e9b');
  }else{
   const levels=LESSONS.reduce((a,l)=>a+LV(l).filter(v=>S.levelDone(l.id,v,kid.id)).length,0);
-  y+=30;text(`النجوم: ${S.totalStars(kid.id)} · المستويات المكتملة: ${levels} من ${LEVELS_ALL()}`,W-M,24,700);
-  for(const l of LESSONS.filter(l=>S.unlocked(l.id,1,kid.id))){const st=S.stars(l.id,kid.id);bar(P(l,'title'),st.max?Math.round(100*st.got/st.max):null,`النجوم ${st.got} من ${st.max}`,'#0284c7');}
+  need(60);y+=44;text(`النجوم: ${S.totalStars(kid.id)} · المستويات المكتملة: ${levels} من ${LEVELS_ALL()}`,W-M,24,700);
+  for(const l of startedLessons(kid)){const st=S.stars(l.id,kid.id);bar(P(l,'title'),st.max?Math.round(100*st.got/st.max):null,`النجوم ${st.got} من ${st.max}`,'#0284c7');}
   const recent=S.log(kid.id).slice(-10).reverse();if(recent.length){need(100);y+=56;text('آخر المحطات',W-M,30,800);for(const r of recent){need(50);y+=42;const l=LESSONS.find(x=>x.id===r.l);text(`${P(l,'title')} · المستوى ${r.v} · ${P(l?.stations.find(s=>s.id===r.s),'title')||r.s}`,W-M,22,400);text(`${r.pct}%`,M,22,700,'#5c7285','left');}}
  }
  const doc=new jsPDF({unit:'mm',format:'a4',compress:true});pages.forEach((sheet,i)=>{if(i)doc.addPage();doc.addImage(sheet.toDataURL('image/jpeg',.92),'JPEG',0,0,210,297);});return doc;
@@ -246,7 +282,7 @@ $('report-share').addEventListener('click',async()=>{
 function openInfo(){
  const wa=CONTACT.whatsapp?`<a class="big-button wa" href="https://wa.me/${esc(CONTACT.whatsapp)}" target="_blank" rel="noopener">${svg('whatsapp')}${t('whatsapp')}</a>`:'';
  $('info-body').innerHTML=`<p>${t('infoText')}</p>
-  <ul class="how">${[['unlock','infoHow1'],['star','infoHow2'],['report','infoHow3'],['family','infoHow4']].map(([i,k])=>`<li>${I.icon(i)}<span>${t(k)}</span></li>`).join('')}</ul>
+  <ul class="how">${[['unlock','infoHow1'],['star','infoHow2'],...(parentMode()?[]:[['report','infoHow3']]),['family','infoHow4']].map(([i,k])=>`<li>${I.icon(i)}<span>${t(k)}</span></li>`).join('')}</ul>
   <section class="contact"><img src="icons/logo.svg" width="56" height="56" alt=""><div><b>${esc(C('name'))}</b><span>${esc(C('title'))}</span><span>${esc(C('place'))}</span><span class="en" dir="${EN?'rtl':'ltr'}">${esc(EN?CONTACT.name:CONTACT.nameEn)} · ${esc(EN?CONTACT.title:CONTACT.titleEn)}</span></div></section>
   <div class="contact-actions">${wa}<a class="big-button soft" href="mailto:${esc(CONTACT.email)}">${svg('mail')}<span dir="ltr">${esc(CONTACT.email)}</span></a></div>
   <p class="sound-credit">${EN?'Guitar sounds in the songs':'أصوات الغيتار في الأغاني'}: <a href="https://github.com/nbrosowsky/tonejs-instruments" target="_blank" rel="noopener" dir="ltr">tonejs-instruments</a> (<span dir="ltr">CC BY 3.0</span>)</p>`;

@@ -49,7 +49,7 @@ const D={
  rNotesPh:['اكتب ملاحظاتك هنا… (تُحفظ وتظهر في التقرير)','Write your notes here… (saved and printed with the report)'],
  rStation:['المحطة','Station'],rDate:['التاريخ','Date'],rLesson:['الدرس','Lesson'],rLevel:['المستوى','Level'],rResult:['النتيجة','Result'],
  rTries:['{n} مرة','{n}×'],rNoSessions:['لا توجد جلسات بعد.','No sessions yet.'],rTherapistRate:['تقييم المعالج {pct}٪','therapist {pct}%'],
- rAchieved:['{done} من {all} هدف تحقق','{done} of {all} goals achieved'],rProgress:['التقدّم بالأهداف','Goal progress'],
+ rAchieved:['{done} من {all} هدف تحقق','{done} of {all} goals achieved'],rProgress:['التقدّم بالأهداف','Goal progress'],rOverTime:['الأهداف عبر الأيام','Goals over the days'],rDashed:['الخط المتقطع:','Dashed line:'],
  rNext:['الخطوة التالية','Next step'],rNextText:['نتابع العمل على «{goal}» ({lesson} · المستوى {lv}).','Keep working on “{goal}” ({lesson} · level {lv}).'],rNextDone:['ممتاز! كل الأهداف المفتوحة تحققت.','Excellent! Every open goal is achieved.'],
  rLegend:['النجوم من أول محاولة · نسبة الصحيح من أول مرة','first-try stars · % right the first time'],
  // lesson screens

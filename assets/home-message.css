@@ -1,0 +1,16 @@
+/* «رسالة الأهل» (assets/home-message.js), on the home page and in every lesson. */
+.sheet.home-message{width:min(560px,calc(100vw - 24px));max-width:none;max-height:calc(100dvh - 24px);padding:18px;overflow:auto}
+.home-message[open]{display:flex;flex-direction:column;gap:12px}
+.home-message textarea,.hm-read{box-sizing:border-box;width:100%;padding:14px;border:1px solid var(--line);border-radius:18px;background:#fbfdfe;color:var(--ink);font:inherit;font-size:1.02rem;line-height:1.75}
+.home-message textarea{flex:1 1 auto;min-height:min(420px,52dvh);resize:none}
+.home-message textarea:focus-visible{outline:3px solid #7cc0e6;outline-offset:1px}
+.hm-read{white-space:pre-line}
+.hm-actions{display:flex;gap:8px}
+.hm-actions button{flex:1;min-height:52px;padding:6px 10px;border:1px solid var(--line);border-radius:999px;background:#fff;color:var(--ink);font:inherit;font-weight:700;touch-action:manipulation}
+.hm-actions .hm-main{border-color:transparent;background:#15803d;color:#fff}
+.hm-note{margin:0;color:var(--muted);font-size:.9rem;text-align:center}
+.hm-open{display:block;width:min(440px,100%);min-height:54px;margin:-32px auto 44px;padding:8px 18px;border:0;border-radius:20px;background:#15803d;color:#fff;font:inherit;font-weight:700;touch-action:manipulation}
+#done-home svg{width:28px;height:28px}
+.hm-open[hidden],#done-home[hidden]{display:none}
+@media (max-width:480px){.done-actions:has(#done-home:not([hidden])){gap:8px}}
+@media (max-height:500px){.home-message textarea{min-height:120px}}
