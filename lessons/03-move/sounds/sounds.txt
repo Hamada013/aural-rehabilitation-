@@ -42,7 +42,7 @@ Columns: file, spoken line, English, use, written line.
 34.m4a	مين عم يركض؟	Who is running?	(What is he doing? · L2)	من يركض؟
 35.m4a	شششش… نايم.	Shhh… sleeping.	(What is he doing? · L1)	شششش… نائم.
 36.m4a	مين نايم؟	Who is sleeping?	(What is he doing? · L2)	من ينام؟
-37.m4a	نام نام… عم ياكل.	Yum yum… eating.	(What is he doing? · L1)	نام نام… يأكل.
+37.m4a	نم نم… عم ياكل.	Yum yum… eating.	(What is he doing? · L1)	نم نم… يأكل.
 38.m4a	مين عم ياكل؟	Who is eating?	(What is he doing? · L2)	من يأكل؟
 39.m4a	تصفيق! تصفيق!	Clap clap!	(What is he doing? · L1)	تصفيق! تصفيق!
 40.m4a	مين عم يصفّق؟	Who is clapping?	(What is he doing? · L2)	من يصفّق؟

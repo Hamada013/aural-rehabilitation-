@@ -1,0 +1,72 @@
+/* A lesson's song as a bar of pictures (assets/song-bar.js). Loaded after the lesson's own styles. */
+
+/* ---------- one sung line = one bar of cards ---------- */
+.sb-area{position:relative;min-height:0;min-width:0}
+.sb-verse{position:absolute;inset:0 5px}
+.sb-bar{position:absolute;left:0;top:0;display:block;padding:0;border:0;border-radius:calc(var(--s)*.2);background:#fff;box-shadow:0 12px 32px #22445a24,0 0 0 3px #b9deee;will-change:transform;touch-action:manipulation}
+.sb-card{position:absolute;display:grid;place-items:center;border-radius:calc(var(--s)*.15);border:2px solid var(--line);background:#fff;transition:border-color .12s,background-color .12s,box-shadow .12s}
+.sb-card.sb-lit{border-color:#2f8fb8;background:#f1fafe;box-shadow:0 0 0 calc(var(--s)*.03) #d9eef8,0 8px 18px #22445a1f;z-index:1}
+.sb-card.sb-ask{border-color:#3d9a6d;background:#f0fbf5;box-shadow:0 0 0 calc(var(--s)*.035) #c6ecd8,0 8px 18px #22445a1f}
+.sb-pic{position:relative;display:block;width:91%;height:91%}
+.sb-pic img,.sb-pic svg,.sb-pic .sb-hole{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;pointer-events:none;overflow:visible}
+/* two or three things on one card, whole and side by side */
+.sb-pic.n2 img{width:62%}.sb-pic.n2 .a{left:auto}.sb-pic.n2 .b{right:auto}
+.sb-pic.n3 img{width:52%;height:52%}.sb-pic.n3 .a{left:24%;top:0}.sb-pic.n3 .b{left:auto;right:0;top:auto;bottom:0}.sb-pic.n3 .c{right:auto;left:0;top:auto;bottom:0}
+.sb-pic .in{inset:auto}
+/* parts that turn around their own point */
+.sb-ring{transform-origin:50% 8%}.sb-fall,.sb-droop,.sb-breathe,.sb-bounce,.sb-splash,.sb-flicker,.sb-grow{transform-origin:50% 92%}.sb-kick{transform-origin:40% 95%}
+.sb-wipe .a{transform-origin:22.5% 77.6%}.sb-wipe .b{transform-origin:77.26% 77.6%}
+.sb-fire .b{transform-origin:50% 100%}
+/* the doorway of the bus: the two doors slide behind the blue frame */
+.sb-hole{clip-path:inset(7% 23.5% 3.2% 23.3%)}.sb-hole .a{clip-path:inset(0 50% 0 0)}.sb-hole .b{clip-path:inset(0 0 0 50%)}
+
+/* ---------- the singers ---------- */
+.sb-head{position:absolute;left:0;top:0;pointer-events:none;transform-origin:50% 100%;filter:drop-shadow(0 4px 3px #22445a38);z-index:2;will-change:transform}
+.sb-head svg{display:block;width:100%;height:100%;overflow:visible}.sb-head .sb-mouth{transform:scale(0)}.sb-head.sb-kid{opacity:0}
+.sb-still .sb-head svg,.sb-mini .sb-head svg{animation:sb-breathe 2.6s ease-in-out infinite;transform-origin:50% 100%}
+@keyframes sb-breathe{50%{transform:scale(1.03,.965)}}
+
+/* ---------- the whole-screen player ---------- */
+.sb-screen{height:100dvh;display:grid;grid-template-rows:auto minmax(0,1fr) auto;overflow:hidden;overflow:clip;padding:0 env(safe-area-inset-right) 0 env(safe-area-inset-left)}
+.sb-screen .sb-area{margin:0 clamp(8px,1.8vw,24px)}
+.sb-top{display:grid;grid-template-columns:64px 1fr 64px;align-items:center;padding:max(10px,env(safe-area-inset-top)) 14px 0}
+.sb-top .icon-button{width:64px;height:64px;border-radius:20px}.sb-top .icon-button svg{width:30px;height:30px;stroke-width:1.8}
+.sb-steps{display:flex;justify-content:center;flex-wrap:wrap;gap:9px}.sb-steps i{width:12px;height:12px;border-radius:99px;background:#d5e4ee;transition:width .25s,background-color .25s}
+.sb-steps .was{background:#93c4da}.sb-steps .on{width:32px;background:#2f8fb8}
+.sb-dock{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;padding:8px clamp(14px,3vw,40px) max(16px,env(safe-area-inset-bottom))}
+.sb-keys{grid-column:2;display:flex;align-items:center;gap:16px}
+.sb-keys button{display:grid;place-items:center;width:64px;height:64px;border:0;border-radius:50%;background:#fff;color:#2f7ea6;box-shadow:0 6px 16px #22445a1f,0 0 0 1px var(--line);transition:opacity .2s;touch-action:manipulation}
+.sb-keys svg{width:32px;height:32px}.sb-keys button:disabled{opacity:.35}
+.sb-keys [data-play]{width:84px;height:84px;background:#2f7ea6;color:#fff;box-shadow:0 8px 20px #22445a33}.sb-keys [data-play] svg{width:44px;height:44px}
+.sb-loading [data-play] svg{animation:sb-wait 1s ease-in-out infinite}@keyframes sb-wait{50%{opacity:.25}}
+.sb-yours{justify-self:end;min-width:104px;height:72px;padding:0 26px;border:3px solid #8fcfb0;border-radius:999px;background:#fff;color:#1f6b4a;font-weight:800;font-size:1.5rem;box-shadow:0 8px 20px #22445a1f;touch-action:manipulation}
+.sb-yours[aria-pressed=true]{background:#1f7d57;border-color:#1f7d57;color:#fff}.sb-yours:disabled{opacity:.45}
+.sb-yours.sb-call{animation:sb-calling 1.5s ease-in-out 3}.sb-keys .sb-call{animation:sb-calling 1.6s ease-in-out 1.5s 4}@keyframes sb-calling{50%{transform:scale(1.07);box-shadow:0 0 0 10px #8fcfe055}}
+.sb-dock button:not(:disabled):active{transform:scale(.94)}
+@media (max-width:560px){.sb-dock{display:flex;justify-content:space-between;padding-inline:14px}.sb-keys{gap:10px}.sb-keys [data-play]{width:76px;height:76px}.sb-yours{min-width:88px;height:68px;padding:0 16px;font-size:1.35rem}}
+/* a phone on its side: everything but the bar shares one row at the bottom */
+@media (max-height:480px){.sb-screen{grid-template-rows:minmax(0,1fr) auto;position:relative}.sb-screen .sb-area{grid-row:1;margin-top:4px}
+ .sb-top{position:absolute;z-index:3;inset-inline-start:max(14px,env(safe-area-inset-right));bottom:max(8px,env(safe-area-inset-bottom));display:flex;gap:14px;padding:0;align-items:center}.sb-side{display:none}.sb-steps{gap:6px;max-width:150px}.sb-steps i{width:9px;height:9px}.sb-steps .on{width:22px}
+ .sb-dock{padding-block:2px 8px}.sb-keys [data-play]{width:64px;height:64px}.sb-keys [data-play] svg{width:36px;height:36px}.sb-yours{height:64px}}
+
+/* ---------- the song's picture on the lesson's map, beside the lesson's picture ---------- */
+.map-main.has-song{--half:min(clamp(140px,28vh,260px),calc(50vw - 24px));grid-template-columns:1fr 1fr;column-gap:20px}
+.has-song>.hero{width:var(--half);aspect-ratio:300/250;grid-column:1;justify-self:end}
+.has-song>h1{grid-column:1;justify-self:end;width:var(--half);margin:-4px 0 0;text-align:center}
+/* a long title stays on one line, in the middle under its picture */
+@media (min-width:700px){.has-song>h1{display:flex;justify-content:center;white-space:nowrap}}
+.has-song>.levels,.has-song>.stations{grid-column:1/-1}
+.sb-tile{grid-column:2;grid-row:1/3;justify-self:start;width:var(--half);display:grid;grid-template-rows:subgrid;justify-items:center}
+.sb-tile p{margin:0;align-self:center;font-size:1.15rem;font-weight:700}
+#open-song{position:relative;width:100%;height:100%;padding:0;border:1px solid #c5e2ef;border-radius:24px;background:linear-gradient(160deg,#e6f5fc,#eaf8f0);box-shadow:0 6px 18px #22445a14;transition:transform .15s,border-color .15s;touch-action:manipulation}
+#open-song:hover{border-color:#8fc4dc;transform:translateY(-2px)}#open-song:active{transform:scale(.97)}
+.sb-mini{position:absolute;inset-inline:7%;top:44%;display:grid;grid-template-columns:repeat(3,1fr);gap:3%;padding:3%;border-radius:16px;background:#fff;box-shadow:0 6px 14px #22445a1f}
+.sb-mini>span:not(.sb-head){aspect-ratio:1;display:grid;place-items:center;border:1.5px solid var(--line);border-radius:11px;min-width:0}.sb-mini>span>img{width:88%;height:88%;object-fit:contain}
+.sb-mini .sb-head{width:32%;height:auto;aspect-ratio:1;left:auto;right:2.5%;top:auto;bottom:88%;animation:sb-hop 7s ease-in-out infinite}.sb-mini .sb-mouth{transform:scale(.9,.75)}
+/* first picture, second, third, and back; most of the time it rests */
+@keyframes sb-hop{0%,30%{transform:translate(0,0)}34%{transform:translate(-52%,-42%)}38%,58%{transform:translate(-104%,0)}62%{transform:translate(-156%,-42%)}66%,90%{transform:translate(-208%,0)}95%{transform:translate(-104%,-55%)}100%{transform:translate(0,0)}}
+.sb-go{position:absolute;inset-inline-end:7%;top:9%;display:grid;place-items:center;width:clamp(40px,26%,58px);aspect-ratio:1;border-radius:50%;background:#2f7ea6;color:#fff;box-shadow:0 5px 12px #22445a2e}.sb-go svg{width:54%;height:54%}
+@media (max-height:520px) and (orientation:landscape){.map-main.has-song{--half:clamp(130px,40vh,200px);grid-template-columns:auto 1fr}
+ .has-song>.hero{grid-row:1/3;align-self:center;width:calc(var(--half)*.86)}.has-song>h1{grid-column:2;justify-self:center;width:auto;margin:0}.has-song>.levels{grid-column:2}.has-song>.stations{grid-column:2}
+ .sb-tile{grid-column:1;grid-row:3;justify-self:center;width:var(--half);grid-template-rows:1fr}.sb-tile p{display:none}#open-song{min-height:104px}.sb-mini{top:40%}.sb-go{width:38px;top:6%}}
+@media (prefers-reduced-motion:reduce){.sb-mini .sb-head,.sb-still .sb-head svg{animation:none!important}}

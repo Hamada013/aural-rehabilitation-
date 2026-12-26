@@ -71,10 +71,11 @@ const SHIRT={sami:'#6cc08b',mum:'#e5646e',dad:'#4f9bd9',girl:'#f6c94c',granny:'#
 // a standing person, 60 wide × 120 high; arms: 'down' | 'up' | 'out' | 'wave'
 const body=(who,arms='down',s=1)=>{const c=SHIRT[who],tall=who==='sami'||who==='girl'?.82:1,A={down:['M18 52L10 82','M42 52l8 30'],up:['M18 52L6 22','M42 52l12-30'],out:['M18 52L0 62','M42 52l18 10'],wave:['M18 52L10 82','M42 52l14-26']}[arms];
  return`<g transform="scale(${s*tall}) translate(0 ${120*(1-tall)/tall*0})">`+ln('M24 92v26M36 92v26',10)+ln('M24 92v26M36 92v26',5.5,who==='mum'||who==='girl'||who==='granny'?'#3d4650':'#4f74a8')+p('M14 46h32l4 50H10z',c)+A.map(d=>ln(d,9)+ln(d,4.5,SK)).join('')+`<g transform="translate(-20 -18) scale(1)">${head(HEAD[who],50,42)}</g>`+'</g>';};
-const RAB=(s=1)=>`<g transform="scale(${s})">`+p('M10 22Q4 0 12 0t8 22zM26 22q-2-22 6-22t6 22z','#fffdf7')+p('M12 6q0 10 2 14M30 6q0 10-2 14','none')+el(24,30,15,14,'#fffdf7')+eye(19,29,2.200)+eye(29,29,2.200)+el(24,35,2.500,2,'#f2a7b8')+p('M12 42h24l3 18H9z','#e5646e')+p('M12 58h10v12H12zM26 58h10v12H26z','#4f9bd9')+'</g>';
-const CAT=(s=1)=>`<g transform="scale(${s})">`+ln('M44 40q14-4 12-22',6)+ln('M44 40q14-4 12-22',3,'#f08a3c')+el(30,44,20,14,'#f08a3c')+ln('M22 34v18M30 32v22M38 34v18',2.400,'#c2621f')+p('M6 18L8 4l8 8zM26 18L24 4l-8 8z','#f08a3c')+el(16,22,12,11,'#f08a3c')+eye(12,21,2)+eye(20,21,2)+el(16,26,2,1.600,'#e5646e')+ln('M4 26l-6-1M28 26l6-1',1.200)+'</g>';
-const HORSE=(c='#a87b5a',s=1)=>`<g transform="scale(${s})">`+ln('M20 56v34M30 58v32M66 58v32M76 56v34',9)+ln('M20 56v34M30 58v32M66 58v32M76 56v34',5,c)+ln('M84 46q14 6 10 30',6,'#5c3b23')+el(48,48,36,18,c)+p('M16 44Q8 30 6 14q8-14 22-6 4 10-2 28z',c)+p('M4 16q-6 8 0 14 6 2 10-2',c)+ln('M12 8q8 6 16 6M14 16q6 6 14 4',3,'#5c3b23')+p('M16 2l3 8-6-2z',c)+eye(14,14,2.400)+'</g>';
-const CAR=(c='#e5646e',s=1)=>`<g transform="scale(${s})">`+(c=>p('M16 36q6-18 16-18h16q10 0 18 18 12 2 12 14v10H2V48q0-10 14-12z',c)+p('M24 35q4-11 10-11h4v11zM43 24h5q6 0 11 11H43z','#cdeefa')+[20,60].map(x=>el(x,60,10,10,D)+el(x,60,4,4,'#c7d0d8')).join('')+p('M70 44h7v7h-7z','#fffdf7'))(c)+'</g>';
+// Cards in the story pages too; the covers (made without cards) keep the drawings.
+const RAB=(s=1)=>window.REAL_IMG?`<g transform="scale(${s})">${REAL_IMG('toy-rabbit',48,72,0,0)}</g>`:`<g transform="scale(${s})">`+p('M10 22Q4 0 12 0t8 22zM26 22q-2-22 6-22t6 22z','#fffdf7')+p('M12 6q0 10 2 14M30 6q0 10-2 14','none')+el(24,30,15,14,'#fffdf7')+eye(19,29,2.200)+eye(29,29,2.200)+el(24,35,2.500,2,'#f2a7b8')+p('M12 42h24l3 18H9z','#e5646e')+p('M12 58h10v12H12zM26 58h10v12H26z','#4f9bd9')+'</g>';
+const CAT=(s=1)=>window.REAL_IMG?`<g transform="scale(${s})">${REAL_IMG('cat',60,60,0,0)}</g>`:`<g transform="scale(${s})">`+ln('M44 40q14-4 12-22',6)+ln('M44 40q14-4 12-22',3,'#f08a3c')+el(30,44,20,14,'#f08a3c')+ln('M22 34v18M30 32v22M38 34v18',2.400,'#c2621f')+p('M6 18L8 4l8 8zM26 18L24 4l-8 8z','#f08a3c')+el(16,22,12,11,'#f08a3c')+eye(12,21,2)+eye(20,21,2)+el(16,26,2,1.600,'#e5646e')+ln('M4 26l-6-1M28 26l6-1',1.200)+'</g>';
+const HORSE=(c='#a87b5a',s=1)=>window.REAL_IMG?`<g transform="scale(${s})">${c==='#8a5a3b'?REAL_IMG('horse',100,94):`<g transform="translate(100 0) scale(-1 1)">${REAL_IMG('pony',100,94)}</g>`}</g>`:`<g transform="scale(${s})">`+ln('M20 56v34M30 58v32M66 58v32M76 56v34',9)+ln('M20 56v34M30 58v32M66 58v32M76 56v34',5,c)+ln('M84 46q14 6 10 30',6,'#5c3b23')+el(48,48,36,18,c)+p('M16 44Q8 30 6 14q8-14 22-6 4 10-2 28z',c)+p('M4 16q-6 8 0 14 6 2 10-2',c)+ln('M12 8q8 6 16 6M14 16q6 6 14 4',3,'#5c3b23')+p('M16 2l3 8-6-2z',c)+eye(14,14,2.400)+'</g>';
+const CAR=(c='#e5646e',s=1)=>window.REAL_IMG?`<g transform="scale(${s})">${REAL_IMG('car',80,72,0,6)}</g>`:`<g transform="scale(${s})">`+(c=>p('M16 36q6-18 16-18h16q10 0 18 18 12 2 12 14v10H2V48q0-10 14-12z',c)+p('M24 35q4-11 10-11h4v11zM43 24h5q6 0 11 11H43z','#cdeefa')+[20,60].map(x=>el(x,60,10,10,D)+el(x,60,4,4,'#c7d0d8')).join('')+p('M70 44h7v7h-7z','#fffdf7'))(c)+'</g>';
 const OB={
  carrot:p('M54 26Q40 8 46 2q10 4 12 16 4-14 14-14 4 8-8 18 12-4 14 4-6 10-18 6z','#6cc08b')+p('M36 24q12-8 22 2 8 10 2 22Q40 70 6 76 8 46 36 24z','#f08a3c')+ln('M36 36l10 6M26 48l10 6M20 60l6 4',2),
  brush:p('M14 30h52v14H14z','#c98f5b')+ln('M18 44v14M26 44v14M34 44v14M42 44v14M50 44v14M58 44v14',3,'#5c3b23')+p('M24 22h32v10H24z','#a87b5a'),
@@ -89,21 +90,23 @@ const fence=ln('M0 74h160M0 62h160',3,'#a87b5a')+[10,40,70,100,130].map(x=>ln(`M
 const scene=b=>svg('0 0 160 110',b,'scene-art');
 
 /* ---------- the pony story's pages (160×110) ---------- */
+window.REAL_PICS?.(OB,{carrot:'carrot',car:'car'});
+window.REAL_PICS?.(OB,{brush:'horse-brush',hay:'hay',helmet:'hat-bike',saddle:'saddle',pony:'pony',horse:'horse',cat:'cat',rabbit:'toy-rabbit'});
 const SC={
  hello:ground('#cdeefa','#8fd19e')+put(CAR('#4f9bd9',.55),110,52)+put(body('sami','wave'),40,6,.72)+put(RAB(.66),86,56),
- car:ground('#cdeefa','#c7d0d8')+ln('M0 92h160',2,'#fff')+put(CAR('#4f9bd9',1.3),36,34)+`<g transform="translate(70 30) scale(.32)">${head('brother',50,42)}</g>`+ln('M8 60h18M4 70h20',3,'#9aa7b2'),
+ car:ground('#cdeefa','#c7d0d8')+ln('M0 92h160',2,'#fff')+put(CAR('#4f9bd9',1.3),36,window.REAL_IMG?28:34)+`<g transform="translate(${window.REAL_IMG?'65 57) scale(.26':'70 30) scale(.32'})">${head('brother',50,42)}</g>`+ln('M8 60h18M4 70h20',3,'#9aa7b2'),
  arrive:ground('#cdeefa','#8fd19e')+fence+put(body('dad','wave'),100,2,.72)+put(OB.helmet,74,44,.32)+put(body('sami','out'),40,4,.8)+put(RAB(.62),14,62),
- brush:ground('#f3e6d0','#d9c39a')+put(HORSE('#d9b48a',.95),50,20)+put(body('sami','out'),12,8,.7)+put(OB.brush,28,64,.3)+put(CAT(.7),120,72),
+ brush:ground('#f3e6d0','#d9c39a')+put(HORSE('#d9b48a',.95),50,20)+put(body('sami','out'),12,8,.7)+put(OB.brush,34,48,.3)+put(CAT(.7),114,64),
  pony:ground('#cdeefa','#8fd19e')+put(HORSE('#d9b48a',1.12),24,6)+ln('M10 32l-4-6M18 26l-2-6',2,'#f0b04c'),
- ride:ground('#cdeefa','#8fd19e')+fence+put(body('sami','up'),58,2,.56)+put(HORSE('#d9b48a',.95),36,22)+put(body('dad','out'),116,6,.66)+ln('M30 30q-6-6-2-12',2.400,'#f0b04c'),
- carrot:ground('#f3e6d0','#d9c39a')+put(HORSE('#d9b48a',.95),48,20)+put(OB.carrot,30,40,.4)+put(OB.hay,110,62,.55)+put(CAT(.7),120,40)+`<g transform="translate(126 60) scale(.36)">${RAB(1)}</g>`,
- hay:ground('#f3e6d0','#d9c39a')+put(body('sami','out'),14,-4,.78)+put(p('M86 50q-4-18 2-20t4 20M98 50q2-18 8-18t-2 20','#fffdf7'),0,26)+put(OB.hay,64,40,1),
- big:ground('#cdeefa','#8fd19e')+put(body('dad','out'),66,8,.52)+put(body('sami','up'),48,14,.42)+put(HORSE('#8a5a3b',.95),34,24)+ln('M8 104l6-6M24 104l6-6',3,'#f0b04c'),
- home:ground('#fde9c8','#8fd19e')+put(CAR('#4f9bd9',.7),8,44)+put(body('dad','wave'),104,4,.7)+`<g transform="translate(120 66) scale(.3)">${RAB(1)}</g>`+put(HORSE('#d9b48a',.5),56,56)
+ ride:ground('#cdeefa','#8fd19e')+fence+put(body('sami','up'),72,16,.56)+put(HORSE('#d9b48a',.95),32,22)+put(body('dad','out'),116,6,.66)+ln('M30 30q-6-6-2-12',2.400,'#f0b04c'),
+ carrot:ground('#f3e6d0','#d9c39a')+put(HORSE('#d9b48a',.95),48,20)+put(OB.carrot,30,40,.4)+put(CAT(.62),8,66)+`<g transform="translate(124 40) scale(.5)">${RAB(1)}</g>`+put(OB.hay,112,64,.55),
+ hay:ground('#f3e6d0','#d9c39a')+put(body('sami','out'),14,6,.74)+(window.REAL_IMG?put(RAB(1),84,18):'')+(window.REAL_IMG?'':put(p('M86 50q-4-18 2-20t4 20M98 50q2-18 8-18t-2 20','#fffdf7'),0,26))+put(OB.hay,64,36,1),
+ big:ground('#cdeefa','#8fd19e')+put(body('dad','out'),82,6,.52)+put(body('sami','up'),64,14,.42)+put(HORSE('#8a5a3b',.95),34,18)+ln('M8 104l6-6M24 104l6-6',3,'#f0b04c'),
+ home:ground('#fde9c8','#8fd19e')+put(CAR('#4f9bd9',.7),8,44)+put(body('dad','wave'),104,4,.7)+`<g transform="translate(96 68) scale(.44)">${RAB(1)}</g>`+put(HORSE('#d9b48a',.5),56,56)
 };
 const who=id=>HEAD[id]?svg(id==='sami'?'6 -6 44 66':'4 -8 56 80',body(id,'wave'),'who-art'):obj(id);
 const page=id=>scene(SC[id]);
-const hero=()=>svg('0 0 300 250',`<rect width="300" height="250" rx="28" fill="#e8f4fb"/><path d="M0 200q150-22 300 0v22q0 28-28 28H28q-28 0-28-28z" fill="#8fd19e"/>`+put(HORSE('#d9b48a',2.4),30,40)+put(body('sami','out'),100,-24,1.2)+put(RAB(1.2),220,150),'pony-hero');
+const hero=()=>svg('0 0 300 250',`<rect width="300" height="250" rx="28" fill="#e8f4fb"/><path d="M0 200q150-22 300 0v22q0 28-28 28H28q-28 0-28-28z" fill="#8fd19e"/>`+put(body('sami','up'),132,46,1.18)+put(HORSE('#d9b48a',2),48,58)+put(RAB(1.2),232,150),'pony-hero');
 
 const UI={
  home:'<path d="M4 11 12 4l8 7v9H4z"/><path d="M10 20v-6h4v6"/>',info:'<circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/>',close:'<path d="M6 6l12 12M18 6 6 18"/>',
@@ -113,5 +116,6 @@ const UI={
  story30:'<path d="M12 6q-4-3-9-2v14q5-1 9 2 4-3 9-2V4q-5-1-9 2zM12 6v14"/>',words30:'<rect x="3" y="3" width="8" height="8" rx="2"/><rect x="13" y="3" width="8" height="8" rx="2"/><rect x="3" y="13" width="8" height="8" rx="2"/><rect x="13" y="13" width="8" height="8" rx="2"/>',events30:'<rect x="2" y="5" width="20" height="14" rx="2"/><path d="M6 15l4-4 3 3 3-4 3 5"/>',order30:'<path d="M4 6h3M4 12h3M4 18h3M10 6h10M10 12h10M10 18h10"/>',book:'<path d="M12 6q-4-3-9-2v14q5-1 9 2 4-3 9-2V4q-5-1-9 2zM12 6v14"/>'
 };
 const icon=(id,cls='icon')=>`<svg class="${cls}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">${UI[id]||''}</svg>`;
+/* the therapist's own picture cards where there is one (assets/real-pics.js) */
 window.PONY_ART={obj,who,page,hero,icon,objects:Object.keys(OB),pages:Object.keys(SC)};
 })();

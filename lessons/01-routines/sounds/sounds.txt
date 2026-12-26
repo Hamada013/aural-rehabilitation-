@@ -8,15 +8,15 @@ Columns: file, spoken line, English, use, written line.
 3f.m4a	مرة تانية… اسمعي.		(for a girl)	مرة أخرى… اسمعي.
 4.m4a	خلصنا! شاطر.	All done! Great job.	(Lesson done)	انتهينا! رائع.
 4f.m4a	خلصنا! شاطرة.		(for a girl)	انتهينا! رائع.
-5.m4a	نام نام… تفاحة!	Yum yum… an apple!	(Snack time · L1)	نام نام… تفاحة!
+5.m4a	نم نم… تفاحة!	Yum yum… an apple!	(Snack time · L1)	نم نم… تفاحة!
 6.m4a	عطي الدبدوب التفاحة.	Give teddy the apple.	(Snack time · L2)	أعطِ الدبدوب التفاحة.
-7.m4a	نام نام… موزة!	Yum yum… a banana!	(Snack time · L1)	نام نام… موزة!
+7.m4a	نم نم… موزة!	Yum yum… a banana!	(Snack time · L1)	نم نم… موزة!
 8.m4a	عطي الدبدوب الموزة.	Give teddy the banana.	(Snack time · L2)	أعطِ الدبدوب الموزة.
 9.m4a	قرمش قرمش… بسكوتة!	Crunch crunch… a biscuit!	(Snack time · L1)	قرمش قرمش… بسكويتة!
 10.m4a	عطي الدبدوب البسكوتة.	Give teddy the biscuit.	(Snack time · L2)	أعطِ الدبدوب البسكويتة.
 11.m4a	يم يم… حليب!	Yum yum… milk!	(Snack time · L1)	يم يم… حليب!
 12.m4a	عطي الدبدوب الحليب.	Give teddy the milk.	(Snack time · L2)	أعطِ الدبدوب الحليب.
-13.m4a	نام نام… خبزة!	Yum yum… bread!	(Snack time · L1)	نام نام… خبز!
+13.m4a	نم نم… خبزة!	Yum yum… bread!	(Snack time · L1)	نم نم… خبز!
 14.m4a	عطي الدبدوب الخبزة.	Give teddy the bread.	(Snack time · L2)	أعطِ الدبدوب الخبز.
 15.m4a	مووووووو	Mooooo	(Bath time · L1)	مووووووو
 16.m4a	حطّ البقرة بالحمّام.	Put the cow in the bath.	(Bath time · L2)	ضع البقرة في الحمّام.

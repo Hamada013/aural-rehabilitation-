@@ -70,14 +70,15 @@ const SHIRT={sami:'#6cc08b',mum:'#e5646e',dad:'#4f9bd9',girl:'#f6c94c',granny:'#
 // a standing person, 60 wide × 120 high; arms: 'down' | 'up' | 'out' | 'wave'
 const body=(who,arms='down',s=1)=>{const c=SHIRT[who],tall=who==='sami'||who==='girl'?.82:1,A={down:['M18 52L10 82','M42 52l8 30'],up:['M18 52L6 22','M42 52l12-30'],out:['M18 52L0 62','M42 52l18 10'],wave:['M18 52L10 82','M42 52l14-26']}[arms];
  return`<g transform="scale(${s*tall}) translate(0 ${120*(1-tall)/tall*0})">`+ln('M24 92v26M36 92v26',10)+ln('M24 92v26M36 92v26',5.5,who==='mum'||who==='girl'||who==='granny'?'#3d4650':'#4f74a8')+p('M14 46h32l4 50H10z',c)+A.map(d=>ln(d,9)+ln(d,4.5,SK)).join('')+`<g transform="translate(-20 -18) scale(1)">${head(HEAD[who],50,42)}</g>`+'</g>';};
-const RAB=(s=1)=>`<g transform="scale(${s})">`+p('M10 22Q4 0 12 0t8 22zM26 22q-2-22 6-22t6 22z','#fffdf7')+p('M12 6q0 10 2 14M30 6q0 10-2 14','none')+el(24,30,15,14,'#fffdf7')+eye(19,29,2.200)+eye(29,29,2.200)+el(24,35,2.500,2,'#f2a7b8')+p('M12 42h24l3 18H9z','#e5646e')+p('M12 58h10v12H12zM26 58h10v12H26z','#4f9bd9')+'</g>';
-const CAT=(s=1)=>`<g transform="scale(${s})">`+ln('M44 40q14-4 12-22',6)+ln('M44 40q14-4 12-22',3,'#f08a3c')+el(30,44,20,14,'#f08a3c')+ln('M22 34v18M30 32v22M38 34v18',2.400,'#c2621f')+p('M6 18L8 4l8 8zM26 18L24 4l-8 8z','#f08a3c')+el(16,22,12,11,'#f08a3c')+eye(12,21,2)+eye(20,21,2)+el(16,26,2,1.600,'#e5646e')+ln('M4 26l-6-1M28 26l6-1',1.200)+'</g>';
-const HORSE=(c='#a87b5a',s=1)=>`<g transform="scale(${s})">`+ln('M20 56v34M30 58v32M66 58v32M76 56v34',9)+ln('M20 56v34M30 58v32M66 58v32M76 56v34',5,c)+p('M84 46q14 6 12 28',c,'fill="none"')+ln('M84 46q14 6 10 30',6,'#5c3b23')+el(48,48,36,18,c)+p('M16 44Q8 30 6 14q8-14 22-6 4 10-2 28z',c)+p('M4 16q-6 8 0 14 6 2 10-2',c)+ln('M12 8q8 6 16 6M14 16q6 6 14 4',3,'#5c3b23')+p('M16 2l3 8-6-2z',c)+eye(14,14,2.400)+'</g>';
-const CAR=(c='#e5646e',s=1)=>`<g transform="scale(${s})">`+(c=>p('M16 36q6-18 16-18h16q10 0 18 18 12 2 12 14v10H2V48q0-10 14-12z',c)+p('M24 35q4-11 10-11h4v11zM43 24h5q6 0 11 11H43z','#cdeefa')+[20,60].map(x=>el(x,60,10,10,D)+el(x,60,4,4,'#c7d0d8')).join('')+p('M70 44h7v7h-7z','#fffdf7'))(c)+'</g>';
+// Cards in the story pages too; the covers (made without cards) keep the drawings.
+const RAB=(s=1)=>window.REAL_IMG?`<g transform="scale(${s})">${REAL_IMG('toy-rabbit',48,72,0,0)}</g>`:`<g transform="scale(${s})">`+p('M10 22Q4 0 12 0t8 22zM26 22q-2-22 6-22t6 22z','#fffdf7')+p('M12 6q0 10 2 14M30 6q0 10-2 14','none')+el(24,30,15,14,'#fffdf7')+eye(19,29,2.200)+eye(29,29,2.200)+el(24,35,2.500,2,'#f2a7b8')+p('M12 42h24l3 18H9z','#e5646e')+p('M12 58h10v12H12zM26 58h10v12H26z','#4f9bd9')+'</g>';
+const CAT=(s=1)=>window.REAL_IMG?`<g transform="scale(${s})">${REAL_IMG('cat',60,60,0,0)}</g>`:`<g transform="scale(${s})">`+ln('M44 40q14-4 12-22',6)+ln('M44 40q14-4 12-22',3,'#f08a3c')+el(30,44,20,14,'#f08a3c')+ln('M22 34v18M30 32v22M38 34v18',2.400,'#c2621f')+p('M6 18L8 4l8 8zM26 18L24 4l-8 8z','#f08a3c')+el(16,22,12,11,'#f08a3c')+eye(12,21,2)+eye(20,21,2)+el(16,26,2,1.600,'#e5646e')+ln('M4 26l-6-1M28 26l6-1',1.200)+'</g>';
+const HORSE=(c='#a87b5a',s=1)=>window.REAL_IMG?`<g transform="scale(${s})">${c==='#8a5a3b'?REAL_IMG('horse',100,94):`<g transform="translate(100 0) scale(-1 1)">${REAL_IMG('pony',100,94)}</g>`}</g>`:`<g transform="scale(${s})">`+ln('M20 56v34M30 58v32M66 58v32M76 56v34',9)+ln('M20 56v34M30 58v32M66 58v32M76 56v34',5,c)+p('M84 46q14 6 12 28',c,'fill="none"')+ln('M84 46q14 6 10 30',6,'#5c3b23')+el(48,48,36,18,c)+p('M16 44Q8 30 6 14q8-14 22-6 4 10-2 28z',c)+p('M4 16q-6 8 0 14 6 2 10-2',c)+ln('M12 8q8 6 16 6M14 16q6 6 14 4',3,'#5c3b23')+p('M16 2l3 8-6-2z',c)+eye(14,14,2.400)+'</g>';
+const CAR=(c='#e5646e',s=1)=>window.REAL_IMG?`<g transform="scale(${s})">${REAL_IMG('car',80,72,0,6)}</g>`:`<g transform="scale(${s})">`+(c=>p('M16 36q6-18 16-18h16q10 0 18 18 12 2 12 14v10H2V48q0-10 14-12z',c)+p('M24 35q4-11 10-11h4v11zM43 24h5q6 0 11 11H43z','#cdeefa')+[20,60].map(x=>el(x,60,10,10,D)+el(x,60,4,4,'#c7d0d8')).join('')+p('M70 44h7v7h-7z','#fffdf7'))(c)+'</g>';
 
 Object.assign(HEAD,{granny:'grandma',laila:'sister'});Object.assign(SHIRT,{laila:'#f6c94c'});
 const F=(id,x,y,w)=>window.FOOD_ART.food(id).replace('<svg ',`<svg x="${x}" y="${y}" width="${w}" height="${w}" `);
-const KIT=(s=1)=>`<g transform="scale(${s})">`+ln('M50 46q14-2 14-18',6)+ln('M50 46q14-2 14-18',3,'#fffdf7')+el(36,48,20,14,'#fffdf7')+p('M10 20L12 4l10 9zM34 20L32 4l-10 9z','#fffdf7')+p('M13 16l1-7 4 4zM31 16l-1-7-4 4z','#f2a7b8')+el(22,26,14,13,'#fffdf7')+eye(17,25,2.200)+eye(27,25,2.200)+el(22,30,2,1.600,'#e5646e')+el(14,30,2.400,1.600,'#f2a7b8')+el(30,30,2.400,1.600,'#f2a7b8')+ln('M8 30l-6-1M36 30l6-1',1.200)+'</g>';
+const KIT=(s=1)=>window.REAL_IMG?`<g transform="scale(${s})">${REAL_IMG('kitten-box',72,64,0,0)}</g>`:`<g transform="scale(${s})">`+ln('M50 46q14-2 14-18',6)+ln('M50 46q14-2 14-18',3,'#fffdf7')+el(36,48,20,14,'#fffdf7')+p('M10 20L12 4l10 9zM34 20L32 4l-10 9z','#fffdf7')+p('M13 16l1-7 4 4zM31 16l-1-7-4 4z','#f2a7b8')+el(22,26,14,13,'#fffdf7')+eye(17,25,2.200)+eye(27,25,2.200)+el(22,30,2,1.600,'#e5646e')+el(14,30,2.400,1.600,'#f2a7b8')+el(30,30,2.400,1.600,'#f2a7b8')+ln('M8 30l-6-1M36 30l6-1',1.200)+'</g>';
 const BAL=(c,x,y,s=1)=>put(ln('M20 46q-4 12 2 24',1.600)+el(20,24,16,20,c)+p('M17 44h6l-3 4z',c)+ln('M12 14q4-6 10-6',2,'#fff','opacity=".6"'),x,y,s);
 const CANDLE=(x,y,s=1)=>put(p('M14 30h12v40H14z','#7cc4e6')+ln('M14 40l12-6M14 52l12-6M14 64l12-6',2,'#fffdf7')+ln('M20 30v-6',1.600)+p('M20 8q8 10 0 16-8-6 0-16z','#f6c94c'),x,y,s);
 const OB={
@@ -91,17 +92,20 @@ const obj=id=>svg('-2 -2 84 84',OB[id],'obj-art');
 const scene=b=>svg('0 0 160 110',b,'scene-art');
 const room=(wall='#fde9f0',floor='#e9d7bd')=>`<rect width="160" height="110" rx="12" fill="${wall}"/><path d="M0 92h160v6q0 12-12 12H12Q0 110 0 98z" fill="${floor}"/>`+ln('M8 10q20 10 36 0t36 0 36 0 36 0',1.600)+[16,52,88,124].map((x,i)=>`<path d="M${x} 13l6 10 6-8z" fill="${['#e5646e','#f6c94c','#6cc08b','#4f9bd9'][i]}" stroke="${K}" stroke-width="1.400"/>`).join('');
 const table=(x=40,w=80)=>p(`M${x} 70h${w}v6H${x}z`,'#a87b5a')+ln(`M${x+8} 76v18M${x+w-8} 76v18`,4,'#8a5a3b');
-const bigCake=(x,y,s,lit=true)=>put(OB.cake+(lit?[22,31,40,49,58].map(c=>p(`M${c-2} 14h4v12h-4z`,'#7cc4e6')+p(`M${c} 4q4 5 0 9-4-4 0-9z`,'#f6c94c')).join(''):''),x,y,s);
+const bigCake=(x,y,s,lit=true)=>put(CAKE+(lit?[22,31,40,49,58].map(c=>p(`M${c-2} 14h4v12h-4z`,'#7cc4e6')+p(`M${c} 4q4 5 0 9-4-4 0-9z`,'#f6c94c')).join(''):''),x,y,s);
+const CAKE=OB.cake,GIFT=OB.gift;
+window.REAL_PICS?.(OB,{cake:'cake',balloon:'balloon',candle:'candle',gift:'gift'});
+window.REAL_PICS?.(OB,{hat:'hat-party',card:'birthday-card',kitten:'kitten-box',rabbit:'toy-rabbit'});
 const SC={
- balloons:room()+BAL('#e5646e',96,26,.9)+BAL('#4f9bd9',116,20,.9)+BAL('#f6c94c',134,30,.8)+put(body('mum','up'),30,6,.72),
+ balloons:room()+BAL('#e5646e',86,26,.9)+BAL('#4f9bd9',106,20,.9)+BAL('#f6c94c',122,30,.8)+put(body('mum','up'),30,6,.72),
  cake:room('#fdf3e3')+table(30,100)+bigCake(58,30,.55,false)+put(body('mum','out'),2,14,.66)+put(body('granny','out'),118,14,.66),
- hats:room()+p('M120 30h30v62h-30z','#a87b5a')+el(144,62,2,2,'#f6c94c')+put(body('dad','wave'),88,6,.68)+put(body('laila','out'),46,26,.52)+put(OB.hat,52,6,.22)+put(body('sami','out'),10,26,.52)+put(OB.hat,16,6,.22),
- gift:room()+put(body('laila','out'),18,16,.62)+put(OB.gift,48,52,.5)+put(body('sami','up'),104,18,.6),
+ hats:room()+p('M120 30h30v62h-30z','#a87b5a')+el(144,62,2,2,'#f6c94c')+put(body('dad','wave'),88,6,.68)+put(body('laila','out'),46,26,.52)+put(OB.hat,52,11,.22)+put(body('sami','out'),10,26,.52)+put(OB.hat,16,11,.22),
+ gift:room()+put(body('laila','out'),18,16,.62)+put(GIFT,48,52,.5)+put(body('sami','up'),104,18,.6),
  candles:room('#fdf3e3')+table(30,100)+bigCake(54,22,.65)+put(body('dad','out'),112,10,.66),
  song:room()+table(40,80)+bigCake(58,26,.55)+put(body('granny','up'),4,10,.64)+put(body('laila','up'),118,24,.52)+ln('M60 16q4-6 8 0v-10M88 14q4-6 8 0v-10',2)+el(60,17,3,2,K)+el(88,15,3,2,K),
- blow:room('#fdf3e3')+table(60,90)+put(OB.cake+[22,31,40,49,58].map(c=>p(`M${c-2} 14h4v12h-4z`,'#7cc4e6')+ln(`M${c} 12q-3-4 0-8`,1.400,'#9aa7b2')).join(''),76,22,.6)+put(body('sami','out'),10,10,.7)+ln('M50 40h14M50 48h18M50 56h12',2,'#7cc4e6'),
+ blow:room('#fdf3e3')+table(60,90)+put(CAKE+[22,31,40,49,58].map(c=>p(`M${c-2} 14h4v12h-4z`,'#7cc4e6')+ln(`M${c} 12q-3-4 0-8`,1.400,'#9aa7b2')).join(''),76,22,.6)+put(body('sami','out'),10,10,.7)+ln('M50 40h14M50 48h18M50 56h12',2,'#7cc4e6'),
  open:room()+p('M64 60h44v32H64z','#4f9bd9')+p('M58 30h56v10H58z','#7cc4e6','transform="rotate(-20 86 35)"')+ln('M78 56q-4-8 4-10M92 54q4-8 10-4',2)+put(body('sami','up'),12,12,.66),
- kitten:room()+p('M110 70h40v22h-40z','#4f9bd9')+put(body('sami','out'),30,10,.7)+put(KIT(.9),72,52),
+ kitten:room()+(window.REAL_IMG?'':p('M110 70h40v22h-40z','#4f9bd9'))+put(body('sami','out'),30,10,.7)+(window.REAL_IMG?REAL_IMG('kitten-box',62,58,86,42):put(KIT(.9),72,52)),
  name:room('#e8f4fb','#e9d7bd')+put(KIT(1.2),36,34)+put(body('sami','wave'),106,12,.6)+[[20,40],[136,26],[24,80],[104,8]].map(([x,y])=>ln(`M${x-5} ${y}h10M${x} ${y-5}v10M${x-4} ${y-4}l8 8M${x+4} ${y-4}l-8 8`,1.600,'#7cc4e6')).join('')
 };
 const page=id=>scene(SC[id]);
@@ -115,5 +119,6 @@ const UI={
  story30:'<path d="M12 6q-4-3-9-2v14q5-1 9 2 4-3 9-2V4q-5-1-9 2zM12 6v14"/>',words30:'<rect x="3" y="3" width="8" height="8" rx="2"/><rect x="13" y="3" width="8" height="8" rx="2"/><rect x="3" y="13" width="8" height="8" rx="2"/><rect x="13" y="13" width="8" height="8" rx="2"/>',events30:'<rect x="2" y="5" width="20" height="14" rx="2"/><path d="M6 15l4-4 3 3 3-4 3 5"/>',order30:'<path d="M4 6h3M4 12h3M4 18h3M10 6h10M10 12h10M10 18h10"/>',book:'<path d="M12 6q-4-3-9-2v14q5-1 9 2 4-3 9-2V4q-5-1-9 2zM12 6v14"/>'
 };
 const icon=(id,cls='icon')=>`<svg class="${cls}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">${UI[id]||''}</svg>`;
+/* the therapist's own picture cards where there is one (assets/real-pics.js) */
 window.BIRTHDAY_ART={obj,who,page,hero,icon,objects:Object.keys(OB),pages:Object.keys(SC)};
 })();

@@ -76,7 +76,7 @@ const CH={
  princess:['#f2a7b8',3,x=>p(`M${x-10} 22l4-8 6 6 6-6 4 8z`,GOLD),x=>''],
  knight:[GREY,0,x=>p(`M${x-20} 40q0-26 20-26t20 26v8h-6v-8q-4-10-14-10t-14 10v8h-6z`,'#9aa7b2')+p(`M${x+4} 12l10-8 2 10z`,'#e5646e'),x=>p(`M${x-10} 70l10 8 10-8v20H${x-10}z`,'#e5646e')],
  fairy:['#7cc4e6',1,x=>`<path d="M${x-30} 60q-20-20 0-34 14 10 10 30zM${x+30} 60q20-20 0-34-14 10-10 30z" fill="#cdeefa" ${thin}/>`+p(`M${x-6} 18l6-8 6 8-6 4z`,GOLD),x=>''],
- wizard:['#6b5bb0',0,x=>put(p('M16 60Q36 34 46 4q4 10 14 12-8 16 4 44z','#6b5bb0')+p('M4 62q36-14 72 0 0 10-36 10T4 62z','#6b5bb0')+[[38,40],[50,52],[46,26]].map(([x,y])=>`<path d="M${x} ${y-6}l2 4 4 1-3 3 1 4-4-2-4 2 1-4-3-3 4-1z" fill="#f6c94c"/>`).join(''),x-36,-30,.9),x=>ln(`M${x-6} 50q6 22 12 0`,6,'#e8ecef')]
+ wizard:['#6b5bb0',0,x=>put(p('M16 60Q36 34 46 4q4 10 14 12-8 16 4 44z','#6b5bb0')+p('M4 62q36-14 72 0 0 10-36 10T4 62z','#6b5bb0')+[[38,40],[50,52],[46,26]].map(([x,y])=>`<path d="M${x} ${y-6}l2 4 4 1-3 3 1 4-4-2-4 2 1-4-3-3 4-1z" fill="#f6c94c"/>`).join(''),x-23,-10,.58),x=>ln(`M${x-6} 50q6 22 12 0`,6,'#e8ecef')]
 };
 const person=(id,m='happy',x=50)=>{const[c,k,hat,more]=CH[id];return(id==='fairy'?hat(x):'')+p(`M${x-36} 98q2-28 36-28t36 28z`,c)+more(x)+mood(m,x,42,k)+(id!=='fairy'?hat(x):'');};
 const who=(id,m='happy')=>svg('0 -10 100 108',`<rect x="2" y="-8" width="96" height="104" rx="16" fill="#f3ecfb"/>`+person(id,m),'who-art');
@@ -119,5 +119,8 @@ const UI={
  castle29:'<path d="M3 21V8h3V5h3v3h6V5h3v3h3v13zM10 21v-5h4v5"/>',cube29:'<path d="M12 2l9 5v10l-9 5-9-5V7zM3 7l9 5 9-5M12 12v10"/>',act29:'<path d="M5 20l5-8 4 3 5-9M15 6h4v4"/>',book:'<path d="M12 6q-4-3-9-2v14q5-1 9 2 4-3 9-2V4q-5-1-9 2zM12 6v14"/>'
 };
 const icon=(id,cls='icon')=>`<svg class="${cls}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">${UI[id]||''}</svg>`;
+/* the therapist's own picture cards where there is one (assets/real-pics.js) */
+window.REAL_PICS?.(AN,{frog:'frog',owl:'owl'},100,92);
+window.REAL_PICS?.(AN,{dragon:'dragon'},100,92);
 window.TALES_ART={piece,castle,who,beast,doing,place,feel,cube,hero,icon,pieces:Object.keys(PC),slots:Object.keys(SLOT),slotShape:Object.fromEntries(Object.entries(SLOT).map(([k,v])=>[k,v[0]])),people:Object.keys(CH),animals:[...Object.keys(AN),...OLD],verbs:Object.keys(DO),places:Object.keys(PL),moods:Object.keys(MOUTH)};
 })();

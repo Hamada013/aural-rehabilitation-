@@ -1,0 +1,16 @@
+/* Familiar living things (2026-12-24): shared with assets/fun-things.js */
+.fa{position:relative;pointer-events:none}
+.fa-body{position:absolute;inset:0;transform-origin:50% var(--base,50%);will-change:transform}
+.fa-body canvas{position:absolute;left:-25%;top:-25%;width:150%;height:150%;display:block}
+.fa-flat{width:100%;height:100%;object-fit:contain}
+.fa-shadow{position:absolute;left:50%;top:var(--base);width:74%;height:8%;border-radius:50%;background:radial-gradient(closest-side,#0f2a3a47,#0f2a3a24 60%,transparent)}
+.fa-water{position:absolute;left:-12%;right:-12%;top:calc(var(--base) - 9%);height:17%;border-radius:50%;background:radial-gradient(closest-side at 50% 45%,#7fd0ee,#3fa7e0e6 72%,#3fa7e000);animation:fa-ripple 1.3s ease-in-out infinite alternate}
+.fa-light{position:absolute;width:9%;height:6%;border-radius:50%;translate:-50% -50%;box-shadow:0 0 14px 7px currentColor;animation:fa-blink 1s ease-in-out infinite}
+.fa-smoke{position:absolute;width:11%;height:11%;margin:-6% 0 0 -5%;border-radius:50%;background:#fff;border:1.5px solid #cbd9e3;box-sizing:border-box;animation:fa-puff 1.25s ease-out both}
+/* Visitors stand on the bottom edge (or fly higher up); script moves them with transform. */
+.fth{position:fixed;z-index:900;left:0;bottom:6px}
+.fth.walk,.fth.drive,.fth.hop,.fth.peek{margin-bottom:calc(var(--drop,0px))}
+.fth.fly{bottom:auto;top:12vh}.fth.hover{bottom:auto;top:34vh}
+@keyframes fa-ripple{to{transform:scale(1.05,.86)}}
+@keyframes fa-blink{0%,100%{opacity:.08}50%{opacity:.75}}
+@keyframes fa-puff{from{opacity:0;transform:scale(.4)}25%{opacity:.95}to{opacity:0;transform:translate(var(--away,0),-60px) scale(1.7)}}

@@ -81,5 +81,9 @@ const UI={
  like:'<path d="M12 20s-8-5-8-11a4.500 4.500 0 0 1 8-2.500A4.500 4.500 0 0 1 20 9c0 6-8 11-8 11z"/>',meal:'<circle cx="12" cy="12" r="4"/><path d="M12 3v2M12 19v2M3 12h2M19 12h2M5.600 5.600l1.500 1.500M16.900 16.900l1.500 1.500M18.400 5.600l-1.500 1.500M7.100 16.900l-1.500 1.500"/>',dish:'<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/>',book:'<path d="M12 6q-4-3-9-2v14q5-1 9 2 4-3 9-2V4q-5-1-9 2zM12 6v14"/>',food:'<path d="M12 8q-7-4-8 4 1 9 6 9 2-1 4 0 5 0 6-9-1-8-8-4zM12 8q0-4 3-5"/>'
 };
 const icon=(id,cls='icon')=>`<svg class="${cls}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">${UI[id]||''}</svg>`;
+/* the therapist's own picture cards where there is one (assets/real-pics.js) */
+window.REAL_PICS?.(FOOD,{apple:'apple',banana:'banana',orange:'orange',watermelon:'watermelon',carrot:'carrot',corn:'corn',egg:'egg',fish:'fish',chicken:'chicken',bread:'bread',cheese:'cheese',rice:'rice',pizza:'pizza',soup:'soup',salad:'salad',cake:'cake'});
+window.REAL_PICS?.(TOOL,{spoon:'spoon',fork:'fork',knife:'knife'});
+window.REAL_PICS?.(MEAL,{breakfast:'breakfast',lunch:'lunch',snack:'snack',dinner:'dinner'});
 window.FOOD_ART={food,tool,meal,person,sami,eats,plate,hero,icon,foods:Object.keys(FOOD),tools:Object.keys(TOOL),meals:Object.keys(MEAL),people:Object.keys(WHO)};
 })();

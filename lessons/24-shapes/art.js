@@ -99,5 +99,9 @@ const UI={
  song24:'<path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/>',num24:'<path d="M4 9l3-3v12M11 8q3-4 6 0 1 3-6 10h7"/>',clock24:'<circle cx="12" cy="12" r="9"/><path d="M12 6v6l4 3"/>',sort24:'<circle cx="7" cy="7" r="4"/><path d="M14 3h7v8h-7zM7 13l5 8H2zM14 15h8v5h-8z"/>',book:'<path d="M12 6q-4-3-9-2v14q5-1 9 2 4-3 9-2V4q-5-1-9 2zM12 6v14"/>'
 };
 const icon=(id,cls='icon')=>`<svg class="${cls}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">${UI[id]||''}</svg>`;
+/* the therapist's own picture cards where there is one (assets/real-pics.js) */
+window.REAL_PICS?.(DAY,{wake:'wake',eat:'eat',play:'play',read:'read',sleep:'sleep'},120,90);
+window.REAL_PICS?.(OB,{ball:'ball',gift:'gift',window:'window',phone:'phone',door:'door-closed'});
+window.REAL_PICS?.(OB,{button:'button',tent:'tent'});
 window.SHAPES_ART={rhyme,rocket,count,clock,day,shape,thing,hero,icon,rhymes:Object.keys(R),counts:Object.keys(CT),days:Object.keys(DAY),shapes:Object.keys(SP),things:Object.keys(OB)};
 })();

@@ -31,7 +31,7 @@ const GROW={
  cucumber:['green',c=>gs()+`<path d="M8 62q-6-8 4-16l34-34q10-8 20 0 8 10 0 20L32 66q-12 10-24-4z" fill="#58ad76" ${st}/><path d="M20 54l6-6M32 42l6-6M44 30l6-6M26 60l5-5M40 46l5-5M54 32l5-5" stroke="#cdeedb" stroke-width="3" stroke-linecap="round"/>`],
  peas:['green',c=>gs()+`<path d="M4 34q36 40 72-4 2 34-34 38Q10 68 4 34z" fill="#6cc08b" ${st}/><circle cx="24" cy="49" r="8" fill="#a9e0bb" ${st}/><circle cx="41" cy="53" r="9" fill="#a9e0bb" ${st}/><circle cx="58" cy="47" r="8" fill="#a9e0bb" ${st}/><path d="M76 30q2-10-6-14" fill="none" ${st}/>`]
 };
-const draw=(id,c)=>GROW[id][1](COL[c||GROW[id][0]]);
+const draw=(id,c)=>!c&&window.REAL_IMG?window.REAL_IMG(id):GROW[id][1](COL[c||GROW[id][0]]);
 const item=(id,c)=>svg('0 0 80 80',draw(id,c),'item-art');
 const heap=(id,list)=>list.map(([x,y])=>put(draw(id),x,y,.4)).join('');
 const ROW=[[4,16],[42,16],[23,8]];

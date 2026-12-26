@@ -116,5 +116,7 @@ const UI={
  build:'<circle cx="12" cy="8" r="4"/><path d="M12 12v5M12 14l-5 3M12 14l5 3M12 17l-3 4M12 17l3 4"/>',cards:'<rect x="4" y="6" width="10" height="14" rx="2"/><path d="M9 4h9a2 2 0 0 1 2 2v11"/>',book:'<path d="M12 6q-4-3-9-2v14q5-1 9 2 4-3 9-2V4q-5-1-9 2zM12 6v14"/>',sofa:'<path d="M5 11V7a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v4M3 11h3v4h12v-4h3v7H3zM5 18v2M19 18v2"/>',monkey:'<circle cx="12" cy="12" r="7"/><circle cx="4" cy="12" r="2"/><circle cx="20" cy="12" r="2"/><path d="M9.500 10.500v.1M14.500 10.500v.1M9 15q3 2.500 6 0"/>'
 };
 const icon=(id,cls='icon')=>`<svg class="${cls}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">${UI[id]||''}</svg>`;
+/* the therapist's own picture cards where there is one (assets/real-pics.js) */
+window.REAL_PICS?.(OBJ,{banana:'banana',apple:'apple',carrot:'carrot'});
 window.MONKEYS_ART={built,piece,does,act,down,shirt,tree,fur,place,hidden,hero,icon,parts:Object.keys(PART),acts:Object.keys(DO1),verbs:Object.keys(DO2),objects:Object.keys(OBJ),colours:Object.keys(COL),downs:Object.keys(DOWN),furniture:Object.keys(FUR),animals:Object.keys(AN)};
 })();

@@ -49,7 +49,7 @@ const BOX={
  back:{ladybug:'24 19 40 40',beetle:'21 30 38 40'},
  tail:{scorpion:'32 6 50 56'},shell:{snail:'26 20 52 48'},claw:{scorpion:'-2 14 30 34'}
 };
-const part=(k,b)=>svg(BOX[k][b],BUG[b](),'part-art');
+const part=(k,b)=>svg(BOX[k][b],BUG0[b](),'part-art');
 /* ---------- the little spider (160×120) ---------- */
 const mood=m=>m==='sad'?ln('M34 25l6-3M46 25l-6-3',2,'#fff')+ln('M36 41q4-5 8 0',2,'#fff')+`<path d="M29 36q-4 7 0 9 4-2 0-9z" fill="#7cc4e6" ${thin}/>`:ln('M35 37q5 6 10 0',2.200,'#fff');
 const spi=m=>BUG.spider()+mood(m);
@@ -89,5 +89,8 @@ const UI={
  grid18:'<rect x="3" y="3" width="18" height="18" rx="3"/><path d="M9 3v18M15 3v18M3 9h18M3 15h18"/>',part18:'<circle cx="10" cy="10" r="6"/><path d="M15 15l6 6"/>',web18:'<path d="M9 12Q5 8 3 10M9 14Q4 13 2 16M10 16q-3 1-4 5M15 12q4-4 6-2M15 14q5-1 7 2M14 16q3 1 4 5M12 2v6M12 8a4 4 0 0 1 4 4v2a4 4 0 0 1-8 0v-2a4 4 0 0 1 4-4zM11 12v.1M13.500 12v.1"/>',box18:'<path d="M3 8l9-4 9 4v9l-9 4-9-4zM3 8l9 4 9-4M12 12v9"/>',bug:'<circle cx="12" cy="13" r="6"/><path d="M12 7v12M9 5l2 2M15 5l-2 2M6 11H3M6 16l-3 2M18 11h3M18 16l3 2"/>'
 };
 const icon=(id,cls='icon')=>`<svg class="${cls}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">${UI[id]||''}</svg>`;
+/* the therapist's own picture cards where there is one (assets/real-pics.js) */
+const BUG0={...BUG};window.REAL_PICS?.(BUG,{bee:'bee',butterfly:'butterfly',fly:'fly',grasshopper:'grasshopper',ladybug:'ladybug',ant:'ant',snail:'snail'});
+window.REAL_PICS?.(BUG,{caterpillar:'caterpillar',spider:'spider'});
 window.BUGS_ART={bugs,part,face,story,holds,hero,icon,kinds:Object.keys(BUG),colours:Object.keys(COL),boxes:BOX,scenes:Object.keys(SC),containers:Object.keys(CON)};
 })();

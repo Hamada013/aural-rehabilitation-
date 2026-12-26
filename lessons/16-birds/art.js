@@ -105,5 +105,9 @@ const UI={
  tree16:'<path d="M12 21v-7M7 14a4 4 0 0 1-1-7 6 6 0 0 1 12 0 4 4 0 0 1-1 7z"/>',wing:'<path d="M3 12q6-8 14-6l4 2-4 2q-1 8-9 8-4 0-5-6zM8 18v3M12 18v3M16.500 8v.1"/>',bug:'<circle cx="12" cy="13" r="6"/><path d="M12 7v12M9 5l2 2M15 5l-2 2M6 11H3M6 16l-3 2M18 11h3M18 16l3 2"/>',ear16:'<path d="M7 9a5 5 0 0 1 10 0q0 3-3 5t-2 4a3 3 0 0 1-5-1M10 9a2 2 0 0 1 4 0q0 2-2 3"/>',bird:'<path d="M3 12q6-8 14-6l4 2-4 2q-1 8-9 8-4 0-5-6zM8 18v3M12 18v3M16.500 8v.1"/>'
 };
 const icon=(id,cls='icon')=>`<svg class="${cls}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">${UI[id]||''}</svg>`;
+/* the therapist's own picture cards where there is one (assets/real-pics.js) */
+window.REAL_PICS?.(BUG,{bee:'bee',butterfly:'butterfly',fly:'fly',grasshopper:'grasshopper',ladybug:'ladybug',ant:'ant',spider:'spider'});
+window.REAL_PICS?.(T,{mouse:'mouse',girl:'sister',plane:'plane',train:'train',snake:'snake',baby:'baby',fish:'fish',bird:'bird'},100,96);
+window.REAL_PICS?.(BUG,{caterpillar:'caterpillar'});
 window.BIRDS_ART={built,piece,bird,hungry,bugs,thing,scene,treeBig,hero,icon,parts:Object.keys(PART),colours:Object.keys(COL),insects:Object.keys(BUG),things:Object.keys(T),places:Object.keys(SC)};
 })();

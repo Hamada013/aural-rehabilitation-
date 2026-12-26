@@ -44,7 +44,9 @@ const POSE={
  nose:{legs:['M46 66V88','M54 66V88'],feet:[[43,92],[57,92]],torso:'M50 46V64',headAt:[50,26,.95],arms:['M42 48L34 64','M58 48L76 44L54 31']},
  mouth:{legs:['M46 66V88','M54 66V88'],feet:[[43,92],[57,92]],torso:'M50 46V64',headAt:[50,24,.95],arms:['M42 48L34 64','M58 48L76 52L55 35']}
 };
-const act=id=>svg('0 0 100 100',kid(POSE[id]),'act-art');
+// The moves use the therapist's own boy; touching a part (the song) stays drawn.
+const MOVES=['run','walk','jump','clap','wave','crawl','sleep','dance'];
+const act=id=>svg('0 0 100 100',window.REAL_IMG&&MOVES.includes(id)?REAL_IMG(id,100):kid(POSE[id]),'act-art');
 // what hurt him (stories)
 const tree=`<path d="M70 92q4-4 3-34h12q-1 30 3 34z" fill="#a87b5a" ${st}/><circle cx="79" cy="38" r="20" fill="#6cc08b" ${st}/>`;
 const bolt=(x,y)=>`<path d="M${x} ${y}l4-9 2 8 8-3-5 7 8 4-9 1 1 9-6-6-7 5 2-9-8-3z" fill="#f6c94c" ${thin}/>`;
@@ -57,6 +59,7 @@ const STORY={
  tree:svg('36 6 70 92',tree),stone:svg('0 0 100 100',gs(50,86,38)+`<path d="M14 84q0-30 20-40 22-14 40 6 16 12 14 34z" fill="#9aa7b2" ${st}/><path d="M34 52q8-8 18-7" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity=".6"/>`),
  door:svg('0 0 100 100',`<rect x="24" y="6" width="52" height="88" rx="3" fill="#a87b5a" ${st}/><rect x="30" y="12" width="40" height="82" fill="#4fb3a8" ${st}/><rect x="37" y="20" width="26" height="26" rx="3" fill="#3f9a90" ${thin}/><rect x="37" y="54" width="26" height="30" rx="3" fill="#3f9a90" ${thin}/><circle cx="66" cy="54" r="3" fill="#f6c94c" ${thin}/>`)
 };
+if(window.REAL_IMG)for(const[id,f]of Object.entries({fell:'fell',bumped:'bumped',cut:'cut-finger',bike:'bicycle',ball:'ball',tree:'tree',stone:'stone',door:'door-closed'}))STORY[id]=svg('0 0 100 100',REAL_IMG(f,100));
 const story=id=>STORY[id]||act(id);
 const bandage=()=>svg('-24 -24 48 48',band(0,0,-30,1.2));
 const die=()=>svg('0 0 100 100',`<rect x="12" y="12" width="76" height="76" rx="18" fill="#e5646e" ${st}/>${[[32,32],[68,32],[50,50],[32,68],[68,68]].map(([x,y])=>`<circle cx="${x}" cy="${y}" r="7" fill="#fff"/>`).join('')}<path d="M24 24q4-4 12-4" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity=".5"/>`,'die-art');

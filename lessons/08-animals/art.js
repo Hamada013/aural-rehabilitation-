@@ -38,8 +38,9 @@ const ORDER=['tail','legs','body','mane','horns','head','beard','ears','beak','e
 const layers=(id,hide=[],pop='')=>ORDER.filter(k=>AN[id][k]).map(k=>{const x=AN[id][k];
  if(!PARTS[id].includes(k))return x;
  return hide.includes(k)?`<g class="ghost" opacity=".13">${x}</g>`:`<g class="part${k===pop?' pop':''}">${x}</g>`;}).join('');
-const animal=(id,hide,pop)=>svg('0 0 100 100',ground+layers(id,hide,pop),'animal-art');
-const sized=(id,size)=>{const s=size==='big'?1:.5;return svg('0 0 100 100',`<path d="M4 94h92" stroke="#8fd0a5" stroke-width="5" stroke-linecap="round"/>`+put(ground+layers(id),size==='big'?0:25,size==='big'?0:46,s),'animal-art');};
+const RI=window.REAL_IMG;
+const animal=(id,hide,pop)=>svg('0 0 100 100',hide===undefined&&pop===undefined&&RI?RI(id,100):ground+layers(id,hide,pop),'animal-art');
+const sized=(id,size)=>{const s=size==='big'?1:.5;return svg('0 0 100 100',`<path d="M4 94h92" stroke="#8fd0a5" stroke-width="5" stroke-linecap="round"/>`+put(RI?RI(id,100):ground+layers(id),size==='big'?0:25,size==='big'?0:46,s),'animal-art');};
 // one part on its own, large: the box each part sits in
 const BOX={tail:{cat:'72 18 28 48',dog:'76 26 26 38',horse:'76 40 28 46',cow:'78 40 26 46',sheep:'74 40 28 28',goat:'78 26 26 36',rabbit:'74 56 28 28',mouse:'72 40 34 46',fox:'70 24 36 54',deer:'74 40 28 30',squirrel:'52 16 50 76',duck:'70 36 32 32'},
  ears:{cat:'6 2 48 40',dog:'22 14 34 46',horse:'16 -4 34 28',sheep:'28 26 30 28',rabbit:'10 -2 52 52',mouse:'22 16 44 44',fox:'10 0 48 40',squirrel:'20 2 40 36'},
@@ -76,7 +77,7 @@ const PL={
 };
 // move: where the animal goes when it is found (dx, dy); 'lift' raises the thing instead
 const MOVE={car:'-50px,-4px',boat:'-52px,-6px',tree:'-46px,6px',field:'0px,0px',bag:'lift',shop:'-50px,4px',door:'-46px,4px'};
-const hide=(a,p,shown)=>svg('0 0 160 110',bg+(p==='field'?PL.field:'')+`<g class="hider${shown?' out':''}${p==='field'?' inside':''}" style="--mv:${MOVE[p]==='lift'?'0px,0px':MOVE[p]}">${put(layers(a),52,44,.56)}</g>`+(p==='field'?`<g class="cloth${shown?' gone':''}"><path d="M44 46q36-18 72 0v54H44z" fill="#f6c94c" ${st}/><path d="M60 50v46M80 44v54M100 50v46" ${thin}/></g>`:`<g class="cover${shown&&MOVE[p]==='lift'?' lift':''}${shown?'':' wobble'}">${PL[p]}</g>`),'hide-art');
+const hide=(a,p,shown)=>svg('0 0 160 110',bg+(p==='field'?PL.field:'')+`<g class="hider${shown?' out':''}${p==='field'?' inside':''}" style="--mv:${MOVE[p]==='lift'?'0px,0px':MOVE[p]}">${put(RI?RI(a,100):layers(a),52,44,.56)}</g>`+(p==='field'?`<g class="cloth${shown?' gone':''}"><path d="M44 46q36-18 72 0v54H44z" fill="#f6c94c" ${st}/><path d="M60 50v46M80 44v54M100 50v46" ${thin}/></g>`:`<g class="cover${shown&&MOVE[p]==='lift'?' lift':''}${shown?'':' wobble'}">${PL[p]}</g>`),'hide-art');
 const place=p=>svg('24 4 112 104',bg+PL[p],'place-art');
 
 /* ---------- the wheel, the hidden card, the lesson picture ---------- */
@@ -93,5 +94,8 @@ const UI={
  paw:'<circle cx="6" cy="11" r="2"/><circle cx="10" cy="6.5" r="2"/><circle cx="14.5" cy="6.5" r="2"/><circle cx="18" cy="11" r="2"/><path d="M12 11c-3 0-5.500 3-5 6 .6 2.600 3 1.500 5 1.500s4.400 1.100 5-1.500c.5-3-2-6-5-6z"/>'
 };
 const icon=(id,cls='icon')=>`<svg class="${cls}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">${UI[id]||''}</svg>`;
+/* the therapist's own picture cards where there is one (assets/real-pics.js) */
+window.REAL_PICS?.(FOOD,{fish:'fish',grass:'grass',carrot:'carrot',cheese:'cheese',chicken:'chicken',leaves:'leaves',corn:'corn'});
+window.REAL_PICS?.(FOOD,{bone:'bone',hay:'hay',walnut:'walnut'});
 window.ANIMALS_ART={animal,sized,part,food,hide,place,wheel:wheelArt,hero,icon,PARTS,animals:Object.keys(AN),foods:Object.keys(FOOD),places:Object.keys(PL)};
 })();

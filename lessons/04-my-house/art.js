@@ -144,5 +144,10 @@ const UI={
 };
 const icon=(id,cls='icon')=>`<svg class="${cls}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">${UI[id]||''}</svg>`;
 
+/* the therapist's own picture cards where there is one (assets/real-pics.js) */
+window.REAL_PICS?.(OBJ,{soap:'soap',brush:'brush',pillow:'pillow',tv:'tv',ball:'ball',car:'car',table:'table',chair:'chair',bear:'bear',bed:'bed'});
+window.REAL_PICS?.(AC,{sleep:'sleep',play:'play',read:'read',bathe:'bathe',knock:'knock',look:'look',eat:'eat'},48);
+window.REAL_PICS?.(OBJ,{pan:'pan',rattle:'rattle',can:'watering-can'});
+window.REAL_PICS?.(AC,{cook:'cook',hug:'hug',watch:'watch-tv',water:'water-plant'},48);
 window.HOUSE_ART={house,piece,person,place:id=>PLACE[id]?PLACE[id]():'',roof,object,action,icon,parts:Object.keys(P)};
 })();

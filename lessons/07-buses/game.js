@@ -42,7 +42,7 @@ function speak(text,shown=text){return new Promise(res=>{if(!voice)pickVoice();
 async function sayOne(key){
  const s=SOUND[key];if(!s)return;
  const sp=window.AURAL_KIT.spoken(s),url=await file(sp.file);
- if(url){player.src=url;await new Promise(res=>{player.onended=player.onerror=player.onpause=res;player.play().catch(res);});}
+ if(url){player.src=url;if(key.startsWith('verse.'))scene.bar?.follow(player);await new Promise(res=>{player.onended=player.onerror=player.onpause=res;player.play().catch(res);});}
  else await speak(sp.text,EN?s.textEn:window.AURAL_KIT.forKid(s.text));
 }
 let chain=0;
@@ -106,7 +106,8 @@ const ST={
    if(run.i===run.rounds.length-1&&!run.saved){stage.querySelector('.bus-stage')?.classList.add('drive');await say('busReady');}
   }
  },
- // 2 · The wheels on the bus: a song book; each page's picture moves (tap it to hear the verse).
+ // 2 · The wheels on the bus: every verse is a bar of picture cards that moves with the song (assets/song-bar.js; tap it to hear
+ //     the verse again). In English, where the song is spoken, it is a song book.
  //     L1 which part was the verse about; L2 the part, then what it does; L3 what did we sing before this one.
  song:{
   intro:'intro.song',
@@ -116,8 +117,9 @@ const ST={
     if(level===2)return{v,say:['verse.'+v.id,'ask.which'],steps:[{where:'tray',kind:'spart',options:opts(v.id),answer:v.id},{where:'tray',kind:'sact',options:opts(v.id),answer:v.id,say:['ask.how']}]};
     return i?{v,say:['verse.'+v.id,'before.'+v.id],steps:[{where:'tray',kind:'spart',options:opts(ids[i-1]),answer:ids[i-1]}]}
             :{v,say:['verse.'+v.id,'ask.which'],steps:[{where:'tray',kind:'spart',options:opts(v.id),answer:v.id}]};});},
-  init(){scene.book=KIT.book(stage);},
-  round(r){const L=EN?r.v.en:r.v.ar;
+  init(){scene.bar=window.AURAL_SONG_BAR?.verse(stage,i=>say('verse.'+D.song[i].id));if(!scene.bar)scene.book=KIT.book(stage);},
+  round(r){if(scene.bar){scene.bar.show(D.song.indexOf(r.v));return;}
+   const L=EN?r.v.en:r.v.ar;
    scene.book.show({pic:`<button class="page-pic" type="button" data-say="verse.${r.v.id}" aria-label="${esc(L.join(' '))}">${A.song(r.v.id)}</button>`,
     text:`<p class="page-text"><span>${esc(L[0])}</span><span>${esc(L[1])}</span></p>`,num:ar(run.i+1)});},
   async finish(){await wait(500);}

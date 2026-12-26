@@ -248,7 +248,8 @@ function openInfo(){
  $('info-body').innerHTML=`<p>${t('infoText')}</p>
   <ul class="how">${[['unlock','infoHow1'],['star','infoHow2'],['report','infoHow3'],['family','infoHow4']].map(([i,k])=>`<li>${I.icon(i)}<span>${t(k)}</span></li>`).join('')}</ul>
   <section class="contact"><img src="icons/logo.svg" width="56" height="56" alt=""><div><b>${esc(C('name'))}</b><span>${esc(C('title'))}</span><span>${esc(C('place'))}</span><span class="en" dir="${EN?'rtl':'ltr'}">${esc(EN?CONTACT.name:CONTACT.nameEn)} · ${esc(EN?CONTACT.title:CONTACT.titleEn)}</span></div></section>
-  <div class="contact-actions">${wa}<a class="big-button soft" href="mailto:${esc(CONTACT.email)}">${svg('mail')}<span dir="ltr">${esc(CONTACT.email)}</span></a></div>`;
+  <div class="contact-actions">${wa}<a class="big-button soft" href="mailto:${esc(CONTACT.email)}">${svg('mail')}<span dir="ltr">${esc(CONTACT.email)}</span></a></div>
+  <p class="sound-credit">${EN?'Guitar sounds in the songs':'أصوات الغيتار في الأغاني'}: <a href="https://github.com/nbrosowsky/tonejs-instruments" target="_blank" rel="noopener" dir="ltr">tonejs-instruments</a> (<span dir="ltr">CC BY 3.0</span>)</p>`;
  $('info').showModal();
 }
 

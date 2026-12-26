@@ -28,5 +28,8 @@ const bad=/(^|[\s«(…،])(شو|وين|مين|هلّق|منيح|كمان|هاد
 for(const f of ['assets/lessons.js','assets/i18n.js',...walk('lessons').filter(f=>/(data|guides)\.js$/.test(f))]){const src=fs.readFileSync(path.join(root,f),'utf8').replace(/\/\*[\s\S]*?\*\//g,'').replace(/^\s*\/\/.*$/gm,'');for(const m of src.matchAll(/(['"`])((?:(?!\1)[^\\\n])*)\1/g))assert.ok(!bad.test(m[2]),`dialect word in written text, ${f}: ${m[2]}`);}}
 // The offline download list must match the files (run: node scripts/offline-list.cjs).
 assert.equal(require('child_process').spawnSync(process.execPath,[path.join(root,'scripts/offline-list.cjs'),'--check']).status,0,'assets/offline-files.js is old: run node scripts/offline-list.cjs');
+// The publishing recipe must copy every folder the app uses (the images folder was once forgotten: no picture on the live site).
+{const w={};new Function('window',fs.readFileSync(path.join(root,'assets/offline-files.js'),'utf8'))(w);const copied=fs.readFileSync(path.join(root,'.github/workflows/pages.yml'),'utf8').match(/cp -R (.*) output\/pages\//)[1].split(' ');
+for(const top of new Set(['sw.js',...w.AURAL_OFFLINE.files.map(f=>f[0].split('/')[0])]))assert.ok(copied.includes(top),'.github/workflows/pages.yml does not publish '+top);}
 // Covers load as image files (strict XML): no attribute twice in one tag.
 for(const f of walk('lessons').filter(f=>f.endsWith('cover.svg')))for(const tag of fs.readFileSync(path.join(root,f),'utf8').match(/<[a-z][^>]*>/g)||[]){const names=[...tag.matchAll(/\s([a-z-]+)="/g)].map(m=>m[1]);assert.equal(new Set(names).size,names.length,f+': an attribute is set twice in '+tag.slice(0,60));}

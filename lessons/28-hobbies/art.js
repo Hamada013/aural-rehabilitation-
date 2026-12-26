@@ -92,8 +92,8 @@ const doing=(id,h)=>hobby(h,KIDS[id][0],KIDS[id][1]);
 const PLY={boyred:['boy','#e5646e'],boyblue:['boy','#4f9bd9'],girlred:['girl','#e5646e'],girlblue:['girl','#4f9bd9']};
 const player=id=>svg('0 -6 100 104',`<rect x="2" y="-4" width="96" height="100" rx="16" fill="#e4f4ee"/>`+kidTop(...PLY[id],0,0,1),'player-art');
 const OBJ={tree:p('M34 80V48h12v32z','#a87b5a')+p('M40 6q28 0 30 22 2 22-30 22T10 28Q12 6 40 6z','#6cc08b'),rock:p('M8 78q-4-30 18-40 22-8 38 10 12 12 10 30z','#b7c0c8'),goal:ln('M8 78V20h64v58',6)+ln('M8 78V20h64v58',3,'#fff')+ln('M16 28v50M28 28v50M40 28v50M52 28v50M64 28v50M10 36h60M10 48h60M10 60h60',1.200,'#9aa7b2')};
-const POS={front:[28,36,.58],beside:[78,30,.5],behind:[30,6,.42]};
-const spot=(who,pos,obj)=>{const[x,y,s]=pos==='behind'?{tree:[36,42,.42],rock:[30,8,.44],goal:[24,24,.5]}[obj]:POS[pos];const o=put(OBJ[obj],4,6,1),pl=`<g transform="translate(${x} ${y}) scale(${s})">${kidTop(...PLY[who],0,0,1)}</g>`;
+const POS={front:[28,36,.58],beside:[72,30,.5],behind:[30,6,.42]};
+const spot=(who,pos,obj)=>{const[x,y,s]=pos==='behind'?{tree:[36,42,.42],rock:[33,-6,.44],goal:[24,24,.5]}[obj]:POS[pos];const o=put(OBJ[obj],4,6,1),pl=`<g transform="translate(${x} ${y}) scale(${s})">${kidTop(...PLY[who],0,0,1)}</g>`;
  return svg('0 0 120 90',`<rect width="120" height="90" rx="12" fill="#8fd19e"/><path d="M0 70h120" stroke="#fff" stroke-width="2" opacity=".6"/>`+(pos==='behind'?pl+o:o+pl),'spot-art');};
 /* ---------- likes and does not like ---------- */
 const badge=(ok,x,y)=>`<g transform="translate(${x} ${y})"><circle r="9" fill="${ok?'#42a96f':'#e5646e'}" ${thin}/>${ok?ln('M-4 0l3 3 5-6',2.6,'#fff'):ln('M-4-4l8 8M4-4l-8 8',2.6,'#fff')}</g>`;
@@ -108,5 +108,9 @@ const UI={
  hobby28:'<circle cx="12" cy="12" r="9"/><path d="M12 7l4 3-2 5h-4l-2-5z"/>',field28:'<rect x="2" y="5" width="20" height="14" rx="2"/><path d="M12 5v14M2 9h3v6H2M22 9h-3v6h3"/><circle cx="12" cy="12" r="2.500"/>',need28:'<path d="M4 20L16 8M14 6l4 4M17 3l4 4"/>',said28:'<path d="M4 5h16v10H10l-5 4v-4H4zM9 10l2 2 4-4"/>',book:'<path d="M12 6q-4-3-9-2v14q5-1 9 2 4-3 9-2V4q-5-1-9 2zM12 6v14"/>'
 };
 const icon=(id,cls='icon')=>`<svg class="${cls}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">${UI[id]||''}</svg>`;
+/* the therapist's own picture cards where there is one (assets/real-pics.js) */
+window.REAL_PICS?.(EQ,{ball:'ball',book:'book',shoes:'shoes',drum:'drum'});
+window.REAL_PICS?.(EQ,{goggles:'goggles',brush:'paintbrush',rod:'fishing-rod',helmet:'hat-bike'});
+window.REAL_PICS?.(OBJ,{tree:'tree',rock:'stone',goal:'goal'});
 window.HOBBIES_ART={equip,hobby,child,doing,player,spot,likes,hero,icon,equipment:Object.keys(EQ),hobbies:Object.keys(HB),kids:Object.keys(KIDS),players:Object.keys(PLY),objects:Object.keys(OBJ),positions:Object.keys(POS)};
 })();

@@ -96,5 +96,10 @@ const UI={
  pencil:'<path d="M4 20l1-5L16 4l4 4L9 19z"/><path d="M14 6l4 4"/>',senses:'<path d="M2 12s4-6 10-6 10 6 10 6-4 6-10 6-10-6-10-6z"/><circle cx="12" cy="12" r="3"/>',heart:'<path d="M12 20s-8-5-8-11a4.500 4.500 0 0 1 8-2.500A4.500 4.500 0 0 1 20 9c0 6-8 11-8 11z"/>',same:'<circle cx="8" cy="10" r="4"/><circle cx="16" cy="10" r="4"/><path d="M2 20a6 6 0 0 1 10-3 6 6 0 0 1 10 3"/>',face:'<circle cx="12" cy="12" r="9"/><path d="M8.500 10v.1M15.500 10v.1M8 14.500q4 3.500 8 0"/>'
 };
 const icon=(id,cls='icon')=>`<svg class="${cls}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">${UI[id]||''}</svg>`;
+/* the therapist's own picture cards where there is one (assets/real-pics.js) */
+window.REAL_PICS?.(THING,{star:'star',rainbow:'rainbow',bird:'bird',bell:'bell',rose:'tulip',soap:'soap',teddy:'bear',ball:'ball',banana:'banana',icecream:'icecream'});
+window.REAL_PICS?.(WHY,{gift:'gift'});
+window.REAL_PICS?.(ORGAN,{see:'eye',hear:'ear',smell:'nose',touch:'hand',taste:'tongue'});
+window.REAL_PICS?.(WHY,{toy:'toy-broken',dark:'dark-room',torn:'torn-drawing',spilt:'spilt-juice',plate:'plate-empty'});
 window.FACES_ART={drawn,piece,person,byId,organ,thing,spinner,why,hero,icon,pieces:Object.keys(PIECE),feelings:Object.keys(FEEL),organs:Object.keys(ORGAN),things:Object.keys(THING),reasons:Object.keys(WHY)};
 })();

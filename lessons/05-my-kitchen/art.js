@@ -74,15 +74,16 @@ const BIT={
  icing:`<g transform="rotate(-35 40 40)"><path d="M25 8h30v46l-9 11H34l-9-11z" fill="#cfe0f7" ${st}/><path d="M34 65l6 13 6-13z" fill="#fff" ${st}/><path d="M25 15h30" ${thin}/></g>`
 };
 const P=BIT,counter=`<rect x="0" y="94" width="160" height="16" fill="#f1e2cb"/><path d="M0 94h160" stroke="#d9c3a2" stroke-width="2"/>`;
+const TRAY=BIT.tray; // the drawn empty tray: the card already has biscuits on it
 const SCENE={
  cover:()=>put(cookie('boy'),18,10,1.02)+put(cookie('girl'),80,10,1.02),
- ingredients:()=>counter+put(P.sugar,4,14,.78)+put(P.flour,50,8,.86)+put(P.eggs,104,40,.66)+put(P.butter,8,58,.62)+put(P.syrup,112,4,.5),
- bowl:()=>counter+put(P.butter,2,8,.58)+put(P.syrup,118,0,.52,25)+arrow(46,28,62,28,66,48)+arrow(118,24,100,24,94,48)+put(IT.bowl,42,30,1.0),
+ ingredients:()=>counter+put(P.sugar,2,4,.62)+put(P.flour,50,14,.8)+put(P.eggs,114,50,.46)+put(P.butter,4,54,.56)+put(P.syrup,112,4,.52),
+ bowl:()=>counter+put(P.butter,2,8,.58)+put(P.syrup,112,4,.5)+arrow(46,28,62,28,66,48)+arrow(118,24,100,24,94,48)+put(IT.bowl,42,30,1.0),
  microwave:()=>counter+put(P.microwave,58,8,1.0)+arrow(44,70,40,44,60,40)+put(IT.bowl,4,56,.62),
- mix:()=>counter+put(P.sugar,2,4,.52)+put(P.eggs,106,6,.62)+arrow(44,24,60,26,64,46)+arrow(114,34,100,32,96,48)+put(IT.bowl,40,30,1.0)+put(IT.spoon,64,4,.72,-20),
- flour:()=>counter+put(P.flour,0,6,.64)+put(IT.salt,124,10,.5)+arrow(50,30,64,30,66,50)+arrow(124,36,104,36,98,52)+put(IT.bowl,40,30,1.0),
+ mix:()=>counter+put(P.sugar,2,4,.52)+put(P.eggs,112,10,.42)+arrow(44,24,60,26,64,46)+arrow(114,34,100,32,96,48)+put(IT.bowl,40,30,1.0)+put(IT.spoon,64,4,.72,-20),
+ flour:()=>counter+put(P.flour,0,6,.64)+put(IT.salt,118,12,.5)+arrow(50,30,64,30,66,50)+arrow(124,36,104,36,98,52)+put(IT.bowl,40,30,1.0),
  dough:()=>counter+put(P.dough,34,22,1.12)+put(P.pin,96,0,.8)+arrow(40,40,16,40,18,60)+put(cookie('',false),4,58,.42),
- tray:()=>counter+put(P.tray,14,0,1.65)+[0,1,2,3,4,5].map(i=>put(cookie('',false),38+(i%3)*28+(i>2?8:0),48+(i>2?24:0),.28)).join(''),
+ tray:()=>counter+put(TRAY,14,0,1.65)+[0,1,2,3,4,5].map(i=>put(cookie('',false),38+(i%3)*28+(i>2?8:0),48+(i>2?24:0),.28)).join(''),
  oven:()=>counter+put(IT.oven,28,0,1.2)+put(P.timer,116,40,.52),
  decorate:()=>counter+put(cookie('',false),6,24,.75)+put(P.icing,34,-4,.8)+arrow(76,76,92,92,104,74)+put(cookie('girl'),100,20,.75),
  run:()=>`<g class="runner-a">${put(cookie('girl'),12,18,.8)}</g><g class="runner-b">${put(cookie('boy'),88,8,.8)}</g><path d="M4 50h16M2 62h14M80 40h12M78 54h14" stroke="${K}" stroke-width="2.4" stroke-linecap="round" opacity=".45"/>`
@@ -160,6 +161,12 @@ const UI={
 };
 const icon=(id,cls='icon')=>`<svg class="${cls}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">${UI[id]||''}</svg>`;
 
+/* the therapist's own picture cards where there is one (assets/real-pics.js) */
+window.REAL_PICS?.(IT,{cup:'glass',fork:'fork',knife:'knife',oven:'oven',plate:'plate',pot:'pot',fridge:'fridge',sink:'sink',spoon:'spoon',salt:'salt',kettle:'kettle'});
+window.REAL_PICS?.(FD,{chicken:'chicken',banana:'banana',potato:'potato',apple:'apple',carrot:'carrot',cucumber:'cucumber'});
+window.REAL_PICS?.(BIT,{eggs:'egg'});
+window.REAL_PICS?.(IT,{bowl:'bowl',pan:'pan',whisk:'whisk',mitt:'mitt',strainer:'strainer'});
+window.REAL_PICS?.(BIT,{flour:'flour',dough:'bread-dough',pin:'rolling-pin',tray:'biscuit-tray',timer:'timer',icing:'icing',butter:'butter',sugar:'sugar',syrup:'syrup',microwave:'microwave'});
 window.KITCHEN_ART={item,food,cookie:cookieArt,scene,chef,wear,cloth,pot,miniHat,button,box,hero,icon,
  items:Object.keys(IT),foods:Object.keys(FD),scenes:Object.keys(SCENE),wears:Object.keys(WEAR)};
 })();

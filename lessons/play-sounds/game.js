@@ -46,13 +46,15 @@ function tone(ok){if(!ctx)return;const t0=ctx.currentTime;(ok?[523,659,784]:[262
 const line=(o,k)=>EN?(o[k+'En']||o[k]):o[k];
 
 /* ---------- rounds for each station ---------- */
+// two pictures a small child cannot tell apart at a glance are never offered together when one of them is the answer
+const TWIN={'act:eat':'act:drink','act:drink':'act:eat'};
 function rounds(st){
  const n=level===1?2:3;
  if(st.items){
   // L2 uses only items with their own instruction (the same sentence twice would have two right answers)
   const pool=level===1?st.items:st.items.filter((x,i,a)=>a.findIndex(y=>y.l2===x.l2)===i);
-  return shuffle(pool).map(x=>{const alt=level===1&&st.l1pair?.[x.pic]?[st.l1pair[x.pic]]:shuffle(pool.filter(y=>y.pic!==x.pic&&y.l1!==x.l1)).map(y=>y.pic).slice(0,n-1);
-   return{say:[level===1?x.l1:x.l2],sayView:level===1?line(x,'l1'):line(x,'l2'),answer:x.pic,options:shuffle([x.pic,...alt.slice(0,n-1)])};});
+  return shuffle(pool).map(x=>{const alt=level===1&&st.l1pair?.[x.pic]?[st.l1pair[x.pic]]:shuffle(pool.filter(y=>y.pic!==x.pic&&y.l1!==x.l1&&y.pic!==TWIN[x.pic])).map(y=>y.pic).slice(0,n-1);
+   const right=level===1&&st.l1pic?.[x.pic]||x.pic;return{say:[level===1?x.l1:x.l2],sayView:level===1?line(x,'l1'):line(x,'l2'),answer:right,options:shuffle([right,...alt.slice(0,n-1)])};});
  }
  const pages=st.pages||D.SONGS[st.song];
  return pages.map(p=>({page:p,say:[p.text,p.q],sayView:line(p,'q'),answer:p.ans,options:shuffle([p.ans,...shuffle(p.alt).slice(0,n-1)])}));
@@ -60,27 +62,47 @@ function rounds(st){
 
 /* ---------- the stage: one big scene per station, the chosen picture lands in it ---------- */
 const stage=$('stage'),tray=$('tray');
+const room=(kind,inner)=>`<div class="b-scene"><div class="b-room b-${kind}">${inner}</div></div>`;
 const SCENE={
- bear:()=>`<div class="b-scene"><div class="b-bear">${window.HOUSE_ART.object('bear')}<span class="b-mouth"></span></div><div class="b-land" id="land"></div></div>`,
- tub:()=>`<div class="b-scene"><div class="b-tub">${A.tub()}<div class="b-land in-tub" id="land"></div></div></div>`,
- bed:()=>`<div class="b-scene"><div class="b-land big" id="land">${A.pic('doll:sleep')}</div></div>`,
- dough:()=>`<div class="b-scene"><div class="b-land big" id="land">${A.pic('dough:pat')}</div></div>`,
- face:()=>`<div class="b-scene"><div class="b-face" id="face">${A.face([])}</div></div>`,
- table:()=>`<div class="b-scene"><div class="b-land big" id="land">${A.pic('mess:messy')}</div></div>`,
- tower:()=>`<div class="b-scene"><div class="b-land big" id="land">${A.pic('tower:up')}</div></div>`,
- road:()=>`<div class="b-scene b-road"><div class="b-lane"></div><div class="b-land" id="land"></div><span class="b-go" id="go" hidden>${EN?'Go!':'هيا!'}</span></div>`,
- acts:()=>`<div class="b-scene"><div class="b-land big" id="land"></div></div>`,
+ bear:()=>room('floor',`<div class="b-bear" id="bear">${A.img('bear')}<div class="b-land" id="land"></div></div>`),
+ tub:()=>room('bath',`<div class="b-tub">${A.img('tub')}<div class="b-land" id="land"></div>${A.img('tub','front')}<i class="bub"></i><i class="bub"></i><i class="bub"></i></div>`),
+ bed:()=>room('night',`<div class="b-land big" id="land">${A.img('bed')}</div>`),
+ dough:()=>room('floor',`<div class="b-land big" id="land">${A.img('dough')}</div>`),
+ face:()=>room('art',`<div class="b-face" id="face">${A.img('face-pale')}</div>`),
+ table:()=>room('floor',`<div class="b-land big" id="land">${A.img('table')}</div>`),
+ tower:()=>room('floor',`<div class="b-land big" id="land">${A.img('cat')}</div>`),
+ road:()=>room('road',`${A.FAR}<div class="b-lane"></div><div class="b-ride" id="land"></div><span class="b-go" id="go" hidden>${EN?'Go!':'هيا!'}</span>`),
+ acts:()=>room('meadow',`${A.FAR}<div class="b-land big" id="land"></div>`),
  book:()=>`<div class="b-scene"><div class="b-page" id="page"></div></div>`,
  song:()=>`<div class="b-scene"><div class="b-page" id="page"></div></div>`
 };
+const calm=()=>matchMedia('(prefers-reduced-motion: reduce)').matches;
+// a living picture (its own legs, wings and wheels move); the still card when motion is off or it has no living twin
+let actor=null;
+function alive(host,id,size){actor?.stop();actor=null;const key=A.LIVE[id];if(!key||calm()||!window.FunThings)return null;actor=FunThings.actor(key,Math.round(size));if(!actor)return null;host.replaceChildren(actor.el);return actor;}
 let st=null,run=null,face=[];
-function showPage(r){const pg=$('page');if(!pg||!r.page)return;pg.innerHTML=`<div class="b-pic">${A.pic(r.page.pic)}</div><p class="b-text">${esc(line(r.page,'text'))}</p>`;pg.classList.remove('turn');void pg.offsetWidth;pg.classList.add('turn');}
+function showPage(r){const pg=$('page');if(!pg||!r.page)return;pg.innerHTML=`<div class="b-pic">${A.pic(r.page.pic)}</div><p class="b-text">${esc(line(r.page,'text'))}</p>`;pg.classList.remove('turn');void pg.offsetWidth;pg.classList.add('turn');
+ const box=pg.querySelector('.b-pic');if(A.LIVE[r.page.pic])alive(box,r.page.pic,Math.min(box.clientHeight,box.clientWidth)*.86);}
+const again=e=>{e.classList.remove('pop');void e.offsetWidth;e.classList.add('pop');};
+// Puts the chosen picture into the scene. Returns how long the scene needs before the next round.
 function land(id){
- if(st.scene==='face'){face=[...new Set([...face,id.split(':')[1]])];$('face').innerHTML=A.face(face);$('face').classList.remove('pop');void $('face').offsetWidth;$('face').classList.add('pop');return;}
- const l=$('land');if(!l)return;
- if(st.scene==='road'){l.innerHTML=`<span class="b-car">${A.pic(id)}</span>`;const g=$('go');g.hidden=false;setTimeout(()=>{l.querySelector('.b-car')?.classList.add('drive');g.hidden=true;},900);return;}
- if(st.scene==='bear'||st.scene==='tub'){l.innerHTML=`<span class="b-drop">${A.pic(id)}</span>`;return;}
- l.innerHTML=A.pic(id);l.classList.remove('pop');void l.offsetWidth;l.classList.add('pop');
+ const base=1300;
+ if(st.scene==='face'){const p=id.split(':')[1];if(!face.includes(p)){face.push(p);$('face').insertAdjacentHTML('beforeend',A.img('face-'+p,'lay'));}
+  if(face.length===A.PARTS.length)$('face').insertAdjacentHTML('beforeend',A.img('face','lay all'));again($('face'));return base+200;}
+ // walking song: the little visitor lands on the body part
+ if(st.scene==='song'){const r=run.rounds[run.i],box=$('page')?.querySelector('.b-pic');if(box&&id.startsWith('body:')){actor?.stop();actor=null;box.innerHTML=`<div class="b-visit">${A.pic(id)}<span class="b-visitor">${A.pic(r.page.pic)}</span></div>`;return 2000;}return base;}
+ const l=$('land');if(!l)return base;
+ if(st.scene==='road'){
+  const W=l.clientWidth,H=l.clientHeight,size=Math.min(H*.95,W*.5),plane=id==='veh:plane',a=alive(l,id,size);
+  if(!a){l.innerHTML=`<span class="b-park">${A.pic(id)}</span>`;return base+300;}
+  const dir=a.rig.face,g=$('go'),el=a.el;el.style.position='absolute';el.style.left='0';el.style.bottom=plane?'34%':`${Math.round(H*.13-(1-(a.rig.base||1))*size)}px`;a.set({dir,go:0});g.hidden=false;
+  const mid=(W-size)/2,end=dir>0?W+size*.3:-size*1.3;el.style.transform=`translateX(${mid}px)`;const t0=performance.now()+650;
+  (function go(now){if(actor!==a||!el.isConnected)return;const k=Math.max(0,Math.min(1,(now-t0)/1500));if(k>0&&!g.hidden){g.hidden=true;a.set({go:1});try{FunThings.sound(a.key);}catch{}}
+   el.style.transform=`translate(${(mid+(end-mid)*k*k).toFixed(1)}px,${plane?(-H*.4*k*k).toFixed(1):0}px)`;if(k<1)requestAnimationFrame(go);})(performance.now());
+  return 2500;}
+ if(st.scene==='bear'){l.innerHTML=`<span class="b-bite">${A.pic(id)}</span>`;const b=$('bear');b.classList.remove('munch');void b.offsetWidth;b.classList.add('munch');return 1900;}
+ if(st.scene==='tub'){l.innerHTML=`<span class="b-drop">${A.pic(id)}</span>`;$('stage').querySelector('.b-tub').classList.add('splash');return base+300;}
+ l.innerHTML=st.scene==='bed'&&id.startsWith('sleeper:')?A.img(id.split(':')[1]+'-bed'):A.pic(id);again(l);return base;
 }
 
 /* ---------- one play-through of a station ---------- */
@@ -100,7 +122,7 @@ async function beginRound(first){
  const r=run.rounds[run.i];run.missed=false;run.busy=false;
  showPage(r);
  // listening first: the pictures come after the words (shown face down until the sentence ends)
- tray.innerHTML=`<p class="b-say">${esc(KIT.forKid(r.sayView))}</p><div class="choices hidden">${r.options.map(card).join('')}</div>`;
+ tray.innerHTML=`<p class="b-say quiet">${esc(KIT.forKid(r.sayView))}</p><div class="choices hidden">${r.options.map(card).join('')}</div>`;
  $('progress').children[run.i]?.classList.add('now');
  await wait(first?300:450);if(!run||run.rounds[run.i]!==r)return;
  await say(...(first?[SOUNDS[0].text]:[]),...r.say);
@@ -109,10 +131,10 @@ async function beginRound(first){
 async function pick(id,btn){
  if(!run||run.busy)return;const r=run.rounds[run.i];if(tray.querySelector('.choices.hidden'))tray.querySelector('.choices').classList.remove('hidden');
  if(id!==r.answer){run.missed=true;btn.classList.remove('is-wrong');void btn.offsetWidth;btn.classList.add('is-wrong');tone(false);say(SOUNDS[2].text,...r.say.slice(-1));return;}
- run.busy=true;tone(true);burst(btn);btn.classList.add('is-correct');land(id);
+ run.busy=true;tone(true);burst(btn);btn.classList.add('is-correct');tray.querySelector('.b-say')?.classList.remove('quiet');const rest=land(id);
  if(!run.missed&&!run.saved)run.first++;if(run.missed&&!run.saved)(run.miss=run.miss||[]).push(r);
  const star=$('progress').children[run.i];star?.classList.remove('now');star?.classList.add(run.missed?'soft':'on');
- await wait(st.scene==='road'?1900:1100);if(!run||run.rounds[run.i]!==r)return;
+ await wait(rest);if(!run||run.rounds[run.i]!==r)return;
  run.i++;if(run.i<run.rounds.length)beginRound(false);else finish();
 }
 function finish(){

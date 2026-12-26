@@ -3,7 +3,7 @@
 (()=>{
 const D=window.PLAY_DATA;
 const HOME={
- snack:[['أحضروا دبدوباً أو لعبة وصحناً وطعاماً حقيقياً أو لعبة.','Get a teddy, a plate and real or toy food.'],['قولوا اسم الطعام قبل أن تُروه إياه: «نام نام… موزة!».','Say the food before you show it: “Yum yum… banana!”.'],['انتظروا أن يطلب بصوته، ثم أطعموا الدبدوب.','Wait for a sound asking for it, then feed teddy.']],
+ snack:[['أحضروا دبدوباً أو لعبة وصحناً وطعاماً حقيقياً أو لعبة.','Get a teddy, a plate and real or toy food.'],['قولوا اسم الطعام قبل أن تُروه إياه: «نم نم… موزة!».','Say the food before you show it: “Yum yum… banana!”.'],['انتظروا أن يطلب بصوته، ثم أطعموا الدبدوب.','Wait for a sound asking for it, then feed teddy.']],
  bath:[['في وقت الحمّام ضعوا حيوانات بلاستيكية في الماء.','At bath time put plastic animals in the water.'],['كل حيوان بصوته: «مووو» طويل، «هاو هاو» قصير، «مياو» حادّ.','Each animal with its sound: long “moo”, short “woof”, high “meow”.'],['قولوا الصوت وخبّئوا الحيوان، ودعوه يجده.','Say the sound with the animal hidden and let them find it.']],
  sleep:[['نوّموا الدبدوب ببطانية صغيرة.','Put teddy to bed with a small blanket.'],['«شششش» بصوت خافت، ثم «استيييقظ!» بصوت عالٍ والدب يقفز.','A soft “shhh”, then a loud “wake up!” and teddy jumps.'],['انتظروا… دعوه هو يقول «استيقظ!».','Wait… let them be the one to say “wake up!”.']],
  monkeys:[['غنّوا أغنية القرود بأصابعكم: خمس أصابع تقفز.','Sing the monkey song with your fingers: five fingers jumping.'],['توقّفوا قبل «لا!» وانتظروا أن يكملها.','Stop before “No!” and wait for them to fill it in.'],['اهتزّوا واقفزوا مع الأغنية.','Bounce and sway with the song.']],

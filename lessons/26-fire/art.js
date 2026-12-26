@@ -120,7 +120,7 @@ const EQ={helmet:H.fire,boots:put(p('M16 4h24v40q2 8 18 10 10 2 10 14H16z','#3d4
 const equip=id=>svg('-2 -2 84 84',EQ[id],'equip-art');
 const REF={table:p('M8 40h84v10H8z','#c98f5b')+p('M14 50h8v30h-8zM78 50h8v30h-8z','#a87b5a'),chair:p('M30 10h8v70h-8z','#a87b5a')+p('M30 46h40v8H30z','#c98f5b')+p('M62 54h8v26h-8z','#a87b5a'),box:p('M18 40h64v40H18z','#c98f5b')+ln('M18 40h64',3)+ln('M50 40v40',2,'#a87b5a')};
 const POS={on:[30,6,.4],under:[30,52,.36],beside:[66,36,.42]};
-const spot=(it,pos,ref)=>{const[x,y,s]=POS[pos];return svg('0 0 120 90',`<rect width="120" height="90" rx="12" fill="#f4f8fc"/><path d="M0 82h120v8H0z" fill="#e0e6ec"/>`+put(REF[ref],pos==='beside'?-6:6,2,.95)+put(EQ[it],x+(pos==='beside'?14:0),pos==='on'?Math.max(2,y+(ref==='chair'?16:ref==='box'?6:0)):y+(pos==='under'?(ref==='box'?0:0):0),s),'spot-art');};
+const spot=(it,pos,ref)=>{const[x,y,s]=POS[pos];return svg('0 0 120 90',`<rect width="120" height="90" rx="12" fill="#f4f8fc"/><path d="M0 82h120v8H0z" fill="#e0e6ec"/>`+(window.REAL_IMG&&pos==='under'&&ref==='table'?put(REF.table,6,2,.95)+put(EQ[it],43,38,.31):put(REF[ref],pos==='beside'?-6:6,2,.95)+put(EQ[it],x+(pos==='beside'?14:0),pos==='on'?Math.max(2,y+(ref==='chair'?16:ref==='box'?6:0)):y+(pos==='under'?(ref==='box'?0:0):0),s)),'spot-art');};
 const hero=()=>svg('0 0 300 250',`<rect width="300" height="250" rx="28" fill="#fde9e4"/>`+`<g transform="translate(40 118) scale(1.100)">${truck().replace(/^<svg[^>]*>|<\/svg>$/g,'')}</g>`+put(FF(),40,8,1.2)+put(FF(),140,8,1.2)+put(EQ.helmet,212,20,.9),'fire-hero');
 
 const UI={
@@ -131,5 +131,8 @@ const UI={
  truck26:'<path d="M2 17V9h11v8M13 11h5l3 4v2H2"/><circle cx="6" cy="18" r="2"/><circle cx="17" cy="18" r="2"/><path d="M3 6l9-3"/>',house26:'<path d="M3 21V9l9-6 9 6v12zM3 13h18M12 13v8"/>',song24:'<path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/>',find26:'<circle cx="10" cy="10" r="6"/><path d="M15 15l6 6"/>',book:'<path d="M12 6q-4-3-9-2v14q5-1 9 2 4-3 9-2V4q-5-1-9 2zM12 6v14"/>'
 };
 const icon=(id,cls='icon')=>`<svg class="${cls}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">${UI[id]||''}</svg>`;
+window.REAL_PICS?.(EQ,{helmet:'hat-fire',boots:'rain-boots',hose:'hose',ladder:'ladder',extinguisher:'extinguisher',torch:'torch',jacket:'fire-jacket'});
+window.REAL_PICS?.(REF,{table:'table',chair:'chair'});
+if(window.REAL_IMG)REF.box=REAL_IMG('box',72,56,4,26);
 window.FIRE_ART={truck,part,room,kid,station,crew,equip,spot,hero,icon,parts:Object.keys(PT),rooms:Object.keys(ROOM),equipment:Object.keys(EQ),refs:Object.keys(REF),positions:Object.keys(POS)};
 })();

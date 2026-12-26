@@ -47,7 +47,7 @@ const VIEW={whale:'0 26 56 56',shark:'0 34 46 46',turtle:'34 22 50 50',octopus:'
 // the ship's window: closed, a close-up, or the whole animal
 const port=(id,mode)=>{const v=id&&mode==='part'?VIEW[id].split(' ').map(Number):[-14,-14,128,128],k=104/v[2];
  return svg('0 0 160 160',`<rect width="160" height="160" rx="16" fill="#c98f5b"/>`+ln('M4 40h152M4 80h152M4 120h152',2,'#a87b5a')+`<circle cx="80" cy="80" r="68" fill="#a87b5a" ${st}/>`+[[80,20],[122,38],[140,80],[122,122],[80,140],[38,122],[20,80],[38,38]].map(([x,y])=>`<circle cx="${x}" cy="${y}" r="4" fill="#c7d0d8" ${thin}/>`).join('')+
- `<clipPath id="pc20"><circle cx="80" cy="80" r="52"/></clipPath><circle cx="80" cy="80" r="52" fill="${mode==='closed'?'#3f7fa8':'#9fd6f2'}"/>`+(mode==='closed'?ln('M60 62q4-18 22-18 20 2 18 18-2 10-20 18v10M80 108v.1',9,'#fff'):`<g clip-path="url(#pc20)">${put(AN[id](),28-v[0]*k,28-v[1]*k,k)}</g>`)+`<circle cx="80" cy="80" r="52" fill="none" ${st}/>`,'port-art');};
+ `<clipPath id="pc20"><circle cx="80" cy="80" r="52"/></clipPath><circle cx="80" cy="80" r="52" fill="${mode==='closed'?'#3f7fa8':'#9fd6f2'}"/>`+(mode==='closed'?ln('M60 62q4-18 22-18 20 2 18 18-2 10-20 18v10M80 108v.1',9,'#fff'):`<g clip-path="url(#pc20)">${put(AN0[id](),28-v[0]*k,28-v[1]*k,k)}</g>`)+`<circle cx="80" cy="80" r="52" fill="none" ${st}/>`,'port-art');};
 /* ---------- what the shark ate (80×80) ---------- */
 const gs=`<ellipse cx="40" cy="75" rx="26" ry="3.400" fill="${K}" opacity=".1"/>`,WD='#c98f5b',ME='#c7d0d8';
 const hand=(x,f)=>put(p('M8 66V40q-10-4-8-14 8-2 10 8V12q0-8 10-8t16 8q6 6 4 18L32 66z',"#e5646e")+p('M5 62h30v12H5z','#f2a7b8'),x,4,f);
@@ -86,5 +86,10 @@ const UI={
  shark20:'<path d="M2 15q6-7 13-6l4-5v7l3 8-7-3q-8 4-13-1zM8 13v.1"/>',port20:'<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/>',cards20:'<rect x="3" y="6" width="10" height="14" rx="2"/><path d="M9 3h10a2 2 0 0 1 2 2v12"/>',scissors20:'<circle cx="6" cy="18" r="3"/><circle cx="18" cy="18" r="3"/><path d="M8 16L18 3M16 16L6 3"/>',book:'<path d="M12 6q-4-3-9-2v14q5-1 9 2 4-3 9-2V4q-5-1-9 2zM12 6v14"/>',fish:'<path d="M3 12q6-9 13-2l5-4v12l-5-4q-7 7-13-2zM8 11v.1"/>'
 };
 const icon=(id,cls='icon')=>`<svg class="${cls}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">${UI[id]||''}</svg>`;
+/* the therapist's own picture cards where there is one (assets/real-pics.js) */
+const AN0={...AN};window.REAL_PICS?.(AN,{fish:'sea-fish',crab:'crab',dolphin:'dolphin',jelly:'jelly',octopus:'octopus',seahorse:'seahorse',seal:'seal',turtle:'sea-turtle',shark:'shark',star:'starfish',whale:'whale'},100);
+window.REAL_PICS?.(TH,{hat:'hat',sweater:'sweater',trousers:'trousers',gloves:'gloves',hammer:'hammer',scissors:'scissors',shovel:'shovel',table:'table',chair:'chair',bed:'bed',wardrobe:'wardrobe'});
+window.REAL_PICS?.(TH,{saw:'saw'});
+window.REAL_PICS?.(TOOL,{cut:'scissors',glue:'glue',draw:'pen',colour:'paintbrush',erase:'eraser'});
 window.SHARKS_ART={animal,port,thing,shark,craft,build,mark,hero,icon,animals:Object.keys(AN),things:Object.keys(TH),views:Object.keys(VIEW),tools:Object.keys(TOOL),parts:Object.keys(PART)};
 })();

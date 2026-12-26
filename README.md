@@ -113,6 +113,10 @@ After editing a lesson's `data.js`, run `node scripts/sounds-list.cjs` to rewrit
 
 The font is Baloo Bhaijaan 2 (SIL Open Font License), stored in `assets/fonts/` so it works offline.
 
+Twenty lessons (2, 4–9, 11–13, 17, 20, 22, 23, 28–33) also have a lesson song on their map: one bar of picture cards per sung line, sung by four animals, with a «دورك» button that leaves some words to the child (`assets/song-bar.js`, `lessons/NN-*/song.js`).
+
+The songs (lessons 1, 3, 7, 9, 10, 13–16, 18, 19, 21, 23–27) mix the recorded voice with real instruments: guitar from [tonejs-instruments](https://github.com/nbrosowsky/tonejs-instruments) (CC BY 3.0, credited in the app's info window), piano, harp, bells, flute, xylophone and percussion from [VCSL](https://github.com/sgossner/VCSL) (CC0).
+
 ### Lesson 6 · مواصلات
 
 1. **صندوق البريد** — L1: hear a play sound and a vehicle («بيب بيب… سيارة») and post the card into its slot. L2/L3 (Go Fish): «عندك القطار والسفينة؟» — find the card with the two or three vehicles heard.
@@ -123,7 +127,7 @@ The font is Baloo Bhaijaan 2 (SIL Open Font License), stored in `assets/fonts/` 
 ### Lesson 7 · الباصات
 
 1. **نبني الباص** — an empty bus with dashed spaces; drag the part heard onto it (L1 one part, L2 two parts). L3: seat the passenger heard in a three-part description («البنت يلّي شعرها أصفر ولابسة كنزة حمرا»). The finished bus drives away.
-2. **دواليب الباص** — the bus song as a book (our own Syrian words to the well-known tune); each picture moves (wheels spin, doors open, wipers swish). L1 which part was the verse about; L2 the part, then what it does; L3 «شو غنّينا قبل…؟».
+2. **دواليب الباص** — the bus song (our own Syrian words to the well-known tune): each verse is a bar of picture cards that move with the voice (wheels spin, doors open, wipers swish); a book in English. L1 which part was the verse about; L2 the part, then what it does; L3 «شو غنّينا قبل…؟».
 3. **بطاقات الباصات** — wide puzzle cards: the matching half flies into the empty slot. L1 colour; L2 number + colour («تلات باصات حمر»); L3 part + number + colour («دواليب باصين حمر»).
 4. **مشوار الباص** — a board through the town (school, bank, bakery, pharmacy…). L1 tap where the bus will stop; L2 pick the bus colour, then the dice number, and it hops along counting; L3 who got off, where, and why («تيتا نزلت عند الفرن لتشتري خبز»).
 

@@ -379,5 +379,16 @@ for(const[o,v]of Object.entries(D.objects))assert.ok(Object.values(D.objects).fi
 }
 // A step with several answers must wait for all of them.
 for(const l of fs.readdirSync(path.join(root,'lessons'))){const f=path.join(root,'lessons',l,'game.js');if(!fs.existsSync(f))continue;const s=fs.readFileSync(f,'utf8');if(/\banswers:/.test(s))assert.ok(s.includes('run.got.length<'),l+': a two-answer step ends after one');}
+// The songs shown as a bar of pictures (assets/song-bar.js): files, pictures and moves exist, every card is sung, the words' times rise.
+{const bar=fs.readFileSync(path.join(root,'assets/song-bar.js'),'utf8'),moves=new Set([...bar.slice(bar.indexOf('const ACT={'),bar.indexOf('const STAY=')).matchAll(/(?:^|[ ,;{}])([a-z]+):\(c,n,H/gm)].map(m=>m[1])),singers=['cloe','fola','gero','rami'];let songs=0,cards=0;
+for(const l of fs.readdirSync(path.join(root,'lessons'))){const at=(...f)=>path.join(root,'lessons',l,...f);if(!fs.existsSync(at('song.js')))continue;songs++;
+ const w={},html=fs.readFileSync(at('index.html'),'utf8'),order=['song-bar.css','"song.js"','song-bar.js','game.js"'].map(x=>html.indexOf(x));assert.ok(order.every((x,i)=>x>0&&x>(order[i-1]||0)),l+': song files are missing or in the wrong order in index.html');
+ new Function('window',fs.readFileSync(at('song.js'),'utf8'))(w);const S=w.AURAL_SONG;for(const f of ['song.m4a','song-turn.m4a'])assert.ok(fs.statSync(at('sounds/sy',f)).size>1e5,l+' '+f);assert.equal(S.tile.length,3,l+' tile');
+ const pic=k=>assert.ok(k==='no'||fs.existsSync(k.startsWith('ps/')?path.join(root,'lessons/play-sounds/img',k.slice(3)+'.webp'):path.join(root,'images/cards',k+'.webp')),`${l}: no picture ${k}`);S.tile.forEach(pic);
+ let end=0,asks=0;S.lines.forEach((L,i)=>{const tag=`${l} line ${i+1}`,last={};assert.ok(L.say&&L.who.every(x=>singers.includes(x)),tag);assert.ok(L.cards.length>1&&L.cards.length<6,tag+': 2 to 5 cards');
+  L.cards.forEach((c,k)=>{const[n,m='pop']=c.split(':');n.split(/[+>]/).forEach(pic);assert.ok(moves.has(m),`${tag}: no move ${m}`);assert.ok(L.sung.some(q=>q[0]===k),`${tag}: card ${k+1} is never sung`);cards++;});
+  assert.ok(L.sung[0][1]>=end-.01,tag+': starts before the line before it ends');for(const[c,t,e,who,ask]of L.sung){assert.ok(L.cards[c]&&L.who[who],tag+' word');assert.ok(e>t&&e<=S.sec&&t>=(last[who]??0),`${tag}: word at ${t}`);last[who]=t;end=Math.max(end,e);asks+=ask;}});
+ assert.ok(asks,l+': the child has no words in «دورك»');if(w.AURAL_SONG.lines[0].from!=null)assert.ok(S.lines.every((L,i)=>L.from<L.sung[0][1]&&(!i||L.from>S.lines[i-1].from)),l+': verse starts');}
+assert.ok(songs>19,'songs');console.log(`PASS: ${songs} songs as picture bars, ${cards} cards, all pictures, moves, sounds and times in place.`);}
 execFileSync(process.execPath,[path.join(root,'scripts/sounds-list.cjs'),'--check'],{stdio:'inherit'});
 console.log(`PASS: lesson 4 has ${D.sounds.length} sounds, all rounds and pictures complete, sounds.txt up to date.`);

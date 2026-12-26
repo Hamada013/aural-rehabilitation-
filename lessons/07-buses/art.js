@@ -187,6 +187,15 @@ const UI={
 };
 const icon=(id,cls='icon')=>`<svg class="${cls}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">${UI[id]||''}</svg>`;
 
+/* the therapist's own picture cards where there is one (assets/real-pics.js) */
+window.REAL_PICS?.(PLACE,{school:'school',shop:'shop',bakery:'bakery',pharmacy:'pharmacy',hospital:'hospital',fire:'fire-station',police:'police',park:'park',pool:'pool',home:'house'});
+window.REAL_PICS?.(TH,{money:'money',medicine:'medicine',bread:'bread',bag:'bag',popcorn:'popcorn'});
+window.REAL_PICS?.(PCARD,{wheels:'wheel',door:'bus-door',windows:'bus-windows',light:'headlight',mirror:'bus-mirror'});
+// the same cards as in the song's bar (song.js)
+window.REAL_PICS?.(SPART,{wheels:'wheel',doors:'bus-door',people:'people',wipers:'wipers',horn:'horn',babies:'baby-sit',mums:'mum',driver:'driver'});
+window.REAL_PICS?.(ACT,{babies:'baby-cry',mums:'shh',driver:'bus-stop'});
+window.REAL_PICS?.(PLACE,{bank:'bank',post:'post-office',cinema:'cinema'});
+window.REAL_PICS?.(TH,{letter:'letter'});
 window.BUSES_ART={bus,part,passenger:passengerArt,busCard,buses,chips,song,songPart,songAct,place,thing,token,dice,hero,icon,
  parts:Object.keys(PCARD),songs:Object.keys(SONG),places:Object.keys(PLACE),things:Object.keys(TH)};
 })();

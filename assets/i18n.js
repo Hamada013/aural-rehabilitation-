@@ -61,6 +61,9 @@ const D={
  rateTitle:['تقييم المعالج','Therapist rating'],rateHint:['٨٠٪ = تحقق الهدف','80% = goal achieved'],rateAria:['نسبة تحقيق الهدف','How well the goal is achieved'],
  pagePrev:['الصفحة السابقة','Previous page'],pageNext:['الصفحة التالية','Next page'],storyEnd:['انتهت القصة','The end'],childRepeated:['الطفل كرّر','The child repeated'],said:['كرّر','Said it'],
  stationDone:['انتهت المحطة','Station finished'],listen:['استمع','Listen'],
+ // the lesson's song
+ song:['أغنية الدرس','The lesson’s song'],songPlay:['شغّل الأغنية','Play the song'],songPause:['إيقاف','Pause'],songAgain:['الأغنية مرّة أخرى','The song again'],songPrev:['السطر السابق','Previous line'],songNext:['السطر التالي','Next line'],songTurn:['دورك','Your turn'],
+ songFail:['تعذّر تحميل الأغنية. حاول مرة أخرى عند توفّر الإنترنت.','Couldn’t load the song. Try again when you are online.'],
  // parent guide
  guide:['دليل الأهل','Parents’ guide'],guideFor:['دليل الأهل · {station}','Parents’ guide · {station}'],
  gGoal:['ماذا سنتعلّم','What we are learning'],gHome:['كيف نلعبها في البيت','How to play it at home'],gSay:['أمثلة لما نقوله','Example of what to say'],gTip:['نصيحة لينجح','Tip for success'],

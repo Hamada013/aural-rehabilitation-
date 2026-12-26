@@ -8,7 +8,7 @@
 // The parents' strategies (one per station's coaching card), plain standard Arabic + English.
 const COACH={
  listen:{name:'الاستماع أولاً',nameEn:'Listening first',tip:'قولوا الكلمة قبل أن تُروه الشيء. لتعمل أذنه أولاً، ثم عيناه.',tipEn:'Say the word before you show the thing. Ears first, eyes second.'},
- talk:{name:'تحدّثوا، تحدّثوا، تحدّثوا',nameEn:'Talk, talk, talk',tip:'تحدّثوا عن كل ما تفعلونه: «نضع الموزة… الدب جائع… نام نام!»',tipEn:'Talk about everything you do: “We put the banana… teddy is hungry… yum yum!”'},
+ talk:{name:'تحدّثوا، تحدّثوا، تحدّثوا',nameEn:'Talk, talk, talk',tip:'تحدّثوا عن كل ما تفعلونه: «نضع الموزة… الدب جائع… نم نم!»',tipEn:'Talk about everything you do: “We put the banana… teddy is hungry… yum yum!”'},
  highlight:{name:'إبراز الصوت',nameEn:'Acoustic highlighting',tip:'صوت غنائي، أبطأ قليلاً، مع التشديد على الكلمة المهمة ووضعها في آخر الجملة.',tipEn:'Sing-song voice, a little slower, stress the key word and put it last.'},
  hooks:{name:'كلمات الانتباه',nameEn:'Auditory hooks',tip:'«انظر!» «واو!» «أوبّا!» قبل الكلمة تنبّه الأذن لتسمع ما بعدها.',tipEn:'“Look!” “Wow!” “Uh-oh!” before a word wake the ears up for what comes next.'},
  wait:{name:'انتظروا… وانتظروا أكثر',nameEn:'Wait, wait and wait some more',tip:'بعد أن تتكلّموا، عدّوا إلى عشرة في سرّكم وانظروا إليه مبتسمين. أي صوت أو إشارة منه هو دوره.',tipEn:'After you talk, count to ten silently and look at them, smiling. Any sound or gesture is their turn.'},
@@ -21,11 +21,11 @@ const it=(pic,l1,l2,l1En,l2En)=>({pic,l1,l2,l1En,l2En});
 const LESSONS={
  'b-routines':{hero:'routines',stations:[
   {id:'snack',title:'وقت الأكل',titleEn:'Snack time',icon:'snack',coach:'listen',scene:'bear',target:'فم الدب',items:[
-   it('food:apple','نام نام… تفاحة!','أعطِ الدبدوب التفاحة.','Yum yum… an apple!','Give teddy the apple.'),
-   it('food:banana','نام نام… موزة!','أعطِ الدبدوب الموزة.','Yum yum… a banana!','Give teddy the banana.'),
+   it('food:apple','نم نم… تفاحة!','أعطِ الدبدوب التفاحة.','Yum yum… an apple!','Give teddy the apple.'),
+   it('food:banana','نم نم… موزة!','أعطِ الدبدوب الموزة.','Yum yum… a banana!','Give teddy the banana.'),
    it('food:biscuit','قرمش قرمش… بسكويتة!','أعطِ الدبدوب البسكويتة.','Crunch crunch… a biscuit!','Give teddy the biscuit.'),
    it('food:milk','يم يم… حليب!','أعطِ الدبدوب الحليب.','Yum yum… milk!','Give teddy the milk.'),
-   it('food:bread','نام نام… خبز!','أعطِ الدبدوب الخبز.','Yum yum… bread!','Give teddy the bread.')]},
+   it('food:bread','نم نم… خبز!','أعطِ الدبدوب الخبز.','Yum yum… bread!','Give teddy the bread.')]},
   {id:'bath',title:'وقت الحمّام',titleEn:'Bath time',icon:'bath',coach:'highlight',scene:'tub',items:[
    it('animal:cow','مووووووو','ضع البقرة في الحمّام.','Mooooo','Put the cow in the bath.'),
    it('animal:dog','هاو هاو!','ضع الكلب في الحمّام.','Woof woof!','Put the dog in the bath.'),
@@ -37,7 +37,9 @@ const LESSONS={
    it('doll:awake','استيييقظ!','نوّم الطفل.','Wake up!','Put the baby to bed.'),
    it('sleeper:bear','شششش… نام نام','نوّم الدبدوب.','Shhh… night night','Put teddy to bed.'),
    it('sleeper:cat','استيييقظ!','نوّم القطة.','Wake up!','Put the cat to bed.')],
-   l1pair:{'sleeper:bear':'doll:sleep','sleeper:cat':'doll:awake'}},
+   // Level 1 has only two sounds here (sleep, wake up), so each round is one sleeping and one awake child, never two right answers.
+   l1pic:{'sleeper:bear':'doll:sleep2','sleeper:cat':'doll:awake2'},
+   l1pair:{'doll:sleep':'doll:awake','doll:awake':'doll:sleep','sleeper:bear':'doll:awake2','sleeper:cat':'doll:sleep2'}},
   {id:'monkeys',title:'خمسة قرود',titleEn:'Five little monkeys',icon:'song',coach:'closure',scene:'song',song:'monkeys'}
  ]},
  'b-mess':{hero:'mess',stations:[
@@ -53,12 +55,12 @@ const LESSONS={
    it('part:ears','اسمع… الأذنان.','أين الأذنان؟','Listen… the ears.','Where are the ears?'),
    it('part:hair','شعر شعر شعر.','أين الشعر؟','Hair, hair, hair.','Where is the hair?')]},
   {id:'story',title:'الفأرة الطبّاخة',titleEn:'The little cook mouse',icon:'story',coach:'same',scene:'book',pages:[
-   {pic:'mess:cake',text:'الفأرة تريد أن تصنع كعكة. نام نام!',textEn:'Mouse wants to make a cake. Yum yum!',q:'أين الكعكة؟',qEn:'Where is the cake?',ans:'mess:cake',alt:['mess:egg','mess:flour']},
+   {pic:'mess:cake',text:'الفأرة تريد أن تصنع كعكة. نم نم!',textEn:'Mouse wants to make a cake. Yum yum!',q:'أين الكعكة؟',qEn:'Where is the cake?',ans:'mess:cake',alt:['mess:egg','mess:flour']},
    {pic:'mess:egg',text:'أوبّا! انكسرت البيضة. طق!',textEn:'Uh-oh! The egg broke. Crack!',q:'أين البيضة؟',qEn:'Where is the egg?',ans:'mess:egg',alt:['mess:milk','mess:cake']},
    {pic:'mess:milk',text:'أوبّا! انسكب الحليب. شششش!',textEn:'Uh-oh! The milk spilled. Splash!',q:'أين الحليب؟',qEn:'Where is the milk?',ans:'mess:milk',alt:['mess:flour','mess:egg']},
    {pic:'mess:flour',text:'أوبّا! وقع الطحين. بوووف!',textEn:'Uh-oh! The flour fell. Poof!',q:'أين الطحين؟',qEn:'Where is the flour?',ans:'mess:flour',alt:['mess:cake','mess:milk']},
    {pic:'animal:dog',text:'من يساعد الفأرة؟ الكلب! هاو هاو!',textEn:'Who will help Mouse? Dog! Woof woof!',q:'أين الكلب؟',qEn:'Where is the dog?',ans:'animal:dog',alt:['animal:cat','animal:sheep']},
-   {pic:'mess:wipe',text:'امسح امسح امسح… انتهى! نام نام كعكة.',textEn:'Wipe, wipe, wipe… all done! Yum yum, cake.',q:'أين الفأرة؟',qEn:'Where is the mouse?',ans:'mess:mouse',alt:['animal:dog','animal:cat']}]},
+   {pic:'mess:wipe',text:'امسح امسح امسح… انتهى! نم نم كعكة.',textEn:'Wipe, wipe, wipe… all done! Yum yum, cake.',q:'أين الفأرة؟',qEn:'Where is the mouse?',ans:'mess:mouse',alt:['animal:dog','animal:cat']}]},
   {id:'clean',title:'نرتّب',titleEn:'Cleaning up',icon:'clean',coach:'wait',scene:'table',items:[
    it('mess:wipe','امسح امسح امسح','امسح الطاولة.','Wipe wipe wipe','Wipe the table.'),
    it('mess:clean','انتهى! ذهب الوسخ.','أين الطاولة النظيفة؟','All gone!','Where is the clean table?'),
@@ -84,7 +86,7 @@ const LESSONS={
    it('act:jump','هوب هوب هوب!','من يقفز؟','Hop hop hop!','Who is jumping?'),
    it('act:run','هيا هيا… ركض!','من يركض؟','Run run run!','Who is running?'),
    it('act:sleep','شششش… نائم.','من ينام؟','Shhh… sleeping.','Who is sleeping?'),
-   it('act:eat','نام نام… يأكل.','من يأكل؟','Yum yum… eating.','Who is eating?'),
+   it('act:eat','نم نم… يأكل.','من يأكل؟','Yum yum… eating.','Who is eating?'),
    it('act:clap','تصفيق! تصفيق!','من يصفّق؟','Clap clap!','Who is clapping?'),
    it('act:drink','غُلغُل غُلغُل… يشرب.','من يشرب؟','Glug glug… drinking.','Who is drinking?')]}
  ]}

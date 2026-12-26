@@ -93,5 +93,8 @@ const UI={
  who21:'<circle cx="8" cy="8" r="4"/><path d="M2 20q0-7 6-7M14 10h7v10h-7zM17.500 13v4"/>',sun21:'<circle cx="8" cy="9" r="4"/><path d="M8 1v2M1 9h2M8 15v2M18 8v13M12.500 11l11 7M23.500 11l-11 7"/>',guess21:'<path d="M8 9q0-5 4-5t4 4q0 3-4 5v3M12 20v.1"/>',book:'<path d="M12 6q-4-3-9-2v14q5-1 9 2 4-3 9-2V4q-5-1-9 2zM12 6v14"/>',shirt:'<path d="M8 4q4 4 8 0l6 4-3 5-3-1v9H8v-9l-3 1-3-5z"/>'
 };
 const icon=(id,cls='icon')=>`<svg class="${cls}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">${UI[id]||''}</svg>`;
+/* the therapist's own picture cards where there is one (assets/real-pics.js) */
+window.REAL_PICS?.(S,{hot:'weather-hot',cold:'weather-cold',spring:'spring',summer:'summer',autumn:'autumn',winter:'winter'},120,90);
+window.REAL_PICS?.(AC,{bike:'bicycle',ball:'ball',kite:'kite',plant:'plant'});
 window.CLOTHES_ART={item,many,kid,dancer,doll,scene,act,hero,icon,items:Object.keys(I),colours:Object.keys(COL),scenes:Object.keys(S),acts:Object.keys(AC),poses:Object.keys(A2),fits:Object.keys(FIT)};
 })();

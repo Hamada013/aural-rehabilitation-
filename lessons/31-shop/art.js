@@ -70,10 +70,11 @@ const SHIRT={sami:'#6cc08b',mum:'#e5646e',dad:'#4f9bd9',girl:'#f6c94c',granny:'#
 // a standing person, 60 wide × 120 high; arms: 'down' | 'up' | 'out' | 'wave'
 const body=(who,arms='down',s=1)=>{const c=SHIRT[who],tall=who==='sami'||who==='girl'?.82:1,A={down:['M18 52L10 82','M42 52l8 30'],up:['M18 52L6 22','M42 52l12-30'],out:['M18 52L0 62','M42 52l18 10'],wave:['M18 52L10 82','M42 52l14-26']}[arms];
  return`<g transform="scale(${s*tall}) translate(0 ${120*(1-tall)/tall*0})">`+ln('M24 92v26M36 92v26',10)+ln('M24 92v26M36 92v26',5.5,who==='mum'||who==='girl'||who==='granny'?'#3d4650':'#4f74a8')+p('M14 46h32l4 50H10z',c)+A.map(d=>ln(d,9)+ln(d,4.5,SK)).join('')+`<g transform="translate(-20 -18) scale(1)">${head(HEAD[who],50,42)}</g>`+'</g>';};
-const RAB=(s=1)=>`<g transform="scale(${s})">`+p('M10 22Q4 0 12 0t8 22zM26 22q-2-22 6-22t6 22z','#fffdf7')+p('M12 6q0 10 2 14M30 6q0 10-2 14','none')+el(24,30,15,14,'#fffdf7')+eye(19,29,2.200)+eye(29,29,2.200)+el(24,35,2.500,2,'#f2a7b8')+p('M12 42h24l3 18H9z','#e5646e')+p('M12 58h10v12H12zM26 58h10v12H26z','#4f9bd9')+'</g>';
-const CAT=(s=1)=>`<g transform="scale(${s})">`+ln('M44 40q14-4 12-22',6)+ln('M44 40q14-4 12-22',3,'#f08a3c')+el(30,44,20,14,'#f08a3c')+ln('M22 34v18M30 32v22M38 34v18',2.400,'#c2621f')+p('M6 18L8 4l8 8zM26 18L24 4l-8 8z','#f08a3c')+el(16,22,12,11,'#f08a3c')+eye(12,21,2)+eye(20,21,2)+el(16,26,2,1.600,'#e5646e')+ln('M4 26l-6-1M28 26l6-1',1.200)+'</g>';
-const HORSE=(c='#a87b5a',s=1)=>`<g transform="scale(${s})">`+ln('M20 56v34M30 58v32M66 58v32M76 56v34',9)+ln('M20 56v34M30 58v32M66 58v32M76 56v34',5,c)+p('M84 46q14 6 12 28',c,'fill="none"')+ln('M84 46q14 6 10 30',6,'#5c3b23')+el(48,48,36,18,c)+p('M16 44Q8 30 6 14q8-14 22-6 4 10-2 28z',c)+p('M4 16q-6 8 0 14 6 2 10-2',c)+ln('M12 8q8 6 16 6M14 16q6 6 14 4',3,'#5c3b23')+p('M16 2l3 8-6-2z',c)+eye(14,14,2.400)+'</g>';
-const CAR=(c='#e5646e',s=1)=>`<g transform="scale(${s})">`+(c=>p('M16 36q6-18 16-18h16q10 0 18 18 12 2 12 14v10H2V48q0-10 14-12z',c)+p('M24 35q4-11 10-11h4v11zM43 24h5q6 0 11 11H43z','#cdeefa')+[20,60].map(x=>el(x,60,10,10,D)+el(x,60,4,4,'#c7d0d8')).join('')+p('M70 44h7v7h-7z','#fffdf7'))(c)+'</g>';
+// Cards in the story pages too; the covers (made without cards) keep the drawings.
+const RAB=(s=1)=>window.REAL_IMG?`<g transform="scale(${s})">${REAL_IMG('toy-rabbit',48,72,0,0)}</g>`:`<g transform="scale(${s})">`+p('M10 22Q4 0 12 0t8 22zM26 22q-2-22 6-22t6 22z','#fffdf7')+p('M12 6q0 10 2 14M30 6q0 10-2 14','none')+el(24,30,15,14,'#fffdf7')+eye(19,29,2.200)+eye(29,29,2.200)+el(24,35,2.500,2,'#f2a7b8')+p('M12 42h24l3 18H9z','#e5646e')+p('M12 58h10v12H12zM26 58h10v12H26z','#4f9bd9')+'</g>';
+const CAT=(s=1)=>window.REAL_IMG?`<g transform="scale(${s})">${REAL_IMG('cat',60,60,0,0)}</g>`:`<g transform="scale(${s})">`+ln('M44 40q14-4 12-22',6)+ln('M44 40q14-4 12-22',3,'#f08a3c')+el(30,44,20,14,'#f08a3c')+ln('M22 34v18M30 32v22M38 34v18',2.400,'#c2621f')+p('M6 18L8 4l8 8zM26 18L24 4l-8 8z','#f08a3c')+el(16,22,12,11,'#f08a3c')+eye(12,21,2)+eye(20,21,2)+el(16,26,2,1.600,'#e5646e')+ln('M4 26l-6-1M28 26l6-1',1.200)+'</g>';
+const HORSE=(c='#a87b5a',s=1)=>window.REAL_IMG?`<g transform="scale(${s})">${c==='#8a5a3b'?REAL_IMG('horse',100,94):`<g transform="translate(100 0) scale(-1 1)">${REAL_IMG('pony',100,94)}</g>`}</g>`:`<g transform="scale(${s})">`+ln('M20 56v34M30 58v32M66 58v32M76 56v34',9)+ln('M20 56v34M30 58v32M66 58v32M76 56v34',5,c)+p('M84 46q14 6 12 28',c,'fill="none"')+ln('M84 46q14 6 10 30',6,'#5c3b23')+el(48,48,36,18,c)+p('M16 44Q8 30 6 14q8-14 22-6 4 10-2 28z',c)+p('M4 16q-6 8 0 14 6 2 10-2',c)+ln('M12 8q8 6 16 6M14 16q6 6 14 4',3,'#5c3b23')+p('M16 2l3 8-6-2z',c)+eye(14,14,2.400)+'</g>';
+const CAR=(c='#e5646e',s=1)=>window.REAL_IMG?`<g transform="scale(${s})">${REAL_IMG('car',80,72,0,6)}</g>`:`<g transform="scale(${s})">`+(c=>p('M16 36q6-18 16-18h16q10 0 18 18 12 2 12 14v10H2V48q0-10 14-12z',c)+p('M24 35q4-11 10-11h4v11zM43 24h5q6 0 11 11H43z','#cdeefa')+[20,60].map(x=>el(x,60,10,10,D)+el(x,60,4,4,'#c7d0d8')).join('')+p('M70 44h7v7h-7z','#fffdf7'))(c)+'</g>';
 
 Object.assign(HEAD,{butcher:'dad',baker:'grandpa',seller:'grandma'});Object.assign(SHIRT,{butcher:'#f2a7b8',baker:'#fffdf7',seller:'#6cc08b'});
 const F=(id,x,y,w)=>window.FOOD_ART.food(id).replace('<svg ',`<svg x="${x}" y="${y}" width="${w}" height="${w}" `);
@@ -93,9 +94,11 @@ const room=(wall,floor)=>`<rect width="160" height="110" rx="12" fill="${wall}"/
 const shop=c=>room('#fdf3e3','#e9d7bd')+[0,1,2,3,4,5,6,7].map(i=>`<path d="M${i*20} 0h20v14q-10 8-20 0z" fill="${i%2?'#fffdf7':c}" stroke="${K}" stroke-width="1.600"/>`).join('');
 const counter=(x,w,c='#c98f5b')=>p(`M${x} 66h${w}v30H${x}z`,c)+ln(`M${x} 74h${w}`,2,'#8a5a3b');
 const box=(x,y,list)=>p(`M${x} ${y}h40v16H${x}z`,'#c98f5b')+list.map((f,i)=>F(f,x+2+i*12,y-12,18)).join('');
+window.REAL_PICS?.(OB,{chicken:'chicken',bread:'bread',banana:'banana',apple:'apple',egg:'egg',milk:'milk',money:'money',icecream:'icecream',basket:'basket-empty'});
+window.REAL_PICS?.(OB,{trolley:'trolley',list:'shopping-list',rabbit:'toy-rabbit'});
 const SC={
  list:room('#fde9c8','#d9c39a')+put(body('mum','out'),18,6,.72)+p('M70 66h70v8H70z','#a87b5a')+ln('M80 74v20M130 74v20',4,'#8a5a3b')+put(OB.list,76,40,.32)+put(body('sami','out'),110,14,.62)+put(OB.basket,124,58,.34),
- butcher:shop('#e5646e')+put(body('butcher','out'),62,14,.66)+counter(30,100,'#fffdf7')+F('chicken',70,44,30)+put(body('mum','out'),2,22,.62),
+ butcher:shop('#e5646e')+put(body('butcher','out'),62,14,.66)+counter(30,100,'#fffdf7')+F('chicken',70,44,30)+put(body('mum','out'),8,22,.62),
  baker:shop('#f08a3c')+p('M96 70V40q20-22 40 0v30z','#3d4650')+ln('M104 60q12-8 24 0',4,'#f08a3c')+put(body('baker','wave'),40,14,.66)+counter(20,140)+F('bread',38,48,26)+F('bread',66,48,26),
  veg:shop('#6cc08b')+box(14,72,['banana','banana','banana'])+box(62,72,['apple','apple','apple'])+box(110,72,['orange','orange','orange'].map(()=>'carrot'))+put(body('seller','wave'),104,8,.6)+put(body('sami','out'),20,10,.56),
  apples:room('#fdf3e3','#e9d7bd')+put(body('sami','out'),16,8,.72)+[0,1,2,3,4].map(i=>F('apple',58+i*19,58,22)).join(''),
@@ -103,7 +106,7 @@ const SC={
  eggs:room('#fdf3e3','#e9d7bd')+put(body('sami','up'),22,10,.66)+p('M70 92q14-10 30-2 12 4 26-2l-2 6H72z','#fffdf7')+el(98,90,9,5,'#f6c94c')+ln('M84 80l-4-8M98 76v-8M112 80l4-8',2.400,'#f0b04c')+put(RAB(.6),124,58),
  pay:shop('#4f9bd9')+put(body('seller','wave'),96,14,.64)+counter(70,90)+put(OB.money,76,40,.36)+put(body('mum','out'),14,10,.7),
  treat:room('#e8f4fb','#8fd19e')+put(body('sami','up'),46,4,.78)+put(OB.icecream,74,-2,.5),
- home:room('#cdeefa','#8fd19e')+p('M96 30l30-24 30 24v62H96z','#f6c94c')+p('M116 60h20v32h-20z','#a87b5a')+put(body('mum','wave'),8,8,.7)+put(body('sami','out'),52,22,.56)+put(OB.basket,56,60,.4)+F('bread',62,54,14)+F('banana',74,54,14)
+ home:room('#cdeefa','#8fd19e')+p('M96 30l30-24 30 24v62H96z','#f6c94c')+p('M116 60h20v32h-20z','#a87b5a')+put(body('mum','wave'),8,8,.7)+put(body('sami','out'),52,22,.56)+F('bread',58,66,16)+F('banana',71,66,16)+put(OB.basket,56,60,.4)
 };
 const page=id=>scene(SC[id]);
 const who=id=>HEAD[id]?svg(id==='sami'?'6 -6 44 66':'4 -8 56 80',body(id,'wave'),'who-art'):obj(id);
@@ -116,5 +119,6 @@ const UI={
  story30:'<path d="M12 6q-4-3-9-2v14q5-1 9 2 4-3 9-2V4q-5-1-9 2zM12 6v14"/>',words30:'<rect x="3" y="3" width="8" height="8" rx="2"/><rect x="13" y="3" width="8" height="8" rx="2"/><rect x="3" y="13" width="8" height="8" rx="2"/><rect x="13" y="13" width="8" height="8" rx="2"/>',events30:'<rect x="2" y="5" width="20" height="14" rx="2"/><path d="M6 15l4-4 3 3 3-4 3 5"/>',order30:'<path d="M4 6h3M4 12h3M4 18h3M10 6h10M10 12h10M10 18h10"/>',book:'<path d="M12 6q-4-3-9-2v14q5-1 9 2 4-3 9-2V4q-5-1-9 2zM12 6v14"/>'
 };
 const icon=(id,cls='icon')=>`<svg class="${cls}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">${UI[id]||''}</svg>`;
+/* the therapist's own picture cards where there is one (assets/real-pics.js) */
 window.SHOP_ART={obj,who,page,hero,icon,objects:Object.keys(OB),pages:Object.keys(SC)};
 })();

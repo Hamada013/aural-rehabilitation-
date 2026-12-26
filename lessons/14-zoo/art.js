@@ -75,5 +75,9 @@ const UI={
  map14:'<path d="M3 6l6-2 6 2 6-2v14l-6 2-6-2-6 2zM9 4v14M15 6v14"/>',book:'<path d="M12 6q-4-3-9-2v14q5-1 9 2 4-3 9-2V4q-5-1-9 2zM12 6v14"/>',path:'<path d="M5 19q8 0 8-6t6-8"/><circle cx="5" cy="19" r="2.500"/><circle cx="19" cy="5" r="2.500"/>',cards:'<rect x="4" y="6" width="10" height="14" rx="2"/><path d="M9 4h9a2 2 0 0 1 2 2v11M9 11v.1M9 15v-1"/>',zoo:'<circle cx="12" cy="13" r="7"/><circle cx="6" cy="6" r="2.500"/><circle cx="18" cy="6" r="2.500"/><path d="M9.500 12v.1M14.500 12v.1M10 16q2 2 4 0"/>'
 };
 const icon=(id,cls='icon')=>`<svg class="${cls}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">${UI[id]||''}</svg>`;
+/* the therapist's own picture cards where there is one (assets/real-pics.js) */
+window.REAL_PICS?.(AN,{lion:'lion',elephant:'elephant',giraffe:'giraffe',bear:'brown-bear',tiger:'tiger',zebra:'zebra',crocodile:'crocodile',kangaroo:'kangaroo',rhino:'rhino',seal:'seal',flamingo:'flamingo',panda:'panda'},100);
+window.REAL_PICS?.(OB,{tree:'tree',ball:'ball',shoe:'shoes',car:'car'},100);
+window.REAL_PICS?.(AN,{monkey:'monkey',camel:'camel'},100);
 window.ZOO_ART={animal,thing,does,cage,ticket,hero,icon,animals:Object.keys(AN),things:Object.keys(OB),acts:Object.keys(DO),colours:Object.keys(COL),shapes:Object.keys(SH)};
 })();

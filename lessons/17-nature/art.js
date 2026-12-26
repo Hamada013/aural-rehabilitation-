@@ -79,5 +79,9 @@ const UI={
  cards17:'<rect x="4" y="6" width="10" height="14" rx="2"/><path d="M9 4h9a2 2 0 0 1 2 2v11M9 11v.1M9 15v-1"/>',walk17:'<circle cx="13" cy="4" r="2"/><path d="M13 7l-2 6 4 3v5M11 13l-3 8M13 8l4 3M12 8l-4 3"/>',sense17:'<path d="M2 12s4-6 10-6 10 6 10 6-4 6-10 6-10-6-10-6z"/><circle cx="12" cy="12" r="3"/>',basket17:'<path d="M3 10h18l-3 10H6zM7 10q0-6 5-6t5 6"/>',leaf:'<path d="M5 19q-2-14 14-15 1 16-14 15zM5 19l8-8"/>'
 };
 const icon=(id,cls='icon')=>`<svg class="${cls}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">${UI[id]||''}</svg>`;
+/* the therapist's own picture cards where there is one (assets/real-pics.js) */
+window.REAL_PICS?.(N,{tree:'tree',river:'river',sun:'sun',moon:'moon'});
+window.REAL_PICS?.(S,{wind:'wind',waterfall:'waterfall',rose:'tulip',apple:'apple',fire:'hot',moon:'moon',sun:'sun',stone:'stone',cloud:'cloud',honey:'honey'});
+window.REAL_PICS?.(N,{flower:'flower',stone:'stone',stick:'stick'});
 window.NATURE_ART={nature,kid,place,there,arrive,sense,hero,icon,things:Object.keys(N),places:Object.keys(PL),senses:Object.keys(S),colours:Object.keys(COL)};
 })();

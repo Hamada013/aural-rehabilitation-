@@ -32,7 +32,7 @@ Columns: file, spoken line, English, use, written line.
 20.m4a	وين الدينات؟	Where are the ears?	(Painting faces · L2)	أين الأذنان؟
 21.m4a	شعر شعر شعر.	Hair, hair, hair.	(Painting faces · L1)	شعر شعر شعر.
 22.m4a	وين الشعر؟	Where is the hair?	(Painting faces · L2)	أين الشعر؟
-23.m4a	الفارة بدها تعمل كعكة. نام نام!	Mouse wants to make a cake. Yum yum!	(The little cook mouse · page)	الفأرة تريد أن تصنع كعكة. نام نام!
+23.m4a	الفارة بدها تعمل كعكة. نم نم!	Mouse wants to make a cake. Yum yum!	(The little cook mouse · page)	الفأرة تريد أن تصنع كعكة. نم نم!
 24.m4a	وين الكعكة؟	Where is the cake?	(The little cook mouse · question)	أين الكعكة؟
 25.m4a	أوبّا! انكسرت البيضة. طق!	Uh-oh! The egg broke. Crack!	(The little cook mouse · page)	أوبّا! انكسرت البيضة. طق!
 26.m4a	وين البيضة؟	Where is the egg?	(The little cook mouse · question)	أين البيضة؟
@@ -42,7 +42,7 @@ Columns: file, spoken line, English, use, written line.
 30.m4a	وين الطحين؟	Where is the flour?	(The little cook mouse · question)	أين الطحين؟
 31.m4a	مين بيساعد الفارة؟ الكلب! هاو هاو!	Who will help Mouse? Dog! Woof woof!	(The little cook mouse · page)	من يساعد الفأرة؟ الكلب! هاو هاو!
 32.m4a	وين الكلب؟	Where is the dog?	(The little cook mouse · question)	أين الكلب؟
-33.m4a	امسح امسح امسح… خلص! نام نام كعكة.	Wipe, wipe, wipe… all done! Yum yum, cake.	(The little cook mouse · page)	امسح امسح امسح… انتهى! نام نام كعكة.
+33.m4a	امسح امسح امسح… خلص! نم نم كعكة.	Wipe, wipe, wipe… all done! Yum yum, cake.	(The little cook mouse · page)	امسح امسح امسح… انتهى! نم نم كعكة.
 34.m4a	وين الفارة؟	Where is the mouse?	(The little cook mouse · question)	أين الفأرة؟
 35.m4a	امسح امسح امسح	Wipe wipe wipe	(Cleaning up · L1)	امسح امسح امسح
 36.m4a	امسح الطاولة.	Wipe the table.	(Cleaning up · L2)	امسح الطاولة.

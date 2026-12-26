@@ -63,7 +63,7 @@ const head=(m,x=50,y=42)=>{const glasses=ln(`M${x-13} ${y+1}h6M${x+7} ${y+1}h6M$
  const F={grandpa:face(x,y,0).replace(/#6b4a32/g,'#e8ecef')+glasses+ln(`M${x-7} ${y+12}q7-3 14 0`,3,'#e8ecef'),grandma:el(x,y-21,9,8,GREY)+face(x,y,1).replace(/#3d4650/g,GREY)+glasses,dad:face(x,y,0)+ln(`M${x-6} ${y+8}q6-3 12 0`,3,'#6b4a32'),mum:face(x,y,3),brother:face(x,y,2),sister:face(x,y,1)+el(x-22,y-6,6,9,HAIR[1])+el(x+22,y-6,6,9,HAIR[1])+p(`M${x+10} ${y-20}l8-4v8z`,'#e5646e'),baby:el(x,y,17,16,SK)+ln(`M${x} ${y-16}q4-6 0-8`,2.6,'#d9a441')+eye(x-6,y+2,2.4)+eye(x+6,y+2,2.4)+el(x,y+9,3,2.4,'#f2a7b8')+`<circle cx="${x-11}" cy="${y+7}" r="2.600" fill="#f2a7b8"/><circle cx="${x+11}" cy="${y+7}" r="2.600" fill="#f2a7b8"/>`};
  return F[m];};
 const BODY={grandpa:['#8a6a48',1],grandma:['#9b7fd1',1],dad:['#4f9bd9',1],mum:['#e5646e',1],brother:['#6cc08b',.82],sister:['#f6c94c',.82],baby:['#f2a7b8',.72]};
-const figure=m=>{const[c,s]=BODY[m];return`<g transform="translate(${50-50*s} ${98-98*s}) scale(${s})">`+p('M14 98q2-28 36-28t36 28z',c)+(m==='grandpa'?ln('M78 70v28',4,'#a87b5a'):'')+head(m)+'</g>';};
+const figure=m=>{if(window.REAL_IMG)return window.REAL_IMG(m,96,96,2,2);const[c,s]=BODY[m];return`<g transform="translate(${50-50*s} ${98-98*s}) scale(${s})">`+p('M14 98q2-28 36-28t36 28z',c)+(m==='grandpa'?ln('M78 70v28',4,'#a87b5a'):'')+head(m)+'</g>';};
 const person=m=>svg('0 -6 100 104',`<rect x="2" y="-4" width="96" height="100" rx="16" fill="#eaf5fb"/>`+figure(m),'person-art');
 const tree=(spots={})=>svg('0 0 220 200',`<rect width="220" height="200" rx="18" fill="#e4f4ee"/>`+p('M98 200V110h24v90z','#a87b5a')+ln('M110 130L60 96M110 130l50-34M110 160L50 140M110 160l60-20',8,'#a87b5a')+p('M110 6q90 0 96 60 4 50-96 60T14 66Q20 6 110 6z','#8fd19e')+
  Object.entries({top0:[54,8],top1:[112,8],mid0:[54,68],mid1:[112,68],bot0:[26,128],bot1:[84,128],bot2:[142,128]}).map(([k,[x,y]])=>spots[k]?`<g transform="translate(${x} ${y-8}) scale(.56)">${figure(spots[k])}</g>`:`<circle cx="${x+28}" cy="${y+28}" r="22" fill="#ffffffaa" stroke="${K}" stroke-width="2.400" stroke-dasharray="6 6"/>`).join(''),'tree-art');
@@ -97,5 +97,9 @@ const UI={
  tree27:'<path d="M12 22v-8M12 14L7 9M12 14l5-5M12 3a6 6 0 0 0-6 6 4 4 0 0 0 4 4h4a4 4 0 0 0 4-4 6 6 0 0 0-6-6z"/>',baby27:'<circle cx="12" cy="9" r="5"/><path d="M5 21q1-7 7-7t7 7M12 4q2-2 3 0"/>',who27:'<circle cx="8" cy="8" r="4"/><path d="M2 20q0-7 6-7M14 10h7v10h-7z"/>',hand27:'<path d="M7 21v-9M7 12V5a1.500 1.500 0 0 1 3 0v6V3a1.500 1.500 0 0 1 3 0v8V4a1.500 1.500 0 0 1 3 0v8V7a1.500 1.500 0 0 1 3 0v8q0 6-6 6H9q-2 0-2-2"/>',book:'<path d="M12 6q-4-3-9-2v14q5-1 9 2 4-3 9-2V4q-5-1-9 2zM12 6v14"/>'
 };
 const icon=(id,cls='icon')=>`<svg class="${cls}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">${UI[id]||''}</svg>`;
+/* the therapist's own picture cards where there is one (assets/real-pics.js) */
+window.REAL_PICS?.(BI,{nappy:'nappy',bath:'bath',blanket:'blanket',pram:'pram'});
+window.REAL_PICS?.(HD,{ball:'ball',book:'book',apple:'apple',flower:'flower',cup:'glass',balloon:'balloon'});
+window.REAL_PICS?.(BI,{bottle:'bottle',bib:'bib',cot:'cot',rattle:'rattle'});
 window.FAMILY_ART={person,tree,baby,thing,holds,hold,hand,hero,icon,members:Object.keys(BODY),moods:Object.keys(MOOD),things:Object.keys(BI),held:Object.keys(HD),fingers:FING};
 })();

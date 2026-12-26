@@ -101,5 +101,9 @@ const UI={
  hat22:'<path d="M7 15q0-10 5-10t5 10M2 16q10-4 20 0-10 5-20 0z"/>',word22:'<path d="M4 5h16v11H10l-5 4v-4H4zM8 9h8M8 12h5"/>',shoe22:'<path d="M4 6v12h17q0-5-6-6-4-1-5-6-3 2-6 0z"/>',box22:'<circle cx="7" cy="7" r="4"/><path d="M13 3h8v8h-8zM7 13l5 8H2zM17 13v8"/>',book:'<path d="M12 6q-4-3-9-2v14q5-1 9 2 4-3 9-2V4q-5-1-9 2zM12 6v14"/>',hat:'<path d="M7 15q0-10 5-10t5 10M2 16q10-4 20 0-10 5-20 0z"/>'
 };
 const icon=(id,cls='icon')=>`<svg class="${cls}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">${UI[id]||''}</svg>`;
+/* the therapist's own picture cards where there is one (assets/real-pics.js) */
+window.REAL_PICS?.(W2,{door:'door-closed',book:'book',crow:'crow',fire:'hot',donkey:'donkey',train:'train',lemon:'lemon',soap:'soap',tree:'tree',cow:'cow',pen:'pen',dog:'dog',whale:'whale',box:'box',cloud:'cloud',flower:'flower'});
+window.REAL_PICS?.(H,{chef:'hat-chef',fire:'hat-fire',pirate:'hat-pirate',bike:'hat-bike',wizard:'hat-wizard',farmer:'hat-farmer'});
+window.REAL_PICS?.(W2,{olive:'olives',flag:'flag'});
 window.HATS_ART={hat,owner,place,word,shoe,pair,half,shape,hero,icon,hats:Object.keys(H),places:Object.keys(SCN),words:Object.keys(W2),shoes:Object.keys(SH),shapes:Object.keys(SP),colours:Object.keys(COL)};
 })();

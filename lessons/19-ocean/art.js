@@ -95,5 +95,9 @@ const UI={
  sea19:'<path d="M2 14q3-3 5 0t5 0 5 0 5 0M2 19q3-3 5 0t5 0 5 0 5 0M6 8q4-5 9-1l4-2v5l-4-2q-5 4-9 0z"/>',size19:'<circle cx="5" cy="16" r="2.500"/><circle cx="16" cy="12" r="6.500"/>',rod19:'<path d="M4 21L16 3q3 8 2 13a2.500 2.500 0 0 1-5 0"/>',book:'<path d="M12 6q-4-3-9-2v14q5-1 9 2 4-3 9-2V4q-5-1-9 2zM12 6v14"/>',fish:'<path d="M3 12q6-9 13-2l5-4v12l-5-4q-7 7-13-2zM8 11v.1"/>'
 };
 const icon=(id,cls='icon')=>`<svg class="${cls}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">${UI[id]||''}</svg>`;
+/* the therapist's own picture cards where there is one (assets/real-pics.js) */
+window.REAL_PICS?.(AN,{fish:'sea-fish',crab:'crab',dolphin:'dolphin',jelly:'jelly',octopus:'octopus',seahorse:'seahorse',seal:'seal',turtle:'sea-turtle',shark:'shark',star:'starfish',whale:'whale'},100);
+window.REAL_PICS?.(O,{day:'day',night:'night',hot:'hot',cold:'cold',heavy:'heavy',light:'light','door:open':'door-open','door:closed':'door-closed','cup:full':'water-full','cup:empty':'glass','basket:full':'basket-full','basket:empty':'basket-empty','shirt:clean':'shirt-clean','shirt:dirty':'shirt-dirty'});
+window.REAL_PICS?.(O,{'box:open':'box-open','box:closed':'box','shoe:clean':'shoe-clean','shoe:dirty':'shoe-dirty'});
 window.OCEAN_ART={animal,sized,school,opposite,story,hero,icon,animals:Object.keys(AN),sizes:Object.keys(SIZE),opposites:Object.keys(O),scenes:Object.keys(SC),colours:Object.keys(COL)};
 })();

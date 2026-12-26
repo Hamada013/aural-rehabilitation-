@@ -22,7 +22,7 @@ jobs:
       - name: Stage the site
         run: |
           mkdir -p output/pages
-          cp -R index.html manifest.webmanifest sw.js assets icons lessons output/pages/
+          cp -R index.html manifest.webmanifest sw.js assets icons images lessons output/pages/
           touch output/pages/.nojekyll
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3

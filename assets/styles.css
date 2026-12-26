@@ -256,3 +256,5 @@ dialog.print-dialog::backdrop{background:#0f172a55;backdrop-filter:blur(4px)}
 .menu-links .offline-get{position:relative;overflow:hidden;align-items:flex-start;padding:10px 12px;background:#eef6fb;border:2px solid #cfe3f1}.offline-get span{display:grid;gap:2px}.offline-get small{font-weight:500;color:#4f6676}
 .offline-get[data-state=done]{background:#eaf7ef;border-color:#bfe5cc}.offline-get[data-state=done] .ic{color:#2f8f57}.offline-get[data-state=update]{background:#fff5e6;border-color:#f6d39a}
 .offline-bar{position:absolute;inset-inline-start:0;bottom:0;height:4px;width:calc(var(--p,0)*100%);background:#4f9bd9;transition:width .2s}.offline-get[data-state=done] .offline-bar{background:#3fae6a}
+
+.sound-credit{margin:14px 0 0;font-size:.82rem;color:#4d6676;text-align:center}.sound-credit a{color:inherit}

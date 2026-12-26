@@ -119,6 +119,10 @@ const UI={
 };
 const icon=(id,cls='icon')=>`<svg class="${cls}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">${UI[id]||''}</svg>`;
 
+/* the therapist's own picture cards where there is one (assets/real-pics.js) */
+window.REAL_PICS?.(VE,{car:'car',bus:'bus',train:'train',plane:'plane',helicopter:'helicopter',ship:'ship',firetruck:'firetruck',truck:'truck',rowboat:'rowboat',taxi:'taxi',bicycle:'bicycle',balloon:'hot-air',tractor:'tractor'});
+window.REAL_PICS?.(AN,{cat:'cat',dog:'dog',cow:'cow',horse:'horse',goat:'goat',fox:'fox',mouse:'mouse',sheep:'sheep'});
+window.REAL_PICS?.(VE,{motorbike:'motorcycle'});
 window.TRANSPORT_ART={vehicle,animal,place,land,trip,hero,icon,flip,ZONES,SPOTS,
  vehicles:Object.keys(VE),animals:Object.keys(AN),places:Object.keys(PLACE),scenes:Object.keys(SCENE)};
 })();
