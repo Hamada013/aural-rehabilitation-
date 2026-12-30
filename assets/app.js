@@ -4,7 +4,7 @@
 // Lessons come from assets/lessons.js, kids and progress from assets/store.js, words from assets/i18n.js.
 (()=>{
 /* Therapist contact: shown on the dashboard only (info sheet and report). whatsapp: international number, digits only. */
-const CONTACT={name:'أحمد غانم',nameEn:'Ahmad Ghanem',title:'أخصائي النطق واللغة',titleEn:'Speech and Language Pathologist',place:'اللاذقية، سوريا',placeEn:'Latakia, Syria',email:'slp.ahmadghanem@gmail.com',whatsapp:'963988451245'};
+const CONTACT={name:'اختصاصي الكلام واللغة أحمد غانم',nameEn:'SLP. Ahmad Ghanem',title:'اختصاصي الكلام واللغة',titleEn:'Speech and Language Pathologist',place:'اللاذقية، سوريا',placeEn:'Latakia, Syria',email:'slp.ahmadghanem@gmail.com',whatsapp:'963988451245'};
 /* Therapist mode code: a light lock so kids don't switch it on by accident (not a security measure — it lives in this file). */
 const THERAPIST_CODE='013';
 const SOON=2; // locked "coming soon" stops after the last lesson
@@ -213,7 +213,7 @@ function reportHTML(kid,forPrint){
   <h2>${t('rLessons')}</h2><p class="r-legend muted">${t('rLegend')}</p>${openLessons.map(table).join('')}
   <h2>${t('rRecent')}</h2>${recent.length?`<table class="r-table"><thead><tr><th>${t('rDate')}</th><th>${t('rLesson')}</th><th>${t('rLevel')}</th><th>${t('rStation')}</th><th>${t('rResult')}</th></tr></thead><tbody>${recent.map(r=>`<tr><td>${day(r.t)}</td><td>${esc(P(LESSONS.find(l=>l.id===r.l),'title')||r.l)}</td><td>${n(r.v)}</td><td>${esc(stName(r.l,r.s))}</td><td>${stars3(r.stars)} ${n(r.pct)}%</td></tr>`).join('')}</tbody></table>`:`<p class="muted">${t('rNoSessions')}</p>`}
   <h2>${t('rNotes')}</h2>${forPrint?`<p class="r-notes">${esc(kid.notes||'—')}</p>`:`<textarea id="notes" rows="4" placeholder="${t('rNotesPh')}">${esc(kid.notes||'')}</textarea>`}
-  <footer class="r-foot"><b>${esc(C('name'))}</b> · ${esc(C('title'))} · ${esc(C('place'))}<br><span dir="ltr">${esc(CONTACT.email)}${CONTACT.whatsapp?` · +${esc(CONTACT.whatsapp)}`:''}</span></footer>`;
+  <footer class="r-foot"><b>${esc(C('name'))}</b> · ${esc(C('place'))}<br><span dir="ltr">${esc(CONTACT.email)}${CONTACT.whatsapp?` · +${esc(CONTACT.whatsapp)}`:''}</span></footer>`;
 }
 function openReport(){
  if(!S.therapist())return;
@@ -273,7 +273,7 @@ async function reportPdf(kid,kind){
 }
 $('report-share').addEventListener('click',async()=>{
  const kid=S.current(),rows=goalRows(kid),list=s=>{const l=rows.filter(x=>x.s===s);return l.length?l.map(x=>`• ${P(x.g,'text')} (${P(x.l,'title')} · ${t('level',{n:n(x.v)})})`).join('\n'):'—';};
- const text=`${t('rFor')}: ${kid.name} · ${day(Date.now())}\n${t('rStars')}: ${n(S.totalStars(kid.id))}\n\n${t('gNow')}:\n${list('now')}\n\n${t('gDone')}:\n${list('done')}\n\n${t('gHard')}:\n${list('hard')}${kid.notes?`\n\n${t('rNotes')}: ${kid.notes}`:''}\n\n${C('name')} · ${C('title')}`;
+ const text=`${t('rFor')}: ${kid.name} · ${day(Date.now())}\n${t('rStars')}: ${n(S.totalStars(kid.id))}\n\n${t('gNow')}:\n${list('now')}\n\n${t('gDone')}:\n${list('done')}\n\n${t('gHard')}:\n${list('hard')}${kid.notes?`\n\n${t('rNotes')}: ${kid.notes}`:''}\n\n${C('name')}`;
  try{if(navigator.share){await navigator.share({title:`${t('rFor')} ${kid.name}`,text});return;}}catch(e){if(e.name==='AbortError')return;}
  try{await navigator.clipboard.writeText(text);toast(t('copied'));}catch{toast(t('copyFail'));}
 });
@@ -283,7 +283,7 @@ function openInfo(){
  const wa=CONTACT.whatsapp?`<a class="big-button wa" href="https://wa.me/${esc(CONTACT.whatsapp)}" target="_blank" rel="noopener">${svg('whatsapp')}${t('whatsapp')}</a>`:'';
  $('info-body').innerHTML=`<p>${t('infoText')}</p>
   <ul class="how">${[['unlock','infoHow1'],['star','infoHow2'],...(parentMode()?[]:[['report','infoHow3']]),['family','infoHow4']].map(([i,k])=>`<li>${I.icon(i)}<span>${t(k)}</span></li>`).join('')}</ul>
-  <section class="contact"><img src="icons/logo.svg" width="56" height="56" alt=""><div><b>${esc(C('name'))}</b><span>${esc(C('title'))}</span><span>${esc(C('place'))}</span><span class="en" dir="${EN?'rtl':'ltr'}">${esc(EN?CONTACT.name:CONTACT.nameEn)} · ${esc(EN?CONTACT.title:CONTACT.titleEn)}</span></div></section>
+  <section class="contact"><img src="icons/logo.svg" width="56" height="56" alt=""><div><b>${esc(C('name'))}</b><span>${esc(C('place'))}</span><span class="en" dir="${EN?'rtl':'ltr'}">${esc(EN?CONTACT.name:CONTACT.nameEn)} · ${esc(EN?CONTACT.title:CONTACT.titleEn)}</span></div></section>
   <div class="contact-actions">${wa}<a class="big-button soft" href="mailto:${esc(CONTACT.email)}">${svg('mail')}<span dir="ltr">${esc(CONTACT.email)}</span></a></div>
   <p class="sound-credit">${EN?'Guitar sounds in the songs':'أصوات الغيتار في الأغاني'}: <a href="https://github.com/nbrosowsky/tonejs-instruments" target="_blank" rel="noopener" dir="ltr">tonejs-instruments</a> (<span dir="ltr">CC BY 3.0</span>)</p>`;
  $('info').showModal();
