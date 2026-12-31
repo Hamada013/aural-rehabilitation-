@@ -1,11 +1,11 @@
-/* Goals of «التأهيل السمعي» for the children's accounts dashboard in the tools site. The goals themselves live in
+/* Goals of «روتيني» for the children's accounts dashboard in the tools site. The goals themselves live in
  * assets/lessons.js (load it first): every lesson level lists short goals with the stations that measure them.
  * A goal id is '<lesson>.<level>.<index>'. Each station play moves the goal's estimate halfway toward its score;
  * a goal is achieved when every station scored 80% (the app's own rule), after 3 plays in a row at 80%+, or when
  * the therapist rated it 80%. Talking goals are rated by the therapist only. */
 ((root) => {
     'use strict';
-    const APP = { id: 'aural', name: 'التأهيل السمعي', therapistKey: 'aural-rehabilitation-therapist', progress: () => root.AuralProgress };
+    const APP = { id: 'aural', name: 'روتيني', therapistKey: 'aural-rehabilitation-therapist', progress: () => root.AuralProgress };
     const LESSONS = root.AURAL_LESSONS || [];
     const GOALS = LESSONS.map(lesson => ({
         id: lesson.id, title: lesson.title, text: 'يسمع الطفل ويفهم ويتكلّم في درس «' + lesson.title + '»: ' + (lesson.subtitle || '') + '.', sources: lesson.source ? ['medel-babies', 'asha-hl'] : ['medel', 'asha-hl'],

@@ -36,7 +36,7 @@ td.ar{font-size:12.5pt;font-weight:600;width:38%}td.en{direction:ltr;text-align:
 td.ok{width:44px;text-align:center}.box{display:inline-block;width:13px;height:13px;border:1.5px solid #22445a;border-radius:3px;vertical-align:middle}
 .box.on{background:#2e9e5b;border-color:#2e9e5b}.box.on::after{content:"";display:block;width:4px;height:7px;margin:1px 0 0 4px;border:solid #fff;border-width:0 2px 2px 0;transform:rotate(45deg)}
 </style></head><body>
-<h1>التأهيل السمعي · أصوات للتسجيل</h1>
+<h1>روتيني · أصوات للتسجيل</h1>
 <p class="meta"><bdi dir="ltr">${date}</bdi> · ${total} جملة · مسجّل منها ${done}</p>
 <div class="how">سجّل كل جملة بملف اسمه رقمها، مثلاً الجملة ١٢ ← <bdi dir="ltr"><b>12.m4a</b></bdi>، وضعه في مجلد <b dir="ltr">sounds/sy</b> في الدرس، والإنكليزي في <b dir="ltr">sounds/en</b>. سجّل السطر الكبير (اللهجة السورية)؛ والسطر الصغير تحته هو النص المكتوب في التطبيق بالفصحى.
 السطر الوردي هو نفس الجملة للبنت، وملفه رقمها مع حرف f، مثلاً <bdi dir="ltr"><b>12f.m4a</b></bdi>.

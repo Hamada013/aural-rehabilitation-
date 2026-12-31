@@ -254,7 +254,7 @@ async function reportPdf(kid,kind){
   x.setLineDash([]);y=top+H0+36;dates.forEach((d,i)=>{if(!(i%every)||i===c-1)text(dmy(d),px(i),20,400,'#5c7285','center');});
   list.forEach((s,i)=>{const pts=s.points.map(([d,v])=>[px(dates.indexOf(d)),py(v)]);x.strokeStyle=x.fillStyle=LINES[i];x.lineWidth=4;x.lineJoin='round';x.beginPath();pts.forEach((p,k)=>k?x.lineTo(...p):x.moveTo(...p));if(pts.length>1)x.stroke();for(const p of pts){x.beginPath();x.arc(...p,8,0,7);x.fillStyle='#fff';x.fill();x.beginPath();x.arc(...p,6.5,0,7);x.fillStyle=LINES[i];x.fill();}});
   y+=16;list.forEach((s,i)=>{y+=40;x.fillStyle=LINES[i];x.beginPath();x.roundRect(W-M-34,y-15,34,10,5);x.fill();text(s.name,W-M-48,23,700);text(s.points.at(-1)[1]+'%',M,23,700,'#22445a','left');y+=26;text(s.where,W-M-48,18,400,'#5c7285');});y+=20;};
- page();text('التأهيل السمعي',W-M,24,700,'#0369a1');y+=58;text(`${kind==='goals'?'الأهداف':'تقرير التقدم'} · ${kid.name}`,W-M,44,800);y+=44;text(new Intl.DateTimeFormat('en-GB').format(new Date()),W-M,24,400,'#5c7285');y+=28;x.strokeStyle='#dceaf4';x.lineWidth=2;x.beginPath();x.moveTo(M,y);x.lineTo(W-M,y);x.stroke();y+=24;
+ page();text('روتيني',W-M,24,700,'#0369a1');y+=58;text(`${kind==='goals'?'الأهداف':'تقرير التقدم'} · ${kid.name}`,W-M,44,800);y+=44;text(new Intl.DateTimeFormat('en-GB').format(new Date()),W-M,24,400,'#5c7285');y+=28;x.strokeStyle='#dceaf4';x.lineWidth=2;x.beginPath();x.moveTo(M,y);x.lineTo(W-M,y);x.stroke();y+=24;
  lines();
  if(kind==='goals'){
   const rows=goalRows(kid),open=rows.filter(r=>r.s!=='later'),at=rows.findLastIndex(r=>r.s==='now'||r.s==='hard'),next=[...rows.slice(at+1),...rows.slice(0,at+1)].filter(r=>r.s==='later').slice(0,3);

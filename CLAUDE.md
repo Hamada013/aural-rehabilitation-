@@ -1,4 +1,4 @@
-# Aural Rehabilitation · التأهيل السمعي — project guide
+# My Routine · روتيني — project guide
 
 Listening games for children with hearing loss (aural rehabilitation), used by a speech-language therapist and by
 families. Arabic first (Syrian dialect), right-to-left. Plays on iPads and phones first, then laptops.

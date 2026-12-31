@@ -12,7 +12,7 @@ let lang='ar';try{lang=localStorage.getItem(KEY)==='en'?'en':'ar';}catch{}
 document.documentElement.lang=lang;document.documentElement.dir=lang==='en'?'ltr':'rtl';
 const D={
  // app
- app:['التأهيل السمعي','Aural Rehabilitation'],appSub:['دروس الاستماع للأطفال','Listening lessons for children'],
+ app:['روتيني','My Routine'],appSub:['دروس الاستماع للأطفال','Listening lessons for children'],
  lang:['English','عربي'],langAria:['Switch to English','التبديل للعربية'],
  close:['إغلاق','Close'],save:['حفظ','Save'],cancel:['إلغاء','Cancel'],
  allLessons:['كل الدروس','All lessons'],info:['معلومات','Info'],whoPlays:['من يلعب الآن؟','Who is playing?'],
