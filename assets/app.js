@@ -203,7 +203,7 @@ function reportHTML(kid,forPrint){
  const recent=log.slice(-12).reverse();
  const stName=(lid,sid)=>P(LESSONS.find(l=>l.id===lid)?.stations.find(s=>s.id===sid),'title')||sid;
  const openLessons=startedLessons(kid);
- return`<header class="r-head"><img src="icons/logo.svg" width="64" height="64" alt=""><div><h1>${t('rFor')}</h1><p class="r-kid"><span class="avatar">${face(kid)}</span><b>${esc(kid.name)}</b></p><p>${day(Date.now())} · ${esc(C('name'))}</p></div></header>
+ return`<header class="r-head"><img src="icons/logo.webp" width="64" height="64" alt=""><div><h1>${t('rFor')}</h1><p class="r-kid"><span class="avatar">${face(kid)}</span><b>${esc(kid.name)}</b></p><p>${day(Date.now())} · ${esc(C('name'))}</p></div></header>
   <div class="r-tiles"><div><b>${n(S.totalStars(kid.id))}<small> / ${n(max)}</small></b><span>${I.icon('star')}${t('rStars')}</span></div><div><b>${n(levels)}<small> / ${n(LEVELS_ALL())}</small></b><span>${I.icon('flag')}${t('rLevels')}</span></div><div><b>${n(c.done)}<small> / ${n(open.length)}</small></b><span>${I.icon('goal')}${t('tDone')}</span></div><div><b class="date">${day(log.at(-1)?.t)}</b><span>${I.icon('calendar')}${t('rLast')} · ${n(log.length)} ${t('rPlays')}</span></div></div>
   <section class="r-progress"><h2>${t('rProgress')}</h2>${bar({...c,later:0},open.length)}<p class="r-legend"><span class="k-done">${t('tDone')} ${n(c.done)}</span><span class="k-now">${t('tNow')} ${n(c.now)}</span><span class="k-hard">${t('tHard')} ${n(c.hard)}</span></p>
    <ul class="r-lessons">${openLessons.map(lessonRow).join('')}</ul></section>
@@ -283,7 +283,7 @@ function openInfo(){
  const wa=CONTACT.whatsapp?`<a class="big-button wa" href="https://wa.me/${esc(CONTACT.whatsapp)}" target="_blank" rel="noopener">${svg('whatsapp')}${t('whatsapp')}</a>`:'';
  $('info-body').innerHTML=`<p>${t('infoText')}</p>
   <ul class="how">${[['unlock','infoHow1'],['star','infoHow2'],...(parentMode()?[]:[['report','infoHow3']]),['family','infoHow4']].map(([i,k])=>`<li>${I.icon(i)}<span>${t(k)}</span></li>`).join('')}</ul>
-  <section class="contact"><img src="icons/logo.svg" width="56" height="56" alt=""><div><b>${esc(C('name'))}</b><span>${esc(C('place'))}</span><span class="en" dir="${EN?'rtl':'ltr'}">${esc(EN?CONTACT.name:CONTACT.nameEn)} · ${esc(EN?CONTACT.title:CONTACT.titleEn)}</span></div></section>
+  <section class="contact"><img src="icons/logo.webp" width="56" height="56" alt=""><div><b>${esc(C('name'))}</b><span>${esc(C('place'))}</span><span class="en" dir="${EN?'rtl':'ltr'}">${esc(EN?CONTACT.name:CONTACT.nameEn)} · ${esc(EN?CONTACT.title:CONTACT.titleEn)}</span></div></section>
   <div class="contact-actions">${wa}<a class="big-button soft" href="mailto:${esc(CONTACT.email)}">${svg('mail')}<span dir="ltr">${esc(CONTACT.email)}</span></a></div>
   <p class="sound-credit">${EN?'Guitar sounds in the songs':'أصوات الغيتار في الأغاني'}: <a href="https://github.com/nbrosowsky/tonejs-instruments" target="_blank" rel="noopener" dir="ltr">tonejs-instruments</a> (<span dir="ltr">CC BY 3.0</span>)</p>`;
  $('info').showModal();

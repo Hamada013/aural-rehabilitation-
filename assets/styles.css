@@ -25,7 +25,7 @@ button,input,textarea{font:inherit;color:inherit}button{cursor:pointer}
 /* welcome (no kid yet) */
 .map{flex:1;width:100%;max-width:640px;margin:0 auto;padding:0 16px max(32px,env(safe-area-inset-bottom))}
 .welcome{display:grid;justify-items:center;gap:6px;margin-top:8vh;padding:32px 20px;text-align:center;background:#fff;border-radius:32px;box-shadow:0 12px 32px #22445a14}
-.welcome img{width:110px;height:auto;border-radius:28px}.welcome h1{margin:6px 0 0;font-size:2rem;font-weight:800}.welcome p{margin:0 0 12px;color:var(--muted)}
+.welcome img{width:110px;height:auto}.welcome h1{margin:6px 0 0;font-size:2rem;font-weight:800}.welcome p{margin:0 0 12px;color:var(--muted)}
 
 /* road */
 .road-title{margin:4px 0 0;text-align:center;font-size:clamp(1.6rem,4.5vh,2.2rem);font-weight:800}
